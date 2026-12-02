@@ -113,3 +113,52 @@ footer { margin-top: 56px; font-size: 12.5px; color: var(--ink-3); border-top: 1
 .archive .d { color: var(--ink-2); font-size: 14px; }
 .badge { margin-left: 8px; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--accent); color: var(--surface); vertical-align: 2px; }
 @media (max-width: 520px) { .archive li a { grid-template-columns: 1fr; } .archive .wk { grid-row: auto; } }
+
+/* ---------- v2: 쉬운 요약 · Salesforce 카테고리 ---------- */
+:root { --sf-soft: #eaf3fd; --sf-line: #b9d5f3; --hi: #c2410c; --hi-soft: #fdeee6; --mid-soft: #fdf6e3; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --sf-soft: #172536; --sf-line: #2b4766; --hi: #f08a5d; --hi-soft: #3a2218; --mid-soft: #332c18; }
+}
+:root[data-theme="dark"] { --sf-soft: #172536; --sf-line: #2b4766; --hi: #f08a5d; --hi-soft: #3a2218; --mid-soft: #332c18; }
+
+nav.toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; font-size: 14px; }
+nav.toc a.toc-sf { border-color: var(--sf); color: var(--sf); font-weight: 600; }
+
+.part { margin-top: 40px; border-radius: 14px; padding: 4px 18px 20px; }
+.part-sf { background: var(--sf-soft); border: 1px solid var(--sf-line); }
+.part-tech { padding-inline: 0; }
+.part > h2 { border-top: 0; margin-top: 4px; padding-top: 0; }
+.part-label { margin: 14px 0 0; font-size: 12px; letter-spacing: .08em; color: var(--ink-3); }
+.part-lede { color: var(--ink-2); margin: 0 0 12px; }
+@media (max-width: 600px) { .part-sf { padding-inline: 12px; } }
+
+h3.sub { font-size: 18px; margin: 32px 0 10px; }
+h4.cat { font-size: 13px; letter-spacing: .06em; color: var(--ink-3); margin: 22px 0 6px; text-transform: uppercase; }
+
+.sf-side { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 4px; }
+.sf-side > .box { min-width: 0; }
+@media (max-width: 640px) { .sf-side { grid-template-columns: 1fr; } }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.box h3 { font-size: 15px; margin: 0 0 6px; }
+.box ul { margin: 0; padding-left: 18px; font-size: 14.5px; }
+.box li { margin: 4px 0; }
+.due { display: inline-block; font-size: 12px; color: var(--hi); font-weight: 600; margin-left: 4px; }
+.date { display: inline-block; min-width: 48px; font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--sf); font-weight: 600; }
+
+.easy { font-size: 16px; font-weight: 500; color: var(--ink); margin: 4px 0 !important; }
+.easy::before { content: "쉽게 말하면 · "; font-size: 12.5px; font-weight: 700; color: var(--accent); }
+.mine { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; }
+.impact { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.impact.high { background: var(--hi-soft); color: var(--hi); }
+.impact.mid { background: var(--mid-soft); color: var(--warn); }
+.impact.low { background: var(--code-bg); color: var(--ink-3); }
+
+details.deep > summary h4 { display: block; margin: 2px 0 0; font-size: 17px; line-height: 1.45; padding-right: 64px; }
+details.deep > summary { position: relative; }
+details.deep > summary::after { float: none; position: absolute; top: 14px; right: 18px; }
+.card h4 { font-size: 17px; margin: 2px 0 4px; line-height: 1.45; }
+
+.glossary { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; margin: 0; }
+.glossary > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; min-width: 0; }
+.glossary dt { font-weight: 700; font-family: "JetBrains Mono", "Noto Sans KR", monospace; font-size: 14px; }
+.glossary dd { margin: 4px 0 0; font-size: 14px; color: var(--ink-2); }
