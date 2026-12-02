@@ -73,6 +73,7 @@ python3 -c "import html.parser,sys; html.parser.HTMLParser().feed(open('docs/rep
 ### 7. Notion 아카이브 (Notion 도구가 있을 때만)
 - `delivery.json`의 `notion.database_title` 데이터베이스를 검색한다. 없으면 `notion.parent_page_title` 페이지를 찾거나 만들고, 그 아래에 데이터베이스를 만든다.
   - 속성: `이름`(title), `주차`(text, 예: 2026-W49), `발행일`(date), `키워드`(multi-select, 상위 5개), `웹 리포트`(url), `Top 5`(text)
+  - `키워드`에 없는 태그가 필요하면 데이터베이스 스키마에 multi-select 옵션을 먼저 추가한 뒤 값을 넣는다.
 - 이번 주 페이지를 추가한다. 본문 구성:
   1. 웹 리포트 링크(북마크)
   2. TL;DR(불릿)
