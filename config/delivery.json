@@ -1,7 +1,10 @@
 {
   "pages_base_url": "https://dbals12.github.io/weekly-tech-brief",
   "slack": {
-    "channel": "#weekly-tech-brief"
+    "workspace": "company",
+    "target": "dm_self",
+    "user_display_name": "self",
+    "note": "채널이 아니라 본인 DM(나와의 대화)으로 보낸다"
   },
   "notion": {
     "database_title": "Weekly Tech Brief",

@@ -83,7 +83,7 @@ python3 -c "import html.parser,sys; html.parser.HTMLParser().feed(open('docs/rep
 - 같은 주차 페이지가 이미 있으면 새로 만들지 않고 갱신한다.
 
 ### 8. Slack 공유 (Slack 도구가 있을 때만)
-- `delivery.json`의 `slack.channel`에 메시지 1개를 보낸다:
+- `delivery.json`의 `slack` 설정대로 **회사 워크스페이스의 본인 DM(나와의 대화)**에 메시지 1개를 보낸다. 사용자 검색으로 본인 user ID를 찾아 그 DM으로 보낸다:
 ```
 📰 *Weekly Tech Brief · <WEEK>* — <헤드라인>
 <TL;DR 3줄, 불릿>
@@ -93,7 +93,6 @@ python3 -c "import html.parser,sys; html.parser.HTMLParser().feed(open('docs/rep
 🛠 이번 주 써볼 것: <도구1>, <도구2>, <도구3>
 🔗 웹 리포트: <URL>   📚 Notion: <Notion 페이지 URL>
 ```
-- 채널을 찾을 수 없으면 사용자 본인에게 DM으로 보낸다.
 
 ### 9. 최종 출력
 실행 로그 마지막에 다음을 짧게 남긴다: 주차, 수집 건수, 선정 건수, 리포트 URL, Notion URL, Slack 전송 여부, 실패 및 보완 내역.
