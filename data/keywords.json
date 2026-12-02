@@ -1,16 +1,16 @@
 {
  "2026-W49": {
-  "Claude": 8,
-  "Anthropic": 9,
-  "OpenAI": 10,
-  "Gemini/Google AI": 9,
-  "Agent": 10,
-  "MCP": 3,
-  "Skills/Plugin": 3,
+  "Agent": 37,
+  "Security incident": 16,
+  "Claude": 15,
+  "Anthropic": 13,
+  "Quota/Pricing": 13,
+  "OpenAI": 12,
+  "Open-weight/Local LLM": 12,
   "Cryptography": 11,
-  "Open-weight/Local LLM": 9,
-  "Security incident": 9,
-  "Quota/Pricing": 10,
-  "Salesforce": 3
+  "Gemini/Google AI": 10,
+  "Salesforce": 7,
+  "MCP": 4,
+  "Skills/Plugin": 1
  }
 }
