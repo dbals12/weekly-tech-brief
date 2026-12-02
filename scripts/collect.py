@@ -111,9 +111,9 @@ def collect_hn(cfg, since_ts, errors):
 
 
 # ---------------------------------------------------------------- Reddit
-# 비인증 JSON(www.reddit.com/*.json)은 차단되므로 쓰지 않는다.
-# REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET 환경변수가 있으면 공식 OAuth API(앱 전용 토큰),
-# 없으면 공개 RSS를 순차·저속으로 요청한다. 둘 다 실패하면 에이전트가 웹 검색으로 보완.
+# Reddit은 비인증 .json(2026-05)과 RSS(2026-11-18)를 모두 막았고, 신규 API 신청도 2026-10-31에 마감됐다.
+# REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET이 있으면 공식 OAuth API를 쓰고, 없으면 수집을 건너뛴다.
+# 이 경우 에이전트가 HN에 링크된 Reddit 글과 웹 검색으로 보완한다.
 def reddit_token():
     cid, secret = os.environ.get("REDDIT_CLIENT_ID"), os.environ.get("REDDIT_CLIENT_SECRET")
     if not (cid and secret):
@@ -151,35 +151,27 @@ def reddit_api(sub, limit, token):
     return out
 
 
-def reddit_rss(sub, limit):
-    raw = fetch(f"https://www.reddit.com/r/{sub}/top/.rss?t=week&limit={limit}",
-                accept="application/atom+xml")
-    return [dict(e, source="reddit", subreddit=sub, points=None,
-                 discussion_url=e["url"]) for e in parse_feed(raw, None)[:limit]]
-
-
 def collect_reddit(cfg, errors):
     try:
         token = reddit_token()
     except Exception as e:
         errors.append(f"reddit oauth: {e}")
         token = None
+    if not token:
+        errors.append("reddit: API 키 없음 — 수집 생략, 웹 검색으로 보완 필요")
+        return []
     posts = []
     for cat, subs in cfg["subreddits"].items():
         for sub in subs:
             try:
-                got = reddit_api(sub, cfg["limit_per_sub"], token) if token \
-                    else reddit_rss(sub, cfg["limit_per_sub"])
+                got = reddit_api(sub, cfg["limit_per_sub"], token)
             except Exception as e:
-                errors.append(f"reddit r/{sub} ({'api' if token else 'rss'}): {e}")
-                if "429" in str(e) and not token:
-                    errors.append("reddit: rate limited, 나머지 서브레딧은 웹 검색으로 보완 필요")
-                    return posts
+                errors.append(f"reddit r/{sub} (api): {e}")
                 got = []
             for p in got:
                 p["category_hint"] = cat
             posts += got
-            time.sleep(1 if token else 4)
+            time.sleep(1)
     return posts
 
 
