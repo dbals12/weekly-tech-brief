@@ -1,7 +1,7 @@
 {
  "week": "2026-W49",
  "window_us": "2026-11-25..2026-12-01",
- "note": "collect.py 전 소스 403(프록시 차단). HN은 GitHub 공개 digest(headllines/hackernews-daily #2331-2337, datnguyenquy94/news-radar #1198-1261)로 대체 수집. 원문 다수는 WebFetch 차단으로 WebSearch 교차 확인.",
+ "note": "collect.py 전 소스 403(프록시 차단). HN은 GitHub 공개 digest(headllines/hackernews-daily #2331-2337, datnguyenquy94/news-radar #1198-1261)로 대체 수집. 원문 다수는 WebFetch 차단으로 WebSearch 교차 확인. | 12/02 개정: collect.py 재수집 성공(HN 156, RSS 130, Reddit 0). 아래 6개 토픽 추가.",
  "topics": [
   {
    "rank": 1,
@@ -211,6 +211,69 @@
    "urls": [
     "https://finance.yahoo.com/markets/stocks/articles/salesforce-announces-date-third-quarter-213000861.html"
    ]
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "category": "Agent",
+   "title": "Claude Ship: PR 리뷰·수정·정책 기반 승인",
+   "urls": [
+    "https://www.infoq.com/news/2026/11/anthropic-claude-ship/"
+   ],
+   "score_basis": "InfoQ RSS, 독자가 Claude Code 사용자, CI/CD 정책 연결"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "category": "AI",
+   "title": "Claude 5분 prompt cache vs GPT 30분 비용 분석",
+   "urls": [
+    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "https://news.ycombinator.com/item?id=50717029"
+   ],
+   "score_basis": "HN 377점·170댓글, API 비용 실무"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "category": "DevOps",
+   "title": "Optimizely Web Experimentation 공급망 공격(178개 조직)",
+   "urls": [
+    "https://www.infoq.com/news/2026/12/optimizely-malware-attack/"
+   ],
+   "score_basis": "InfoQ, 피해 조직에 Salesforce 포함, Experience Cloud CSP 연결"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "category": "SaaS",
+   "title": "Anthropic의 고객사 모델 접근 정지 사례",
+   "urls": [
+    "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+    "https://news.ycombinator.com/item?id=50716345"
+   ],
+   "score_basis": "HN 465점·343댓글, 공급자 fallback 설계"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "category": "Dev",
+   "title": "ty 1.0 (Astral Python 타입 체커)",
+   "urls": [
+    "https://astral.sh/blog/ty-1.0"
+   ],
+   "score_basis": "HN 560점, Simon Willison, 즉시 사용 가능"
+  },
+  {
+   "rank": null,
+   "section": "sf",
+   "category": "Salesforce",
+   "title": "Salesforce × AWS 연동(AWS Quick 플러그인 베타, Slack AWS 에이전트)과 Missionforce Foundry",
+   "urls": [
+    "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+    "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+   ],
+   "score_basis": "Salesforce 공식 RSS, re:Invent 주간"
   }
  ],
  "try": [
@@ -614,5 +677,6 @@
    "points": 177,
    "comments": 123
   }
- ]
+ ],
+ "revised": "2026-12-02"
 }
