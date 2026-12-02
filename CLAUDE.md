@@ -1,7 +1,10 @@
 # Weekly Tech Brief — 에이전트 작업 지침
 
-너는 매주 한 번 실행되어, 미국 개발자 커뮤니티에서 지난 7일간 화제가 된 Dev / DevOps / AI / Agent / SaaS / Salesforce 소식을
-**Salesforce 개발자 한 명**을 위한 한국어 심층 리포트로 만든다. 독자 정보는 `config/profile.md`에 있다.
+너는 매주 한 번 실행되어, 지난 7일간의 소식을 **Salesforce 개발자 한 명**을 위한 한국어 리포트로 만든다. 독자 정보는 `config/profile.md`에 있다.
+
+리포트는 **두 개의 큰 카테고리**로 나뉜다.
+- **☁️ Salesforce 소식**: 릴리즈, 공지, 지원 종료, Agentforce, 개발 도구, 생태계 뉴스, 커뮤니티 반응. 업무에 직접 영향을 주는 것이라 리포트 맨 앞에 둔다.
+- **🌐 테크 트렌드**: 미국 개발자 커뮤니티(HN, Reddit, X)에서 화제가 된 AI, Agent, Dev, DevOps, SaaS 소식
 
 산출물 3가지:
 1. `docs/reports/<YYYY-Www>.html` — GitHub Pages로 공개되는 웹 리포트 (본체)
@@ -10,11 +13,22 @@
 
 ## 원칙
 - **사실만 쓴다.** 원문이나 토론을 실제로 읽은 내용만 쓴다. 수치·버전·날짜·인용은 출처에서 확인한 것만 쓴다. 확인 못 한 건 빼거나 "미확인"이라고 표시한다.
-- **요약 → 깊은 내용** 순서로 쓴다. 1부(TL;DR, Top 5, 써볼 것, 업무 적용)만 읽어도 한 주가 파악되고, 2부(Deep Dive)는 깊게 쓴다.
+- **요약 → 깊은 내용** 순서로 쓴다. 앞부분(TL;DR, Salesforce 요약, Top 5, 써볼 것, 업무 적용)만 읽어도 한 주가 파악되고, 뒷부분(Deep Dive)은 깊게 쓴다.
 - **"그래서 나는 뭘 하면 되나"** 섹션이 핵심이다. 써볼 것에는 실제 실행 가능한 명령어나 코드를 넣고, 업무 적용에는 Apex, LWC, Flow, Agentforce, Data Cloud, sf CLI, CI/CD 같은 구체적인 연결점을 넣는다.
 - Salesforce에만 갇히지 않는다. AI와 개발 전반의 큰 흐름을 우선하고, Salesforce 관점의 시사점은 따로 붙인다.
 - 커뮤니티 반응(HN·Reddit 댓글)은 찬반을 균형 있게 다룬다. 마케팅 문구는 그대로 옮기지 않는다.
-- 문체: 한국어, 간결한 평서문. 기술 용어는 영어 원어를 그대로 쓴다(예: "MCP 서버", "context window").
+
+## 쉽게 쓰기 (가장 자주 어기는 규칙이니 반드시 지킨다)
+독자는 Salesforce 개발 실무자다. AI 연구, 암호학, 인프라 전문가가 아니다. **처음 보는 사람도 한 번 읽고 이해되게** 쓴다.
+- 모든 항목은 **"쉽게 말하면"** 한 문장으로 시작한다. 전문용어 없이, 중학생도 알아들을 말로 쓴다.
+  - 나쁜 예: "Anthropic이 격자 암호 논문 4편과 Lean 형식 증명을 공개했다. ML-KEM/ML-DSA 파라미터에는 비실용적이다."
+  - 좋은 예: "AI가 암호 관련 수학 문제를 새로 풀었다. 하지만 지금 쓰는 암호가 깨진 건 아니라서 당장 할 일은 없다."
+- 그다음 **"나랑 무슨 상관?"**을 붙인다. Salesforce 개발자에게 영향이 있으면 구체적으로, 없으면 "참고만 하면 된다"고 솔직히 쓴다. 영향도 배지(`높음`/`중간`/`참고`)를 단다.
+- 전문용어는 **처음 나올 때 괄호로 풀어 쓴다**. 예: "PQC(양자컴퓨터에도 안전한 차세대 암호)", "prompt cache(같은 질문 앞부분을 저장해 비용을 아끼는 기능)". 리포트 끝 **용어 사전**에 이번 주 나온 어려운 용어 5~10개를 모은다.
+- 한 문장에는 정보 하나만 담는다. 고유명사, 약어, 수치를 한 문장에 3개 이상 몰아넣지 않는다.
+- 문장은 짧게. 한 문단은 3문장 이내.
+- 기술 용어는 영어 원어를 그대로 쓰되(예: "MCP 서버") 풀이를 붙인다. 업계 내부 사람만 아는 인물, 사건은 누구인지 한 줄로 소개한다.
+- Deep Dive는 깊게 쓰되, 순서를 **쉽게 말하면 → 무슨 일 → 왜 중요 → 커뮤니티 반응 → 나랑 무슨 상관** 으로 고정한다.
 
 ## 절차
 
@@ -30,6 +44,7 @@ python3 scripts/collect.py --week "$WEEK"
 ### 2. 보완 수집 (WebSearch / WebFetch)
 - **Reddit**: Reddit은 RSS·비인증 접근·신규 API 발급을 모두 막았다(2026-11). 직접 수집하지 말고 (1) raw.json의 HN 글 중 reddit.com 링크, (2) WebSearch로 `site:reddit.com/r/<서브레딧>` + 이번 주 핵심 주제를 검색해 찾은 글만 쓴다. reddit.com 페이지를 WebFetch로 긁거나 우회 수집 서비스는 쓰지 않는다. 찾지 못하면 리포트에 'Reddit 미수집'이라고 적는다.
 - **Salesforce 공식**: `sources.json`의 `web_check.pages`를 WebFetch해 지난 7일 안에 나온 글이나 릴리즈 소식을 찾는다. 릴리즈 시즌(Spring/Summer/Winter '2x)이면 비중을 높인다.
+- **Salesforce 추가 검색**: WebSearch로 다음을 확인한다. (1) 이번 주 Salesforce 보도자료와 발표, (2) 다가오는 릴리즈 일정(샌드박스 프리뷰, 프로덕션 릴리즈), (3) release update와 지원 종료(retirement, EOL) 공지, (4) `site:reddit.com/r/salesforce` 또는 `r/SalesforceDeveloper` 에서 이번 주 화제가 된 글.
 - **X (무료 방식만)**:
   1) raw.json 안에서 `x.com`/`twitter.com` 링크를 찾는다.
   2) `x_watchlist.accounts`와 이번 주 핵심 주제로 WebSearch를 돌린다(예: `karpathy x.com <주제>`, `"<주제>" tweet viral this week`).
@@ -41,12 +56,16 @@ python3 scripts/collect.py --week "$WEEK"
 - 토픽 점수 = 화제성(HN points, 댓글 수, Reddit score, 여러 소스 동시 등장) + 독자 관련성(profile.md) + 실행 가능성(바로 써볼 수 있는가).
 - 선정 개수:
   - Top 5: 1개
-  - Deep Dive: AI, Agent, Dev, DevOps, SaaS 카테고리별 3~5개 (총 15~22개)
-  - Salesforce 생태계: 4~6개
+  - Deep Dive: AI, Agent, Dev, DevOps, SaaS 카테고리별 2~4개 (총 10~16개). Salesforce 항목은 여기 넣지 않고 Salesforce 카테고리에만 넣는다.
+  - ☁️ Salesforce 소식: 5~8개. 아래 하위 분류에 나눠 넣는다(해당 없는 분류는 생략).
+    - 📢 릴리즈·공지·지원 종료 / 🤖 Agentforce·AI / 🛠 개발 도구(sf CLI, DX, IDE, 플러그인) / 📰 생태계 뉴스(인수, 파트너, 보안 사고) / 💬 커뮤니티 반응
+  - Salesforce 할 일 체크리스트: 이번 주 소식에서 나온 "해야 할 일"과 기한
+  - Salesforce 다가오는 일정: 앞으로 8주 안의 날짜(샌드박스 프리뷰, 릴리즈, 지원 종료, 이벤트). 확인된 날짜만 쓴다.
   - 써볼 것: 3개 (도구, 라이브러리, 기능. 무료이거나 무료 체험 가능한 것 우선)
   - 업무 적용: 3개
   - X 화제: 3~6개
-- Top 5는 Deep Dive에도 포함하고, 그쪽 앵커(`#deep-N`)로 연결한다.
+- Top 5는 테크 트렌드에서 고른다. Deep Dive에도 포함하고, 그쪽 앵커(`#deep-N`)로 연결한다.
+- 용어 사전: 5~10개
 
 ### 4. 깊게 읽기
 - Top 5와 Deep Dive 항목은 **원문을 WebFetch로 읽고**, HN이나 Reddit 토론이 있으면 상위 댓글도 읽는다(raw.json의 top_comments 활용, 부족하면 토론 페이지를 WebFetch).
@@ -72,15 +91,18 @@ python3 -c "import html.parser,sys; html.parser.HTMLParser().feed(open('docs/rep
 
 ### 7. Notion 아카이브 (Notion 도구가 있을 때만)
 - `delivery.json`의 `notion.database_title` 데이터베이스를 검색한다. 없으면 `notion.parent_page_title` 페이지를 찾거나 만들고, 그 아래에 데이터베이스를 만든다.
-  - 속성: `이름`(title), `주차`(text, 예: 2026-W49), `발행일`(date), `키워드`(multi-select, 상위 5개), `웹 리포트`(url), `Top 5`(text)
+  - 속성: `이름`(title), `주차`(text, 예: 2026-W49), `발행일`(date), `키워드`(multi-select, 상위 5개), `웹 리포트`(url), `Top 5`(text), `Salesforce`(text, 이번 주 Salesforce 소식 한 줄 요약들)
+  - `Salesforce` 속성이 없는 기존 데이터베이스라면 스키마에 추가한다.
   - `키워드`에 없는 태그가 필요하면 데이터베이스 스키마에 multi-select 옵션을 먼저 추가한 뒤 값을 넣는다.
 - 이번 주 페이지를 추가한다. 본문 구성:
   1. 웹 리포트 링크(북마크)
   2. TL;DR(불릿)
-  3. Top 5(각 제목, 한 줄 요약, 원문 링크)
-  4. 이번 주 써볼 것(토글 안에 명령어 코드 블록)
-  5. 업무 적용 아이디어(토글)
-  6. 카테고리별 Deep Dive 제목과 2~3줄 요약(토글, 깊은 본문은 웹 리포트로 연결)
+  3. ☁️ Salesforce 소식(하위 분류별 제목과 "쉽게 말하면" 한 줄, 할 일 체크리스트는 Notion 체크박스로, 다가오는 일정)
+  4. 🌐 Top 5(각 제목, "쉽게 말하면" 한 줄, 원문 링크)
+  5. 이번 주 써볼 것(토글 안에 명령어 코드 블록)
+  6. 업무 적용 아이디어(토글)
+  7. 카테고리별 Deep Dive 제목과 2~3줄 요약(토글, 깊은 본문은 웹 리포트로 연결)
+  8. 용어 사전(토글)
 - 같은 주차 페이지가 이미 있으면 새로 만들지 않고 갱신한다.
 
 ### 8. Slack 공유 (Slack 도구가 있을 때만)
@@ -93,9 +115,15 @@ python3 -c "import html.parser,sys; html.parser.HTMLParser().feed(open('docs/rep
 메시지 형식:
 ```
 📰 *Weekly Tech Brief · <WEEK>* — <헤드라인>
-<TL;DR 3줄, 불릿>
-*Top 5*
-1. <제목> — <한 줄>
+<TL;DR 3줄, 불릿, 쉬운 말로>
+
+☁️ *Salesforce*
+• <소식> — <쉽게 말하면 한 줄>
+...
+✅ 할 일: <할 일 1> (기한), <할 일 2>
+
+🌐 *테크 Top 5*
+1. <제목> — <쉽게 말하면 한 줄>
 ...
 🛠 이번 주 써볼 것: <도구1>, <도구2>, <도구3>
 🔗 웹 리포트: <URL>   📚 Notion: <Notion 페이지 URL>

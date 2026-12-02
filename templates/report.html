@@ -2,11 +2,13 @@
 <!--
   주간 리포트 골격. 에이전트는 이 구조와 클래스명을 그대로 쓰고 {{...}} 와 예시 블록을 실제 내용으로 채운다.
   예시 블록(card, details.deep 등)은 필요한 개수만큼 복제한다. 이 주석은 결과물에서 지운다.
+  모든 항목은 "쉽게 말하면"(.easy)으로 시작하고 "나랑 무슨 상관?"(.mine)과 영향도 배지(.impact)를 단다.
+  영향도 배지: <span class="impact high">영향 높음</span> / <span class="impact mid">영향 중간</span> / <span class="impact low">참고</span>
 -->
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{한 줄 헤드라인: 이번 주 가장 큰 흐름}}</title>
-<meta name="description" content="{{TL;DR 한 문장 (index 목록과 Slack 미리보기에 쓰임)}}">
+<title>{{한 줄 헤드라인: 이번 주 가장 큰 흐름, 쉬운 말로}}</title>
+<meta name="description" content="{{TL;DR 한 문장 (지난 호 목록과 Slack 미리보기에 쓰임)}}">
 <link rel="stylesheet" href="../assets/style.css">
 </head><body>
 <main class="wrap">
@@ -14,91 +16,142 @@
 <header class="masthead">
   <p class="eyebrow">Weekly Tech Brief · {{YYYY-Www}} · {{MM/DD}}–{{MM/DD}} (미국 기준)</p>
   <h1>{{한 줄 헤드라인}}</h1>
-  <p class="lede">{{이번 주를 2문장으로}}</p>
+  <p class="lede">{{이번 주를 2문장으로, 쉬운 말로}}</p>
   <div class="stats">
-    <span>Hacker News <b>{{n}}</b></span><span>Reddit <b>{{n}}</b></span>
-    <span>기사·블로그 <b>{{n}}</b></span><span>X 언급 <b>{{n}}</b></span>
+    <span>Hacker News <b>{{n}}</b></span><span>기사·블로그 <b>{{n}}</b></span>
+    <span>Reddit <b>{{n}}</b></span><span>X 언급 <b>{{n}}</b></span>
     <span>선정 <b>{{n}}</b>건</span>
   </div>
 </header>
 
-<ul class="toc">
-  <li><a href="#tldr">TL;DR</a></li><li><a href="#top">Top 5</a></li>
-  <li><a href="#try">써볼 것</a></li><li><a href="#apply">업무 적용</a></li>
-  <li><a href="#deep">Deep Dive</a></li><li><a href="#sf">Salesforce</a></li>
-  <li><a href="#x">X에서</a></li><li><a href="#radar">키워드</a></li><li><a href="#src">출처</a></li>
-</ul>
+<nav class="toc" aria-label="목차">
+  <a href="#tldr">TL;DR</a>
+  <a href="#sf" class="toc-sf">☁️ Salesforce</a>
+  <a href="#top">🌐 Top 5</a><a href="#try">써볼 것</a><a href="#apply">업무 적용</a>
+  <a href="#deep">Deep Dive</a><a href="#x">X</a><a href="#radar">키워드</a>
+  <a href="#glossary">용어 사전</a><a href="#src">출처</a>
+</nav>
 
-<!-- ============ 1부: 요약 ============ -->
-<h2 id="tldr"><span class="num">01</span>TL;DR</h2>
+<h2 id="tldr">이번 주 한눈에</h2>
 <ul class="tldr">
-  <li>{{5줄 이내. 각 줄은 "무엇이 + 그래서 뭐" 구조}}</li>
+  <li>{{3~5줄. 각 줄은 쉬운 말로 "무슨 일 + 그래서 나는?" 구조. 전문용어 금지}}</li>
 </ul>
 
-<h2 id="top"><span class="num">02</span>이번 주 Top 5</h2>
-<article class="card">
-  <div class="meta"><span class="tag hn">HN 1,240▲</span><span class="tag reddit">r/LocalLLaMA 2.1k</span><span>{{카테고리}}</span></div>
-  <h3><a href="{{원문 URL}}">{{제목}}</a></h3>
-  <p>{{무슨 일인지 2~3문장}}</p>
-  <p class="why"><span class="label">왜 화제인가</span>{{커뮤니티가 반응한 이유}}</p>
-  <p><a href="#deep-1">깊게 읽기 →</a></p>
-</article>
+<!-- ================= 카테고리 1: Salesforce ================= -->
+<section class="part part-sf" id="sf">
+  <p class="part-label">카테고리 1</p>
+  <h2>☁️ Salesforce 소식</h2>
+  <p class="part-lede">{{이번 주 Salesforce 쪽 흐름 1~2문장}}</p>
 
-<h2 id="try"><span class="num">03</span>🛠 이번 주 직접 써볼 것</h2>
-<article class="card try">
-  <h3>{{도구/기능 이름}}</h3>
-  <p class="effort">소요 {{15분}} · 난이도 {{하}} · {{무료/유료}}</p>
-  <p>{{무엇이고 왜 써볼 만한지}}</p>
-<pre><code>{{바로 실행 가능한 설치/사용 명령 또는 코드}}</code></pre>
-  <p>{{기대 결과와 확인 포인트}} · <a href="{{공식 문서}}">문서</a></p>
-</article>
-
-<h2 id="apply"><span class="num">04</span>💼 Salesforce 개발 업무에 적용하기</h2>
-<article class="card apply">
-  <h3>{{적용 아이디어 제목}}</h3>
-  <p><span class="label">연결된 트렌드</span>{{어떤 뉴스/도구에서 출발했는지}}</p>
-  <p><span class="label">적용 방법</span>{{Apex/LWC/Agentforce/DevOps 등 구체적 시나리오}}</p>
-<pre><code>{{예시 코드·설정·프롬프트 (가능하면)}}</code></pre>
-  <p><span class="label">주의할 점</span>{{제약, 거버너 리밋, 보안, 라이선스 등}}</p>
-</article>
-
-<!-- ============ 2부: 깊은 내용 ============ -->
-<h2 id="deep"><span class="num">05</span>Deep Dive</h2>
-<!-- 카테고리 순서: AI → Agent → Dev → DevOps → SaaS. 카테고리마다 h4 소제목 + 3~5개 details -->
-<h4>AI</h4>
-<details class="deep" id="deep-1" open>
-  <summary><div class="meta"><span class="tag hn">HN 1,240▲ · 512 댓글</span></div><h3>{{제목}}</h3></summary>
-  <div class="body">
-    <p><span class="label">무슨 일</span>{{사실 위주 설명, 수치·버전·날짜 포함}}</p>
-    <p><span class="label">배경</span>{{왜 지금 나왔는지, 이전 흐름과의 연결}}</p>
-    <p class="sentiment"><span class="label">커뮤니티 반응</span><span class="pos">찬성 {{요지}}</span> / <span class="neg">우려 {{요지}}</span></p>
-    <blockquote>{{대표 댓글 번역 (원문 요지를 한국어로)}}<cite>— {{작성자}}, Hacker News</cite></blockquote>
-    <p><span class="label">시사점</span>{{개발자·Salesforce 개발자에게 의미}}</p>
-    <p><a href="{{원문}}">원문</a> · <a href="{{토론}}">HN 토론</a></p>
+  <div class="sf-side">
+    <div class="box todo">
+      <h3>✅ 이번 주 할 일</h3>
+      <ul>
+        <li><b>{{할 일}}</b> — {{이유 한 줄}} <span class="due">{{기한, 없으면 생략}}</span></li>
+      </ul>
+    </div>
+    <div class="box calendar">
+      <h3>📅 다가오는 일정</h3>
+      <ul>
+        <li><span class="date">{{MM/DD}}</span> {{일정}}</li>
+      </ul>
+    </div>
   </div>
-</details>
 
-<h2 id="sf"><span class="num">06</span>Salesforce 생태계</h2>
-<!-- 릴리즈, Agentforce, Data Cloud, 개발 도구, 커뮤니티(r/salesforce) 이슈. details.deep 형식 재사용 -->
+  <!-- 하위 분류: 📢 릴리즈·공지·지원 종료 / 🤖 Agentforce·AI / 🛠 개발 도구 / 📰 생태계 뉴스 / 💬 커뮤니티 반응. 해당 없는 분류는 통째로 생략 -->
+  <h3 class="sub">📢 릴리즈·공지·지원 종료</h3>
+  <details class="deep" id="sf-1">
+    <summary>
+      <div class="meta"><span class="impact high">영향 높음</span><span class="tag sf">{{출처 매체}}</span></div>
+      <h4>{{제목}}</h4>
+      <p class="easy">{{쉽게 말하면: 전문용어 없이 한 문장}}</p>
+    </summary>
+    <div class="body">
+      <p><span class="label">무슨 일</span>{{사실, 날짜·버전 포함}}</p>
+      <p class="mine"><span class="label">나랑 무슨 상관?</span>{{Apex/LWC/Flow/배포 등 어디에 영향이 있는지, 없으면 "참고만"}}</p>
+<pre><code>{{필요하면 확인 명령이나 코드}}</code></pre>
+      <p><a href="{{원문}}">원문</a></p>
+    </div>
+  </details>
+</section>
 
-<h2 id="x"><span class="num">07</span>X에서 화제가 된 것</h2>
-<!-- 웹 검색·HN/Reddit 인용으로 확인된 포스트만. 확인 못 한 것은 쓰지 않는다 -->
-<article class="card">
-  <div class="meta"><span class="tag x">@{{handle}}</span><span>{{날짜}}</span></div>
-  <p>{{포스트 요지 한국어 정리}}</p>
-  <p class="why">{{왜 주목받았는지}} · <a href="{{x.com 링크}}">포스트</a></p>
-</article>
+<!-- ================= 카테고리 2: 테크 트렌드 ================= -->
+<section class="part part-tech">
+  <p class="part-label">카테고리 2</p>
+  <h2>🌐 테크 트렌드</h2>
 
-<h2 id="radar"><span class="num">08</span>키워드 레이더</h2>
-<div class="table-wrap"><table>
-  <thead><tr><th>키워드</th><th>이번 주 언급</th><th>지난주 대비</th><th>메모</th></tr></thead>
-  <tbody>
-    <tr><td>{{키워드}}</td><td>{{n}}</td><td class="up">▲ {{n}}</td><td>{{한 줄}}</td></tr>
-    <!-- 신규: <td class="new">NEW</td>, 감소: <td class="down">▼ n</td> -->
-  </tbody>
-</table></div>
+  <h3 class="sub" id="top">이번 주 Top 5</h3>
+  <article class="card">
+    <div class="meta"><span class="impact mid">영향 중간</span><span class="tag hn">HN 1,240▲</span><span>{{AI/Agent/Dev/DevOps/SaaS}}</span></div>
+    <h4><a href="{{원문 URL}}">{{제목}}</a></h4>
+    <p class="easy">{{쉽게 말하면 한 문장}}</p>
+    <p class="why"><span class="label">왜 화제?</span>{{한두 문장}}</p>
+    <p class="mine"><span class="label">나랑 무슨 상관?</span>{{한 문장}}</p>
+    <p><a href="#deep-1">자세히 →</a></p>
+  </article>
 
-<h2 id="src"><span class="num">09</span>출처</h2>
+  <h3 class="sub" id="try">🛠 이번 주 직접 써볼 것</h3>
+  <article class="card try">
+    <h4>{{도구/기능 이름}}</h4>
+    <p class="effort">소요 {{15분}} · 난이도 {{하}} · {{무료/유료}}</p>
+    <p class="easy">{{무엇인지 쉬운 말로}}</p>
+<pre><code>{{공식 문서에서 확인한 설치/사용 명령}}</code></pre>
+    <p>{{해보면 무엇을 확인할 수 있는지}} · <a href="{{공식 문서}}">문서</a></p>
+  </article>
+
+  <h3 class="sub" id="apply">💼 Salesforce 개발 업무에 적용하기</h3>
+  <article class="card apply">
+    <h4>{{적용 아이디어 제목}}</h4>
+    <p class="easy">{{어떤 문제를 어떻게 줄여주는지 한 문장}}</p>
+    <p><span class="label">출발점</span>{{어떤 뉴스/도구에서 나온 아이디어인지}}</p>
+    <p><span class="label">방법</span>{{구체적 시나리오, 단계별}}</p>
+<pre><code>{{예시 코드·설정·프롬프트}}</code></pre>
+    <p><span class="label">주의</span>{{거버너 리밋, 보안, 라이선스 등}}</p>
+  </article>
+
+  <h3 class="sub" id="deep">Deep Dive</h3>
+  <!-- 카테고리 순서: AI → Agent → Dev → DevOps → SaaS. 카테고리마다 h4 소제목 + 2~4개 details -->
+  <h4 class="cat">AI</h4>
+  <details class="deep" id="deep-1">
+    <summary>
+      <div class="meta"><span class="impact low">참고</span><span class="tag hn">HN 1,240▲ · 512 댓글</span></div>
+      <h4>{{제목}}</h4>
+      <p class="easy">{{쉽게 말하면 한 문장}}</p>
+    </summary>
+    <div class="body">
+      <p><span class="label">무슨 일</span>{{사실 위주. 전문용어는 처음 나올 때 괄호로 풀이}}</p>
+      <p><span class="label">왜 중요</span>{{배경과 의미}}</p>
+      <p class="sentiment"><span class="label">커뮤니티 반응</span><span class="pos">찬성: {{요지}}</span> / <span class="neg">우려: {{요지}}</span></p>
+      <blockquote>{{대표 댓글 번역}}<cite>— {{작성자}}, Hacker News</cite></blockquote>
+      <p class="mine"><span class="label">나랑 무슨 상관?</span>{{Salesforce 개발자 관점}}</p>
+      <p><a href="{{원문}}">원문</a> · <a href="{{토론}}">HN 토론</a></p>
+    </div>
+  </details>
+
+  <h3 class="sub" id="x">X에서 화제가 된 것</h3>
+  <!-- 웹 검색이나 HN/Reddit 인용으로 확인된 포스트만 넣는다 -->
+  <article class="card">
+    <div class="meta"><span class="tag x">@{{handle}}</span><span>{{누구인지 한 줄}}</span><span>{{날짜}}</span></div>
+    <p class="easy">{{포스트 요지, 쉬운 말로}}</p>
+    <p class="why">{{왜 주목받았는지}} · <a href="{{x.com 링크}}">포스트</a></p>
+  </article>
+
+  <h3 class="sub" id="radar">키워드 레이더</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>키워드</th><th>뜻</th><th>이번 주</th><th>지난주 대비</th></tr></thead>
+    <tbody>
+      <tr><td>{{키워드}}</td><td>{{한 줄 풀이}}</td><td>{{n}}</td><td class="up">▲ {{n}}</td></tr>
+      <!-- 신규: <td class="new">NEW</td>, 감소: <td class="down">▼ n</td> -->
+    </tbody>
+  </table></div>
+</section>
+
+<h2 id="glossary">📖 용어 사전</h2>
+<dl class="glossary">
+  <div><dt>{{용어}}</dt><dd>{{쉬운 풀이 한두 문장}}</dd></div>
+</dl>
+
+<h2 id="src">출처</h2>
 <ul class="sources">
   <li><a href="{{url}}">{{제목}}</a> — {{매체}}</li>
 </ul>
