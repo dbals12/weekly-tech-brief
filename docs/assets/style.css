@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap");
+
+:root {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --ink: #1d1d1b;
+  --ink-2: #55544f;
+  --ink-3: #8a8983;
+  --line: #e4e2db;
+  --accent: #0b6bcb;      /* Salesforce 계열 블루 */
+  --accent-soft: #e6f0fb;
+  --hn: #e8590c;
+  --reddit: #d9480f;
+  --x: #1d1d1b;
+  --sf: #0b6bcb;
+  --good: #2b8a3e;
+  --warn: #b7791f;
+  --code-bg: #f1efe9;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141413; --surface: #1d1d1b; --ink: #ecebe6; --ink-2: #b4b2aa; --ink-3: #85837b;
+    --line: #2f2e2b; --accent: #6aa9ec; --accent-soft: #1b2a3a; --x: #ecebe6;
+    --good: #69db7c; --warn: #f2c94c; --code-bg: #262522;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141413; --surface: #1d1d1b; --ink: #ecebe6; --ink-2: #b4b2aa; --ink-3: #85837b;
+  --line: #2f2e2b; --accent: #6aa9ec; --accent-soft: #1b2a3a; --x: #ecebe6;
+  --good: #69db7c; --warn: #f2c94c; --code-bg: #262522;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.75 "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 40px 16px 96px; }
+
+/* masthead */
+.masthead { border-bottom: 2px solid var(--ink); padding-bottom: 20px; margin-bottom: 28px; }
+.eyebrow { margin: 0; color: var(--ink-3); font-size: 13px; letter-spacing: .04em; }
+h1 { margin: 4px 0 8px; font-size: clamp(28px, 5vw, 40px); line-height: 1.25; }
+.lede { margin: 0; color: var(--ink-2); }
+.stats { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 14px; font-size: 13px; color: var(--ink-3); }
+.stats b { color: var(--ink); font-weight: 600; }
+
+/* sections */
+h2 { font-size: 22px; margin: 48px 0 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+h2 .num { color: var(--accent); margin-right: 6px; }
+h3 { font-size: 18px; margin: 0 0 6px; line-height: 1.45; }
+h4 { font-size: 15px; margin: 16px 0 4px; color: var(--ink-2); }
+.toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; padding: 0; list-style: none; font-size: 14px; }
+.toc a { display: inline-block; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink-2); background: var(--surface); }
+
+.tldr { background: var(--accent-soft); border-radius: var(--radius); padding: 18px 22px; margin: 0; }
+.tldr li { margin: 4px 0; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 12px 0; }
+.card p { margin: 6px 0; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12.5px; color: var(--ink-3); margin-bottom: 6px; }
+.tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid currentColor; }
+.tag.hn { color: var(--hn); } .tag.reddit { color: var(--reddit); } .tag.x { color: var(--x); }
+.tag.sf { color: var(--sf); } .tag.news { color: var(--ink-2); }
+.why { color: var(--ink-2); }
+.label { font-weight: 700; font-size: 13px; color: var(--ink-3); margin-right: 4px; }
+
+/* community voice */
+blockquote { margin: 10px 0; padding: 8px 14px; border-left: 3px solid var(--line); color: var(--ink-2); font-size: 14.5px; }
+blockquote cite { display: block; font-style: normal; font-size: 12px; color: var(--ink-3); margin-top: 2px; }
+.sentiment { font-size: 13px; }
+.sentiment .pos { color: var(--good); } .sentiment .neg { color: var(--warn); }
+
+/* try / apply */
+.try { border-left: 4px solid var(--good); }
+.apply { border-left: 4px solid var(--accent); }
+.effort { font-size: 12px; color: var(--ink-3); }
+
+pre, code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; }
+code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+pre { background: var(--code-bg); padding: 12px 14px; border-radius: 8px; overflow-x: auto; line-height: 1.55; }
+pre code { background: none; padding: 0; }
+
+/* deep dive */
+details.deep { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin: 10px 0; }
+details.deep > summary { cursor: pointer; padding: 14px 18px; list-style: none; }
+details.deep > summary::-webkit-details-marker { display: none; }
+details.deep > summary h3 { display: inline; }
+details.deep > summary::after { content: "펼치기 ▾"; float: right; font-size: 12px; color: var(--ink-3); }
+details.deep[open] > summary::after { content: "접기 ▴"; }
+details.deep .body { padding: 0 18px 16px; border-top: 1px solid var(--line); }
+
+/* keyword radar */
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--ink-3); font-weight: 600; font-size: 12.5px; }
+.up { color: var(--good); font-weight: 600; } .down { color: var(--warn); } .new { color: var(--accent); font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+
+.sources { font-size: 13px; color: var(--ink-2); columns: 2; column-gap: 24px; }
+@media (max-width: 600px) { .sources { columns: 1; } }
+footer { margin-top: 56px; font-size: 12.5px; color: var(--ink-3); border-top: 1px solid var(--line); padding-top: 14px; }
+
+/* archive (index) */
+.archive { list-style: none; padding: 0; margin: 0; }
+.archive li a { display: grid; grid-template-columns: 100px 1fr; gap: 2px 16px; padding: 16px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.archive .wk { grid-row: span 2; font-family: "JetBrains Mono", monospace; color: var(--ink-3); font-size: 14px; }
+.archive .t { font-weight: 700; }
+.archive .d { color: var(--ink-2); font-size: 14px; }
+.badge { margin-left: 8px; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--accent); color: var(--surface); vertical-align: 2px; }
+@media (max-width: 520px) { .archive li a { grid-template-columns: 1fr; } .archive .wk { grid-row: auto; } }

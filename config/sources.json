@@ -1,0 +1,126 @@
+{
+  "lookback_days": 7,
+  "hackernews": {
+    "front_min_points": 150,
+    "front_limit": 80,
+    "keyword_min_points": 40,
+    "keywords": [
+      "LLM",
+      "AI agent",
+      "agents",
+      "Claude",
+      "OpenAI",
+      "Gemini",
+      "MCP",
+      "RAG",
+      "Kubernetes",
+      "DevOps",
+      "CI/CD",
+      "Terraform",
+      "observability",
+      "SaaS",
+      "Salesforce",
+      "TypeScript",
+      "Postgres",
+      "open source"
+    ],
+    "comments_for_top": 25,
+    "comments_per_story": 5
+  },
+  "reddit": {
+    "limit_per_sub": 15,
+    "subreddits": {
+      "ai": [
+        "LocalLLaMA",
+        "ClaudeAI",
+        "OpenAI",
+        "MachineLearning",
+        "artificial"
+      ],
+      "agent": [
+        "AI_Agents",
+        "LangChain",
+        "ChatGPTCoding",
+        "cursor"
+      ],
+      "dev": [
+        "programming",
+        "webdev",
+        "ExperiencedDevs",
+        "javascript"
+      ],
+      "devops": [
+        "devops",
+        "kubernetes",
+        "sre",
+        "Terraform"
+      ],
+      "saas": [
+        "SaaS",
+        "startups"
+      ],
+      "salesforce": [
+        "salesforce",
+        "SalesforceDeveloper",
+        "salesforceadmin"
+      ]
+    }
+  },
+  "rss": {
+    "salesforce": [
+      "https://www.salesforceben.com/feed/",
+      "https://engineering.salesforce.com/feed/",
+      "https://www.salesforce.com/news/feed/"
+    ],
+    "ai": [
+      "https://simonwillison.net/atom/everything/",
+      "https://www.latent.space/feed",
+      "https://huggingface.co/blog/feed.xml",
+      "https://openai.com/news/rss.xml",
+      "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    ],
+    "dev": [
+      "https://github.blog/feed/",
+      "https://feed.infoq.com/",
+      "https://blog.pragmaticengineer.com/rss/"
+    ],
+    "devops": [
+      "https://thenewstack.io/feed/",
+      "https://kubernetes.io/feed.xml",
+      "https://aws.amazon.com/blogs/devops/feed/"
+    ],
+    "saas": [
+      "https://www.saastr.com/feed/"
+    ]
+  },
+  "x_watchlist": {
+    "note": "X는 무료 방식만 사용: 웹 검색 + HN/Reddit에 인용된 x.com 링크로 간접 수집",
+    "accounts": [
+      "karpathy",
+      "simonw",
+      "swyx",
+      "AnthropicAI",
+      "OpenAI",
+      "GoogleDeepMind",
+      "bcherny",
+      "hwchase17",
+      "levelsio",
+      "kelseyhightower",
+      "mitchellh",
+      "Benioff",
+      "SalesforceDevs",
+      "salesforce"
+    ]
+  },
+  "web_check": {
+    "note": "RSS가 봇을 막는 사이트. 에이전트가 WebFetch/WebSearch로 직접 확인",
+    "pages": [
+      "https://developer.salesforce.com/blogs",
+      "https://admin.salesforce.com/blog",
+      "https://help.salesforce.com/s/articleView?id=release-notes.salesforce_release_notes.htm",
+      "https://www.anthropic.com/news",
+      "https://news.ycombinator.com/best"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pages_base_url": "https://dbals12.github.io/weekly-tech-brief",
+  "slack": {
+    "channel": "#weekly-tech-brief"
+  },
+  "notion": {
+    "database_title": "Weekly Tech Brief",
+    "parent_page_title": "Weekly Tech Brief 아카이브"
+  }
+}
