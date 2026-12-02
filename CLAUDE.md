@@ -28,7 +28,7 @@ python3 scripts/collect.py --week "$WEEK"
 - `data/keywords.json`(지난주까지의 키워드 언급 수 기록)이 있으면 읽는다.
 
 ### 2. 보완 수집 (WebSearch / WebFetch)
-- **Reddit**: raw.json의 reddit이 비었거나 errors에 reddit이 있으면, `sources.json`의 서브레딧별로 WebSearch를 돌린다(예: `r/salesforce top this week`, `site:reddit.com/r/LocalLLaMA` + 최근 주제). 카테고리마다 화제 글 3~5개를 확보한다.
+- **Reddit**: Reddit은 RSS·비인증 접근·신규 API 발급을 모두 막았다(2026-11). 직접 수집하지 말고 (1) raw.json의 HN 글 중 reddit.com 링크, (2) WebSearch로 `site:reddit.com/r/<서브레딧>` + 이번 주 핵심 주제를 검색해 찾은 글만 쓴다. reddit.com 페이지를 WebFetch로 긁거나 우회 수집 서비스는 쓰지 않는다. 찾지 못하면 리포트에 'Reddit 미수집'이라고 적는다.
 - **Salesforce 공식**: `sources.json`의 `web_check.pages`를 WebFetch해 지난 7일 안에 나온 글이나 릴리즈 소식을 찾는다. 릴리즈 시즌(Spring/Summer/Winter '2x)이면 비중을 높인다.
 - **X (무료 방식만)**:
   1) raw.json 안에서 `x.com`/`twitter.com` 링크를 찾는다.
