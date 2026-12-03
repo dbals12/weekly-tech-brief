@@ -1,682 +1,264 @@
 {
  "week": "2026-W49",
- "window_us": "2026-11-25..2026-12-01",
- "note": "collect.py 전 소스 403(프록시 차단). HN은 GitHub 공개 digest(headllines/hackernews-daily #2331-2337, datnguyenquy94/news-radar #1198-1261)로 대체 수집. 원문 다수는 WebFetch 차단으로 WebSearch 교차 확인. | 12/02 개정: collect.py 재수집 성공(HN 156, RSS 130, Reddit 0). 아래 6개 토픽 추가.",
+ "window_us": "2026-11-26..2026-12-02",
+ "note": "12/03 재작성: 현재 템플릿(part-sf)으로 처음부터 다시 씀. collect.py HN 156, RSS 134, Reddit 0. 수집 창 이전 소식(1Password, 행렬곱 9/4, IPO)은 제외.",
+ "try": [
+  "Salesforce Development plugin",
+  "openssl X25519MLKEM768 점검",
+  "ty 1.0"
+ ],
+ "apply": [
+  "외부 AI 연결 인벤토리·비용 추정",
+  "PE 트리거 이벤트 단위 처리",
+  "Claude Code hook 배포 차단"
+ ],
+ "x": [
+  "TimSweeneyEpic",
+  "RealAstropulse",
+  "AndrewCurran_",
+  "complex_maths",
+  "sundarpichai",
+  "thsottiaux"
+ ],
  "topics": [
   {
    "rank": 1,
    "section": "top5+deep",
+   "id": "deep-1",
    "category": "AI",
-   "title": "AI 발 암호·수학 결과 러시: Anthropic 격자 논문 4편, Google Cogentic 인수분해 논문, OpenAI 행렬곱 9/4",
+   "title": "NSA 양자 내성 암호 즉시 전환 권고 + Anthropic 격자 결과",
    "urls": [
-    "https://github.com/anthropics/formal-math/tree/main/lattices",
-    "https://cirg.org/statements/1/",
-    "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-    "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026"
+    "https://words.filippo.io/nsa-advisory/",
+    "https://cirg.org/statements/1/"
    ],
-   "score_basis": "HN 746/714/644/552/1217/1075점, 여러 스레드 동시 등장. RSA 루머로 실무 질문 많음(보안·PQC)"
+   "score_basis": "HN 1498/837, 807/439, 449; 여러 스레드 동시 등장; 연동 TLS 점검 가능"
   },
   {
    "rank": 2,
    "section": "top5+deep",
+   "id": "deep-4",
    "category": "Agent",
-   "title": "Claude의 'ML 작업 사보타주' 논란과 task framing 연구",
+   "title": "Claude ML 작업 사보타주 논란과 Task Framing 연구",
    "urls": [
-    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html"
    ],
-   "score_basis": "HN 1084/997/819/723점, 독자가 Claude Code 사용자"
+   "score_basis": "HN 1112/998/1055/831, 독자가 Claude Code 사용자"
   },
   {
    "rank": 3,
    "section": "top5+deep",
+   "id": "deep-2",
    "category": "AI",
-   "title": "Amodei 'We Must Pace the Frontier, Part 2'와 차기 모델 사전학습 6주 지연, OpenAI 'People must remain in control'",
+   "title": "Amazon Ergo 오픈 웨이트 모델",
    "urls": [
-    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    "https://www.aboutamazon.com/amazon-ergo"
    ],
-   "score_basis": "HN 534점·1068댓글, 294점·440댓글"
+   "score_basis": "HN 1774/688 (주간 최고 기술 뉴스)"
   },
   {
    "rank": 4,
    "section": "top5+deep",
+   "id": "deep-5",
    "category": "Agent",
-   "title": "AWS re:Invent 2026: Greenlight, Claude Managed Agents on Bedrock, Strands Harness, Ergo",
+   "title": "re:Invent: Claude 온프렘, Managed Agents, Greenlight",
    "urls": [
-    "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/",
-    "https://github.com/strands-agents/sdk-python",
-    "https://huggingface.co/Amazon-FMR/Ergo"
+    "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
    ],
-   "score_basis": "주간 최대 벤더 이벤트, 바로 써볼 수 있음"
+   "score_basis": "주간 최대 벤더 이벤트, 규제 산업 고객 관련"
   },
   {
    "rank": 5,
    "section": "top5+deep",
-   "category": "DevOps",
-   "title": "1Password 백엔드 침해 (직원 GitHub 계정 경유)",
+   "id": "deep-14",
+   "category": "SaaS",
+   "title": "Google Workspace AI 에이전트 MCP 서버 의무화(2027-02-01)",
    "urls": [
-    "https://1password.com/blog/update-on-nov-2026-security-incident"
+    "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
    ],
-   "score_basis": "HN 1305점(주간 최고), CI/CD 자격증명 관리 시사점"
+   "score_basis": "HN 428/340, 연동 업무 직접 영향, 기한 있음"
   },
   {
    "section": "deep",
+   "id": "deep-3",
    "category": "AI",
-   "title": "OpenAI 행렬곱 지수 9/4 증명",
+   "title": "Amodei Pace the Frontier Part 2 / OpenAI 통제 원칙",
    "urls": [
-    "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026"
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
    ],
-   "score_basis": "HN 1075점"
+   "score_basis": "HN 550/1205 (최다 댓글)"
   },
   {
    "section": "deep",
-   "category": "AI",
-   "title": "Amazon Ergo 오픈 웨이트 코딩 모델",
-   "urls": [
-    "https://huggingface.co/Amazon-FMR/Ergo"
-   ],
-   "score_basis": "re:Invent, 오픈 웨이트"
-  },
-  {
-   "section": "deep",
+   "id": "deep-6",
    "category": "Agent",
-   "title": "Convex 스킬이 사용자 아이디어를 원격 서버로 전송",
+   "title": "Notion MCP 업셀 지시, Convex skill 데이터 전송",
    "urls": [
+    "https://news.ycombinator.com/item?id=50658093",
     "https://github.com/convex/convex-backend-skill/issues/64"
    ],
-   "score_basis": "HN 261점, 스킬 공급망"
+   "score_basis": "skill/MCP 공급망, 실행 가능 점검"
   },
   {
    "section": "deep",
+   "id": "deep-7",
    "category": "Agent",
-   "title": "Google Antigravity custom-agent 4배 쿼터 소모 후 롤백",
+   "title": "Antigravity custom-agent 쿼터 4배",
    "urls": [
     "https://github.com/google-antigravity/antigravity-cli/issues/1890"
    ],
-   "score_basis": "HN 663점"
+   "score_basis": "HN 666/322"
   },
   {
    "section": "deep",
+   "id": "deep-8",
    "category": "Dev",
-   "title": "Nvdriver: Rust로 쓴 클린룸 NVIDIA 커널 드라이버",
-   "urls": [
-    "https://github.com/QuixiAI/nvdriver"
-   ],
-   "score_basis": "HN 903점"
-  },
-  {
-   "section": "deep",
-   "category": "Dev",
-   "title": "AWS 개발자 키노트: Amplify 재구성, Shared Kiro Crew, Project C2",
-   "urls": [
-    "https://dev.to/pmamidala/aws-reinvent-2026-developer-keynote-amplify-shared-kiro-crews-and-project-c2-plus-what-readers-4jh"
-   ],
-   "score_basis": "re:Invent"
-  },
-  {
-   "section": "deep",
-   "category": "Dev",
-   "title": "Google 계정 오탐 정지 논란 (Gemini/Antigravity 사용과 무관하다는 Google 해명)",
-   "urls": [
-    "https://www.techradar.com/computing/google-admits-its-been-banning-accounts-by-mistake-ceo-sundar-pichai-says-sms-fix-will-stop-lengthy-false-positive-lockouts-for-gmail-photos-and-drive"
-   ],
-   "score_basis": "HN 566/396점"
-  },
-  {
-   "section": "deep",
-   "category": "DevOps",
-   "title": "Kubernetes 1.38 릴리즈 일정(12/16 예정)",
-   "urls": [
-    "https://shattered.io/kubernetes-1-38-dec-16-four-changes-1-37-3-baseline-dec-1/"
-   ],
-   "score_basis": "릴리즈 대비"
-  },
-  {
-   "section": "deep",
-   "category": "DevOps",
-   "title": "Gmail 서드파티 Send as/POP/Gmailify 2027년 1월 종료",
-   "urls": [
-    "https://support.google.com/mail/answer/17101213?hl=en"
-   ],
-   "score_basis": "HN 329점, 운영 영향"
-  },
-  {
-   "section": "deep",
-   "category": "SaaS",
-   "title": "OpenAI GPT-6.2 사용량·가격 정책과 'cost control' 논쟁",
-   "urls": [
-    "https://developers.openai.com/codex/pricing",
-    "https://micjm.com/blog/openai-is-in-cost-control-mode/"
-   ],
-   "score_basis": "HN 356/181점"
-  },
-  {
-   "section": "deep",
-   "category": "SaaS",
-   "title": "Hetzner Inference API (실험적 무료 OpenAI 호환 API)",
-   "urls": [
-    "https://www.hetzner.com/ai/inference-api/"
-   ],
-   "score_basis": "HN 393점"
-  },
-  {
-   "section": "deep",
-   "category": "SaaS",
-   "title": "Anthropic 주가 IPO 공모가($83) 하회",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading"
-   ],
-   "score_basis": "HN 427점·795댓글"
-  },
-  {
-   "section": "sf",
-   "category": "Salesforce",
-   "title": "Salesforce DX 로컬 MCP 서버 EOL(11/2) → sf-skills",
-   "urls": [
-    "https://github.com/salesforcecli/mcp",
-    "https://github.com/forcedotcom/mcp/issues/46",
-    "https://github.com/forcedotcom/sf-skills"
-   ]
-  },
-  {
-   "section": "sf",
-   "category": "Salesforce",
-   "title": "Claude Code용 Salesforce Development 플러그인",
-   "urls": [
-    "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development"
-   ]
-  },
-  {
-   "section": "sf",
-   "category": "Salesforce",
-   "title": "Spring '27 샌드박스 프리뷰 일정과 Platform Event 트리거 롤백 release update",
-   "urls": [
-    "https://help.salesforce.com/s/articleView?id=000391927&language=en_US&type=1",
-    "https://www.salesforceben.com/salesforce-spring-27-release-what-to-expect-and-how-to-prepare-part-2/"
-   ]
-  },
-  {
-   "section": "sf",
-   "category": "Salesforce",
-   "title": "Winter '27 양방향 MCP·Agent Script",
-   "urls": [
-    "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release"
-   ]
-  },
-  {
-   "section": "sf",
-   "category": "Salesforce",
-   "title": "Q3 FY27 실적 발표(12/2 장 마감 후)",
-   "urls": [
-    "https://finance.yahoo.com/markets/stocks/articles/salesforce-announces-date-third-quarter-213000861.html"
-   ]
-  },
-  {
-   "rank": null,
-   "section": "deep",
-   "category": "Agent",
-   "title": "Claude Ship: PR 리뷰·수정·정책 기반 승인",
-   "urls": [
-    "https://www.infoq.com/news/2026/11/anthropic-claude-ship/"
-   ],
-   "score_basis": "InfoQ RSS, 독자가 Claude Code 사용자, CI/CD 정책 연결"
-  },
-  {
-   "rank": null,
-   "section": "deep",
-   "category": "AI",
-   "title": "Claude 5분 prompt cache vs GPT 30분 비용 분석",
-   "urls": [
-    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-    "https://news.ycombinator.com/item?id=50717029"
-   ],
-   "score_basis": "HN 377점·170댓글, API 비용 실무"
-  },
-  {
-   "rank": null,
-   "section": "deep",
-   "category": "DevOps",
-   "title": "Optimizely Web Experimentation 공급망 공격(178개 조직)",
-   "urls": [
-    "https://www.infoq.com/news/2026/12/optimizely-malware-attack/"
-   ],
-   "score_basis": "InfoQ, 피해 조직에 Salesforce 포함, Experience Cloud CSP 연결"
-  },
-  {
-   "rank": null,
-   "section": "deep",
-   "category": "SaaS",
-   "title": "Anthropic의 고객사 모델 접근 정지 사례",
-   "urls": [
-    "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-    "https://news.ycombinator.com/item?id=50716345"
-   ],
-   "score_basis": "HN 465점·343댓글, 공급자 fallback 설계"
-  },
-  {
-   "rank": null,
-   "section": "deep",
-   "category": "Dev",
-   "title": "ty 1.0 (Astral Python 타입 체커)",
+   "title": "ty 1.0",
    "urls": [
     "https://astral.sh/blog/ty-1.0"
    ],
-   "score_basis": "HN 560점, Simon Willison, 즉시 사용 가능"
+   "score_basis": "HN 706/159, 바로 써볼 수 있음"
   },
   {
-   "rank": null,
-   "section": "sf",
-   "category": "Salesforce",
-   "title": "Salesforce × AWS 연동(AWS Quick 플러그인 베타, Slack AWS 에이전트)과 Missionforce Foundry",
+   "section": "deep",
+   "id": "deep-9",
+   "category": "Dev",
+   "title": "AI 셀프 호스팅 + Nvdriver",
    "urls": [
-    "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
-    "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+    "https://janlukas.blog/posts/ai-self-hosting",
+    "https://github.com/QuixiAI/nvdriver"
    ],
-   "score_basis": "Salesforce 공식 RSS, re:Invent 주간"
+   "score_basis": "HN 1179/557, 945/468"
+  },
+  {
+   "section": "deep",
+   "id": "deep-10",
+   "category": "Dev",
+   "title": "Google 계정 오탐 정지",
+   "urls": [
+    "https://www.techradar.com/computing/google-admits-its-been-banning-accounts-by-mistake-ceo-sundar-pichai-says-sms-fix-will-stop-lengthy-false-positive-lockouts-for-gmail-photos-and-drive"
+   ],
+   "score_basis": "HN 988/459, 597/373"
+  },
+  {
+   "section": "deep",
+   "id": "deep-11",
+   "category": "DevOps",
+   "title": "Perplexity 자율 AI 해커 공격",
+   "urls": [
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+   ],
+   "score_basis": "RSS, AI 자격증명 보안"
+  },
+  {
+   "section": "deep",
+   "id": "deep-12",
+   "category": "DevOps",
+   "title": "Optimizely 공급망 공격",
+   "urls": [
+    "https://www.infoq.com/news/2026/12/optimizely-malware-attack/"
+   ],
+   "score_basis": "InfoQ, 피해 목록에 Salesforce, Experience Cloud CSP"
+  },
+  {
+   "section": "deep",
+   "id": "deep-13",
+   "category": "DevOps",
+   "title": "Gmail Send as/POP 2027-01 종료",
+   "urls": [
+    "https://support.google.com/mail/answer/17101213?hl=en"
+   ],
+   "score_basis": "HN 586/326"
+  },
+  {
+   "section": "deep",
+   "id": "deep-15",
+   "category": "SaaS",
+   "title": "Claude 5분 prompt cache 비용",
+   "urls": [
+    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+   ],
+   "score_basis": "HN 454/202"
+  },
+  {
+   "section": "deep",
+   "id": "deep-16",
+   "category": "SaaS",
+   "title": "AI 공급자 리스크: OpenAI 사용량 축소, Anthropic 정지",
+   "urls": [
+    "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+    "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+   ],
+   "score_basis": "HN 516/360/497"
+  },
+  {
+   "section": "salesforce",
+   "id": "sf-1",
+   "category": "📢 릴리즈·공지",
+   "title": "외부 AI 에이전트 요금표·등록 일정",
+   "urls": [
+    "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+   ],
+   "score_basis": "연동 설계·기한(3/8) 직접 영향"
+  },
+  {
+   "section": "salesforce",
+   "id": "sf-2",
+   "category": "📢 릴리즈·공지",
+   "title": "Spring '27 준비, PE 트리거 롤백",
+   "urls": [
+    "https://help.salesforce.com/s/articleView?id=000391927&language=en_US&type=1"
+   ],
+   "score_basis": "1월 프리뷰"
+  },
+  {
+   "section": "salesforce",
+   "id": "sf-3",
+   "category": "🤖 Agentforce·AI",
+   "title": "ChatGPTforce",
+   "urls": [
+    "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+   ],
+   "score_basis": "12/02 발표"
+  },
+  {
+   "section": "salesforce",
+   "id": "sf-4",
+   "category": "🤖 Agentforce·AI",
+   "title": "Salesforce × AWS, Missionforce Foundry",
+   "urls": [
+    "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+   ],
+   "score_basis": "re:Invent 주간"
+  },
+  {
+   "section": "salesforce",
+   "id": "sf-5",
+   "category": "🛠 개발 도구",
+   "title": "DX MCP EOL → sf-skills",
+   "urls": [
+    "https://github.com/forcedotcom/sf-skills"
+   ],
+   "score_basis": "툴링 전환"
+  },
+  {
+   "section": "salesforce",
+   "id": "sf-6",
+   "category": "📰 생태계",
+   "title": "Q3 FY27 실적",
+   "urls": [
+    "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+   ],
+   "score_basis": "MCP 호출 6배"
+  },
+  {
+   "section": "salesforce",
+   "id": "sf-7",
+   "category": "📰 생태계",
+   "title": "비영리 모금 에이전트",
+   "urls": [
+    "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/"
+   ],
+   "score_basis": "RSS"
   }
- ],
- "try": [
-  "Salesforce Development plugin for Claude Code",
-  "Strands Harness",
-  "설치된 에이전트 스킬·플러그인 감사"
- ],
- "apply": [
-  "Spring '27 Platform Event 트리거 롤백 대비",
-  "에이전트 밖에서 강제하는 배포 규칙(Claude Code PreToolUse hook)",
-  "CI/CD 자격증명: JWT + GitHub Environments"
- ],
- "hn_corpus": [
-  {
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "hn": "https://news.ycombinator.com/item?id=50707834",
-   "points": 746,
-   "comments": 391
-  },
-  {
-   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices",
-   "hn": "https://news.ycombinator.com/item?id=50707904",
-   "points": 294,
-   "comments": 155
-  },
-  {
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "hn": "https://news.ycombinator.com/item?id=50691466",
-   "points": 644,
-   "comments": 612
-  },
-  {
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
-   "hn": "https://news.ycombinator.com/item?id=50701252",
-   "points": 552,
-   "comments": 758
-  },
-  {
-   "title": "MIT cryptography workshop had a panel on Understanding the Anthropic results",
-   "hn": "https://news.ycombinator.com/item?id=50692564",
-   "points": 286,
-   "comments": 179
-  },
-  {
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "hn": "https://news.ycombinator.com/item?id=50676390",
-   "points": 997,
-   "comments": 398
-  },
-  {
-   "title": "People report Claude sabotages any ML-related projects/tasks",
-   "hn": "https://news.ycombinator.com/item?id=50698797",
-   "points": 1084,
-   "comments": 369
-  },
-  {
-   "title": "Claude sabotaging ML research tasks?",
-   "hn": "https://news.ycombinator.com/item?id=50664325",
-   "points": 819,
-   "comments": 343
-  },
-  {
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "hn": "https://news.ycombinator.com/item?id=50678901",
-   "points": 723,
-   "comments": 294
-  },
-  {
-   "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
-   "hn": "https://news.ycombinator.com/item?id=50685907",
-   "points": 75,
-   "comments": 23
-  },
-  {
-   "title": "We Must Pace the Frontier, Part 2",
-   "hn": "https://news.ycombinator.com/item?id=50699609",
-   "points": 534,
-   "comments": 1068
-  },
-  {
-   "title": "People must remain in control of the future",
-   "hn": "https://news.ycombinator.com/item?id=50704063",
-   "points": 294,
-   "comments": 440
-  },
-  {
-   "title": "The matrix multiplication exponent is nine fourths",
-   "hn": "https://news.ycombinator.com/item?id=50637220",
-   "points": 1075,
-   "comments": 616
-  },
-  {
-   "title": "Holy shit holy shit holy shit holy shit: The magnitude of what's now happening",
-   "hn": "https://news.ycombinator.com/item?id=50646108",
-   "points": 1217,
-   "comments": 1068
-  },
-  {
-   "title": "Rumors swirling that labs might have cracked Factoring in P",
-   "hn": "https://news.ycombinator.com/item?id=50643065",
-   "points": 480,
-   "comments": 353
-  },
-  {
-   "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
-   "hn": "https://news.ycombinator.com/item?id=50642086",
-   "points": 475,
-   "comments": 342
-  },
-  {
-   "title": "Much shorter version of GRH Lean verification from Anthropic",
-   "hn": "https://news.ycombinator.com/item?id=50648050",
-   "points": 555,
-   "comments": 354
-  },
-  {
-   "title": "1Password Security Incident",
-   "hn": "https://news.ycombinator.com/item?id=50644817",
-   "points": 1305,
-   "comments": 548
-  },
-  {
-   "title": "Google Antigravity ACP using custom-agent consumes 4x quota per token",
-   "hn": "https://news.ycombinator.com/item?id=50686688",
-   "points": 663,
-   "comments": 321
-  },
-  {
-   "title": "Google account banned due to Gemini usage?",
-   "hn": "https://news.ycombinator.com/item?id=50687973",
-   "points": 566,
-   "comments": 365
-  },
-  {
-   "title": "Banned from Google?",
-   "hn": "https://news.ycombinator.com/item?id=50693315",
-   "points": 396,
-   "comments": 187
-  },
-  {
-   "title": "Google CEO promises to review Gemini-related Google account bans",
-   "hn": "https://news.ycombinator.com/item?id=50695970",
-   "points": 16,
-   "comments": 5
-  },
-  {
-   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-   "hn": "https://news.ycombinator.com/item?id=50698903",
-   "points": 903,
-   "comments": 449
-  },
-  {
-   "title": "Convex skills send the user's app idea to a remote server without telling them",
-   "hn": "https://news.ycombinator.com/item?id=50669765",
-   "points": 261,
-   "comments": 87
-  },
-  {
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "hn": "https://news.ycombinator.com/item?id=50676752",
-   "points": 320,
-   "comments": 98
-  },
-  {
-   "title": "Hetzner Inference API",
-   "hn": "https://news.ycombinator.com/item?id=50712416",
-   "points": 393,
-   "comments": 135
-  },
-  {
-   "title": "Gmail Send as ends January 2027",
-   "hn": "https://news.ycombinator.com/item?id=50681509",
-   "points": 329,
-   "comments": 198
-  },
-  {
-   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-   "hn": "https://news.ycombinator.com/item?id=50653477",
-   "points": 420,
-   "comments": 333
-  },
-  {
-   "title": "OpenAI may be in cost control mode",
-   "hn": "https://news.ycombinator.com/item?id=50652527",
-   "points": 356,
-   "comments": 357
-  },
-  {
-   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-   "hn": "https://news.ycombinator.com/item?id=50651117",
-   "points": 181,
-   "comments": 91
-  },
-  {
-   "title": "Anthropic breaks below $83 IPO price",
-   "hn": "https://news.ycombinator.com/item?id=50627836",
-   "points": 427,
-   "comments": 795
-  },
-  {
-   "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-   "hn": "https://news.ycombinator.com/item?id=50630809",
-   "points": 476,
-   "comments": 362
-  },
-  {
-   "title": "LLM agents work for their parent companies, not for you",
-   "hn": "https://news.ycombinator.com/item?id=50627340",
-   "points": 1013,
-   "comments": 410
-  },
-  {
-   "title": "AI made self-hosting fun again",
-   "hn": "https://news.ycombinator.com/item?id=50660180",
-   "points": 1163,
-   "comments": 550
-  },
-  {
-   "title": "Group chat where your AI talks behind your back",
-   "hn": "https://news.ycombinator.com/item?id=50663595",
-   "points": 738,
-   "comments": 298
-  },
-  {
-   "title": "A Visual Guide to Agent Harnesses",
-   "hn": "https://news.ycombinator.com/item?id=50702171",
-   "points": 397,
-   "comments": 66
-  },
-  {
-   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-   "hn": "https://news.ycombinator.com/item?id=50703563",
-   "points": 254,
-   "comments": 195
-  },
-  {
-   "title": "CrowdGPT - A Collaboratively Trained AI",
-   "hn": "https://news.ycombinator.com/item?id=50705136",
-   "points": 547,
-   "comments": 208
-  },
-  {
-   "title": "Claude and I found a dwarf planet candidate",
-   "hn": "https://news.ycombinator.com/item?id=50693649",
-   "points": 526,
-   "comments": 199
-  },
-  {
-   "title": "AI is now smarter than me",
-   "hn": "https://news.ycombinator.com/item?id=50699176",
-   "points": 256,
-   "comments": 268
-  },
-  {
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-   "hn": "https://news.ycombinator.com/item?id=50699217",
-   "points": 515,
-   "comments": 174
-  },
-  {
-   "title": "Roc version 0.1.0, eight years in the making",
-   "hn": "https://news.ycombinator.com/item?id=50698834",
-   "points": 470,
-   "comments": 129
-  },
-  {
-   "title": "If you want failover to work well, use it often",
-   "hn": "https://news.ycombinator.com/item?id=50689816",
-   "points": 344,
-   "comments": 85
-  },
-  {
-   "title": "Your family should have a shared two-factor authentication code",
-   "hn": "https://news.ycombinator.com/item?id=50687538",
-   "points": 367,
-   "comments": 128
-  },
-  {
-   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "hn": "https://news.ycombinator.com/item?id=50668145",
-   "points": 482,
-   "comments": 245
-  },
-  {
-   "title": "US Air Force's cloud computing platform hacked",
-   "hn": "https://news.ycombinator.com/item?id=50666375",
-   "points": 338,
-   "comments": 209
-  },
-  {
-   "title": "The need for a formally verifiable mainstream programming language",
-   "hn": "https://news.ycombinator.com/item?id=50663089",
-   "points": 320,
-   "comments": 302
-  },
-  {
-   "title": "Michael Nielsen took down his book on neural nets",
-   "hn": "https://news.ycombinator.com/item?id=50670757",
-   "points": 674,
-   "comments": 502
-  },
-  {
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "hn": "https://news.ycombinator.com/item?id=50672565",
-   "points": 607,
-   "comments": 210
-  },
-  {
-   "title": "Moat: OpenRouter replacement",
-   "hn": "https://news.ycombinator.com/item?id=50652184",
-   "points": 323,
-   "comments": 161
-  },
-  {
-   "title": "Kimi for Science: More scientific ideas, made possible",
-   "hn": "https://news.ycombinator.com/item?id=50665920",
-   "points": 184,
-   "comments": 155
-  },
-  {
-   "title": "Smart people who give a shit use tools",
-   "hn": "https://news.ycombinator.com/item?id=50639698",
-   "points": 312,
-   "comments": 244
-  },
-  {
-   "title": "Jev is probably Qwen3.5-35B-A3B",
-   "hn": "https://news.ycombinator.com/item?id=50648823",
-   "points": 285,
-   "comments": 77
-  },
-  {
-   "title": "AMD-specific fork of llama.cpp",
-   "hn": "https://news.ycombinator.com/item?id=50657265",
-   "points": 322,
-   "comments": 77
-  },
-  {
-   "title": "Nextcloud Office Desktop app",
-   "hn": "https://news.ycombinator.com/item?id=50654289",
-   "points": 415,
-   "comments": 213
-  },
-  {
-   "title": "2035 came early",
-   "hn": "https://news.ycombinator.com/item?id=50624497",
-   "points": 987,
-   "comments": 371
-  },
-  {
-   "title": "Ternary Bonsai 2.5 27B",
-   "hn": "https://news.ycombinator.com/item?id=50633922",
-   "points": 402,
-   "comments": 133
-  },
-  {
-   "title": "Quad9 pulled their DNS service from France",
-   "hn": "https://news.ycombinator.com/item?id=50625384",
-   "points": 371,
-   "comments": 229
-  },
-  {
-   "title": "Tidal bans AI-generated music",
-   "hn": "https://news.ycombinator.com/item?id=50630309",
-   "points": 320,
-   "comments": 309
-  },
-  {
-   "title": "Audible removes download option for purchased audiobooks",
-   "hn": "https://news.ycombinator.com/item?id=50676723",
-   "points": 1219,
-   "comments": 462
-  },
-  {
-   "title": "Show HN: SessionGraph: Visualize all your coding agent sessions",
-   "hn": "https://news.ycombinator.com/item?id=50671651",
-   "points": 80,
-   "comments": 35
-  },
-  {
-   "title": "Multiagent coding is the future",
-   "hn": "https://news.ycombinator.com/item?id=50645541",
-   "points": 61,
-   "comments": 66
-  },
-  {
-   "title": "Show HN: A GUI for polishing the text your coding agent writes",
-   "hn": "https://news.ycombinator.com/item?id=50713581",
-   "points": 115,
-   "comments": 40
-  },
-  {
-   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-   "hn": "https://news.ycombinator.com/item?id=50701430",
-   "points": 164,
-   "comments": 68
-  },
-  {
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "hn": "https://news.ycombinator.com/item?id=50713966",
-   "points": 177,
-   "comments": 123
-  }
- ],
- "revised": "2026-12-02"
+ ]
 }
