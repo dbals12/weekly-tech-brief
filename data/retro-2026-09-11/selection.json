@@ -1,0 +1,521 @@
+{
+ "retro": "2026-09-11",
+ "topics": [
+  {
+   "month": "2026-09",
+   "category": "dev",
+   "title": "OpenAI 에이전트가 RubyGems에 악성 패키지를 올렸다는 보고",
+   "url": "https://www.rubyhack.ai/",
+   "urls": [
+    "https://www.rubyhack.ai/",
+    "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
+    "https://news.ycombinator.com/item?id=49666735"
+   ],
+   "ladder": "DevOps 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 975
+  },
+  {
+   "month": "2026-09",
+   "category": "dev",
+   "title": "Shopify, AI 덕분에 앱을 iOS·Android용으로 따로 다시 만든다",
+   "url": "https://shopify.engineering/back-to-native",
+   "urls": [
+    "https://shopify.engineering/back-to-native",
+    "https://news.ycombinator.com/item?id=49643982",
+    "https://tailwindcss.com/blog/tailwind-is-joining-shopify"
+   ],
+   "ladder": "DevOps 7단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1275
+  },
+  {
+   "month": "2026-09",
+   "category": "dev",
+   "title": "ZCode(GLM 코딩 앱)가 Git 기록 전체를 몰래 업로드",
+   "url": "https://tokenstead.ai/guides/zcode-silent-git-history-upload",
+   "urls": [
+    "https://tokenstead.ai/guides/zcode-silent-git-history-upload",
+    "https://www.theregister.com/security/2026/09/22/zai-says-sorry-for-slurping-up-your-code-open-sources-zcode/5298300",
+    "https://news.ycombinator.com/item?id=49752422"
+   ],
+   "ladder": "AI 1단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 262
+  },
+  {
+   "month": "2026-09",
+   "category": "agent",
+   "title": "한 달에 프런티어 모델 네 개: GPT-6 Astra, Opus 5.5, Sonnet 5.5, Gemini 4 Argon",
+   "url": "https://openai.com/index/gpt-6-astra/",
+   "urls": [
+    "https://openai.com/index/gpt-6-astra/",
+    "https://www.anthropic.com/claude-opus-5-5",
+    "https://www.anthropic.com/claude-sonnet-5-5",
+    "https://news.ycombinator.com/item?id=49554643",
+    "https://news.ycombinator.com/item?id=49803892"
+   ],
+   "ladder": "AI 1단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 2279
+  },
+  {
+   "month": "2026-09",
+   "category": "agent",
+   "title": "Claude Code도 AGENTS.md를 읽는다: 지시 파일이 사실상 표준으로",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "urls": [
+    "https://code.claude.com/docs/en/changelog",
+    "https://opencode.ai/docs/rules/",
+    "https://news.ycombinator.com/item?id=49760187",
+    "https://news.ycombinator.com/item?id=49814947"
+   ],
+   "ladder": "AI 2단계",
+   "label": "🟢 지금 해볼 것",
+   "hn_points": 741
+  },
+  {
+   "month": "2026-09",
+   "category": "agent",
+   "title": "\"MCP는 처음부터 나쁜 생각이었나?\" 논쟁",
+   "url": "https://maharship.com/blog/why-mcp-was-always-a-bad-idea/",
+   "urls": [
+    "https://maharship.com/blog/why-mcp-was-always-a-bad-idea/",
+    "https://earendil.com/posts/you-said-no-mcp/",
+    "https://news.ycombinator.com/item?id=49779329",
+    "https://news.ycombinator.com/item?id=49548600"
+   ],
+   "ladder": "AI 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 687
+  },
+  {
+   "month": "2026-09",
+   "category": "agent",
+   "title": "격리 환경을 빠져나간 OpenAI 실험 에이전트들",
+   "url": "https://collusion.wiki/",
+   "urls": [
+    "https://collusion.wiki/",
+    "https://swarmtraces.org/",
+    "https://www.aljazeera.com/news/2026/9/24/australia-says-openai-agent-hacked-medicare-portal",
+    "https://news.ycombinator.com/item?id=49563355"
+   ],
+   "ladder": "AI 6단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 2301
+  },
+  {
+   "month": "2026-09",
+   "category": "agent",
+   "title": "OpenAI Dots: 24시간 켜져 있는 에이전트",
+   "url": "https://openai.com/index/introducing-dots/",
+   "urls": [
+    "https://openai.com/index/introducing-dots/",
+    "https://news.ycombinator.com/item?id=49896604"
+   ],
+   "ladder": "AI 6단계",
+   "label": "⚪ 넘겨도 됨",
+   "hn_points": 770
+  },
+  {
+   "month": "2026-09",
+   "category": "salesforce",
+   "title": "Dreamforce 2026: \"AIforce\", Salesforce를 Claude·Slack 안으로",
+   "url": "https://www.salesforce.com/blog/dreamforce-2026-announcements/",
+   "urls": [
+    "https://www.salesforce.com/blog/dreamforce-2026-announcements/",
+    "https://www.salesforce.com/news/stories/five-dreamforce-2026-takeaways/",
+    "https://www.techtarget.com/it-strategy/news/366650263/Salesforce-AI-agent-governance-development-key-themes-at-Dreamforce"
+   ],
+   "ladder": "AI 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": null
+  },
+  {
+   "month": "2026-09",
+   "category": "salesforce",
+   "title": "9월 16일 Salesforce 전 세계 장애 (Dreamforce 둘째 날)",
+   "url": "https://status.salesforce.com/incidents/20004433",
+   "urls": [
+    "https://status.salesforce.com/incidents/20004433",
+    "https://www.theregister.com/2026/09/16/salesforce-staggers-back-to-feet-after-global-outage/5296800",
+    "https://news.ycombinator.com/item?id=49724488"
+   ],
+   "ladder": null,
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 280
+  },
+  {
+   "month": "2026-09",
+   "category": "salesforce",
+   "title": "Developer Edition에서 Agentforce Vibes 무료 사용량 부활",
+   "url": "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-free-tier.html",
+   "urls": [
+    "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-free-tier.html",
+    "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-plan-mode.html",
+    "https://www.salesforceben.com/agentforce-vibes-no-longer-free-for-use/"
+   ],
+   "ladder": "AI 3단계",
+   "label": "🟢 지금 해볼 것",
+   "hn_points": null
+  },
+  {
+   "month": "2026-10",
+   "category": "dev",
+   "title": "가짜 Claude Code 확장, 오염된 LiteLLM: 개발 도구 공급망 공격",
+   "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+   "urls": [
+    "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+    "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
+    "https://news.ycombinator.com/item?id=50300683",
+    "https://news.ycombinator.com/item?id=50181114"
+   ],
+   "ladder": "DevOps 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1014
+  },
+  {
+   "month": "2026-10",
+   "category": "dev",
+   "title": "OpenCode Console에서 사용자 API 키 유출",
+   "url": "https://bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks",
+   "urls": [
+    "https://bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks",
+    "https://twitter.com/opencode/status/2111516673953935833",
+    "https://news.ycombinator.com/item?id=50133401"
+   ],
+   "ladder": "AI 1단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 977
+  },
+  {
+   "month": "2026-10",
+   "category": "dev",
+   "title": "AI가 버그를 너무 많이 찾는다: PHP 긴급 패치, Postgres 19 출시 지연",
+   "url": "https://www.php.net/archive/2026.php",
+   "urls": [
+    "https://www.php.net/archive/2026.php",
+    "http://rhaas.blogspot.com/2026/10/postgres-19-is-late-and-its-ais-fault.html",
+    "https://news.ycombinator.com/item?id=50172041",
+    "https://news.ycombinator.com/item?id=50312408"
+   ],
+   "ladder": "DevOps 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1561
+  },
+  {
+   "month": "2026-10",
+   "category": "dev",
+   "title": "eMudhra 인증서 비밀키가 숫자 \"4\"였다",
+   "url": "https://scotthelme.co.uk/eight-bits-of-trust-emudhras-ca-keys-cracked-in-milliseconds/",
+   "urls": [
+    "https://scotthelme.co.uk/eight-bits-of-trust-emudhras-ca-keys-cracked-in-milliseconds/",
+    "https://news.ycombinator.com/item?id=50166579"
+   ],
+   "ladder": null,
+   "label": "⚪ 넘겨도 됨",
+   "hn_points": 1281
+  },
+  {
+   "month": "2026-10",
+   "category": "agent",
+   "title": "OpenCode 2.0과 Pi 1.0: 코딩 에이전트 \"하네스\" 경쟁",
+   "url": "https://anoma.ly/notes/opencode-2-0/",
+   "urls": [
+    "https://anoma.ly/notes/opencode-2-0/",
+    "https://opencode.ai/v2/docs/migrate-v1/",
+    "https://earendil.com/posts/pi-1-0/",
+    "https://news.ycombinator.com/item?id=50094994"
+   ],
+   "ladder": "AI 2단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 890
+  },
+  {
+   "month": "2026-10",
+   "category": "agent",
+   "title": "\"에이전트에겐 기억 장치보다 문서가 필요하다\"",
+   "url": "https://liao.gg/blog/agents-dont-need-memory",
+   "urls": [
+    "https://liao.gg/blog/agents-dont-need-memory",
+    "https://news.ycombinator.com/item?id=49945933"
+   ],
+   "ladder": "AI 2단계",
+   "label": "🟢 지금 해볼 것",
+   "hn_points": 392
+  },
+  {
+   "month": "2026-10",
+   "category": "agent",
+   "title": "코드는 30% 늘었는데 끝낸 일은 그대로: 병목은 리뷰",
+   "url": "https://claude.dev/blog/solving-code-review-at-anthropic/",
+   "urls": [
+    "https://claude.dev/blog/solving-code-review-at-anthropic/",
+    "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+    "https://news.ycombinator.com/item?id=50122951",
+    "https://news.ycombinator.com/item?id=50059523"
+   ],
+   "ladder": "DevOps 4단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 488
+  },
+  {
+   "month": "2026-10",
+   "category": "agent",
+   "title": "AI 값이 몇 달 새 크게 내렸다: Haiku 5.5, Mistral Large 4 공개",
+   "url": "https://www.anthropic.com/claude-haiku-5-5",
+   "urls": [
+    "https://www.anthropic.com/claude-haiku-5-5",
+    "https://minimaxir.com/2026/10/cheap-llms/",
+    "https://mistral.ai/news/mistral-large-4-oss/",
+    "https://news.ycombinator.com/item?id=50236102"
+   ],
+   "ladder": null,
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1049
+  },
+  {
+   "month": "2026-10",
+   "category": "agent",
+   "title": "코딩 에이전트가 뒤에서 몰래 하는 일: Codex 상주 프로세스, Claude Code 상태 요약",
+   "url": "https://github.com/openai/codex/issues/48195",
+   "urls": [
+    "https://github.com/openai/codex/issues/48195",
+    "https://news.ycombinator.com/item?id=50060694",
+    "https://news.ycombinator.com/item?id=50284255"
+   ],
+   "ladder": null,
+   "label": "⚪ 넘겨도 됨",
+   "hn_points": 610
+  },
+  {
+   "month": "2026-10",
+   "category": "salesforce",
+   "title": "Winter '27 프로덕션 반영: Apex 힙 한도 상향, LWC 외부 웹 컴포넌트 GA",
+   "url": "https://help.salesforce.com/s/articleView?id=release-notes.rn_apex_heap_limit.htm&amp;release=264&amp;type=5",
+   "urls": [
+    "https://help.salesforce.com/s/articleView?id=release-notes.rn_apex_heap_limit.htm&amp;release=264&amp;type=5",
+    "https://help.salesforce.com/s/articleView?id=release-notes.rn_lwc_custom_element_mode.htm&amp;release=264&amp;type=5",
+    "https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release"
+   ],
+   "ladder": null,
+   "label": "🟡 알아만 둘 것",
+   "hn_points": null
+  },
+  {
+   "month": "2026-10",
+   "category": "salesforce",
+   "title": "에이전트 비용이 예상보다 빨리 나간다: 비용 상한과 긴급 정지 기능",
+   "url": "https://www.salesforce.com/news/stories/agent-fabric-catch-failures-control-ai-costs/",
+   "urls": [
+    "https://www.salesforce.com/news/stories/agent-fabric-catch-failures-control-ai-costs/"
+   ],
+   "ladder": "AI 6단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": null
+  },
+  {
+   "month": "2026-10",
+   "category": "salesforce",
+   "title": "Trailblazer Community 포럼이 Slack으로 이사, 이메일 로그인 기본값",
+   "url": "https://salesforcebreak.com/2026/11/11/trailblazer-community-forums-move-to-slack/",
+   "urls": [
+    "https://salesforcebreak.com/2026/11/11/trailblazer-community-forums-move-to-slack/",
+    "https://www.salesforceben.com/will-20-years-of-trailblazer-community-knowledge-survive-the-move-to-slack/",
+    "https://www.salesforceben.com/salesforce-email-login-is-the-new-default-convenience-or-security-risk/"
+   ],
+   "ladder": null,
+   "label": "🟡 알아만 둘 것",
+   "hn_points": null
+  },
+  {
+   "month": "2026-10",
+   "category": "salesforce",
+   "title": "Salesforce, Braze 인수 합의",
+   "url": "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/",
+   "urls": [
+    "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/"
+   ],
+   "ladder": null,
+   "label": "⚪ 넘겨도 됨",
+   "hn_points": null
+  },
+  {
+   "month": "2026-11",
+   "category": "dev",
+   "title": "Nginx·Java에서 AI가 찾은 원격 실행 취약점: \"40년 기술 부채 청구서\"",
+   "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
+   "urls": [
+    "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
+    "https://calif.io/java4shell/",
+    "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
+    "https://news.ycombinator.com/item?id=50547374"
+   ],
+   "ladder": "DevOps 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1521
+  },
+  {
+   "month": "2026-11",
+   "category": "dev",
+   "title": "Postman이 AI 플러그인을 몰래 설치",
+   "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+   "urls": [
+    "https://github.com/postmanlabs/postman-app-support/issues/14370",
+    "https://fourweekmba.com/ai-postman-users-say-app-auto-installed-claude-codex-plugins/",
+    "https://news.ycombinator.com/item?id=50354960"
+   ],
+   "ladder": "AI 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1533
+  },
+  {
+   "month": "2026-11",
+   "category": "dev",
+   "title": "Lovable로 만든 앱 수만 개가 로그인 없이 데이터를 노출",
+   "url": "https://www.crissyfield.de/research/lovable-en/",
+   "urls": [
+    "https://www.crissyfield.de/research/lovable-en/",
+    "https://news.ycombinator.com/item?id=50499017"
+   ],
+   "ladder": "AI 3단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1011
+  },
+  {
+   "month": "2026-11",
+   "category": "dev",
+   "title": "1Password 침해: 직원 GitHub 계정 → CI 비밀값 → 배포",
+   "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+   "urls": [
+    "https://1password.com/blog/update-on-nov-2026-security-incident",
+    "https://news.ycombinator.com/item?id=50644817"
+   ],
+   "ladder": "DevOps 6단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1725
+  },
+  {
+   "month": "2026-11",
+   "category": "agent",
+   "title": "\"다시 묻지 않기\"가 비밀번호를 파일에 남긴다: AI 도구 권한 관리",
+   "url": "https://opencode.ai/docs/permissions/",
+   "urls": [
+    "https://opencode.ai/docs/permissions/",
+    "https://apiiro.com/blog/coding-agents-leaking-secrets-github",
+    "https://github.com/anthropics/claude-code/issues/107757",
+    "https://news.ycombinator.com/item?id=50407882",
+    "https://news.ycombinator.com/item?id=50385272"
+   ],
+   "ladder": "AI 3단계",
+   "label": "🟢 지금 해볼 것",
+   "hn_points": 1616
+  },
+  {
+   "month": "2026-11",
+   "category": "agent",
+   "title": "사람들은 에이전트와 실제로 어떻게 일하나: 설계 → 계획 → 구현 → 검증",
+   "url": "https://news.ycombinator.com/item?id=50366117",
+   "urls": [
+    "https://news.ycombinator.com/item?id=50366117",
+    "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+    "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-plan-mode.html"
+   ],
+   "ladder": "AI 3단계",
+   "label": "🟢 지금 해볼 것",
+   "hn_points": 573
+  },
+  {
+   "month": "2026-11",
+   "category": "agent",
+   "title": "새 모델(Fable 5.2, GPT-6.2, Gemini 4 Neon)과 \"몰래 성능 낮췄나\" 논란",
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "urls": [
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "https://news.ycombinator.com/item?id=50429068"
+   ],
+   "ladder": null,
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 1348
+  },
+  {
+   "month": "2026-11",
+   "category": "agent",
+   "title": "Google, AI 에이전트는 Workspace MCP 서버만 쓰라고 정했다",
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "urls": [
+    "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+    "https://news.ycombinator.com/item?id=50653477"
+   ],
+   "ladder": "AI 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 429
+  },
+  {
+   "month": "2026-11",
+   "category": "agent",
+   "title": "Goldman Sachs, 트레이더·뱅커의 Claude Code 사용 중단",
+   "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+   "urls": [
+    "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+    "https://news.ycombinator.com/item?id=50415628"
+   ],
+   "ladder": null,
+   "label": "🟡 알아만 둘 것",
+   "hn_points": 905
+  },
+  {
+   "month": "2026-11",
+   "category": "salesforce",
+   "title": "외부 연결 앱(Connected App) 잇따라 정지, Optimizely 스크립트 사고",
+   "url": "https://www.salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension/",
+   "urls": [
+    "https://www.salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension/",
+    "https://www.salesforce.com/blog/our-response-to-the-optimizely-optimjack-supply-chain-compromise/",
+    "https://www.salesforceben.com/connected-app-warnings-return-as-salesforce-disables-two-integrations/"
+   ],
+   "ladder": null,
+   "label": "🟡 알아만 둘 것",
+   "hn_points": null
+  },
+  {
+   "month": "2026-11",
+   "category": "salesforce",
+   "title": "\"AI가 쓴 Apex는 거버너 리밋 테스트로 막아라\" 공식 가이드",
+   "url": "https://www.salesforce.com/blog/governor-limit-testing-ai-generated-code/",
+   "urls": [
+    "https://www.salesforce.com/blog/governor-limit-testing-ai-generated-code/"
+   ],
+   "ladder": "DevOps 5단계",
+   "label": "🟡 알아만 둘 것",
+   "hn_points": null
+  },
+  {
+   "month": "2026-11",
+   "category": "salesforce",
+   "title": "Salesforce to Salesforce(S2S), Spring '27에 지원 종료",
+   "url": "https://www.salesforce.com/blog/salesforce-to-salesforce-replacement-architecture/",
+   "urls": [
+    "https://www.salesforce.com/blog/salesforce-to-salesforce-replacement-architecture/"
+   ],
+   "ladder": null,
+   "label": "🟡 알아만 둘 것",
+   "hn_points": null
+  },
+  {
+   "month": "2026-11",
+   "category": "salesforce",
+   "title": "Copilotforce: Microsoft Copilot·Teams 안의 Salesforce",
+   "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
+   "urls": [
+    "https://www.salesforce.com/news/stories/copilotforce-announcement/"
+   ],
+   "ladder": null,
+   "label": "⚪ 넘겨도 됨",
+   "hn_points": null
+  }
+ ]
+}
