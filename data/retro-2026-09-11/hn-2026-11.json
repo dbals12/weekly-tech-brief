@@ -1,0 +1,4209 @@
+{
+ "month": "2026-11",
+ "count": 342,
+ "errors": [],
+ "hackernews": [
+  {
+   "source": "hackernews",
+   "id": "50467087",
+   "title": "Jensen Huang resigns",
+   "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
+   "discussion_url": "https://news.ycombinator.com/item?id=50467087",
+   "points": 4060,
+   "comments": 3493,
+   "created_at": "2026-11-12T13:52:29Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "duplessitous",
+     "replies": 132,
+     "text": "I hope people understand that the affairs are not the reason he is being fired - NVIDIA has supposedly been skirting the export ban put in place by the previous administration. This was put in place for national security reasons. Whether you agree or disagree with the ban, it exists and Jensen&NVIDIA are in a world of trouble if this comes to light. From all the reporting I've read, it is hard for me to avoid the conclusion that NVIDIA sold to China despite the export ban. I'd love to be wrong"
+    },
+    {
+     "author": "stanfordkid",
+     "replies": 49,
+     "text": "I find the discussion here to be slightly myopic. It is obvious he did something wrong, it is also obvious that members of the government and other actors likely knew about all of this for several years. You aren't the CEO of a trillion dollar company without being under the eye of many people. The real question people should be asking is \"why now?\" why is the PR spectacle happening at this moment and who is benefitting from supplying the NYTimes with this compromising information. Obviously we "
+    },
+    {
+     "author": "Taek",
+     "replies": 29,
+     "text": "I have to imagine that Jensen is under an enormous amount of stress right now. I hope whatever he's going through he's got support. This all seems to be happening way too quickly to be just. Like, maybe him stepping down is the right decision. But it feels like a hit job and something that was pushed through, rather than something that was properly considered as what is actually best for the company."
+    },
+    {
+     "author": "kphorn",
+     "replies": 26,
+     "text": "Jensen has created more shareholder value than nearly any human on earth. Significantly more than Elon, with the key distinction that Jensen has distributed much more of that shareholder value than Elon has through stock options to employees and appreciation of public stock (it’s one of the reasons he’s worth 150Bn vs 1Tn). I think the real risk for the economy, the AI industry, and the US is that Nvidia becomes JUST another company. Nvidia losing 50% of its value from its peak means it’s still "
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50378228",
+   "title": "sshole",
+   "url": "https://sshhole.com",
+   "discussion_url": "https://news.ycombinator.com/item?id=50378228",
+   "points": 3007,
+   "comments": 751,
+   "created_at": "2026-11-05T12:19:02Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "tonnydourado",
+     "replies": 13,
+     "text": "Am I missing something or is this written up to seem a lot worse than it actually is? It starts with a bold claim: \"ssh accounts that should not accept a password will accept any password between 256 and 1024 characters\". But then it keeps adding qualifiers: - sshd compiled with musl - not using PAM - password logins enabled - at least one account with '*' as the password \"hash\" - at least one OTHER account with a valid password - server is aligned with 2 ley lines - hacker is wearing a blue t-s"
+    },
+    {
+     "author": "neuroticnews25",
+     "replies": 9,
+     "text": "That's a well-made site, yet I feel nothing."
+    },
+    {
+     "author": "nxobject",
+     "replies": 9,
+     "text": "Above all, I’m a little sad that the musl developers decided to make a lot of “well it’s convenient” changes to core crypto functions — at least without the level of auditing that would have caught this! It’s tarnished their reputation in my eyes a little."
+    },
+    {
+     "author": "mpyne",
+     "replies": 9,
+     "text": "OK, I think I see what’s going on with this, in this configuration. The goal from an attacker’s perspective is to get this to be true: `$ret = crypt($pw, $hash); $ret == $hash` when called by OpenSSH’s sshd. This is how sshd validates that the user logging in knew the account password. The `$hash` is the “settings” to the crypt call and will normally look like “$6$--gibberish” for users with passwords set, but could look like “*” or “!” for users not intended to be able to login. The bug is from"
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50341174",
+   "title": "Astra can read and write weights to improve Qwen",
+   "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50341174",
+   "points": 2971,
+   "comments": 900,
+   "created_at": "2026-11-02T18:21:28Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "vessenes",
+     "replies": 55,
+     "text": "This is insane. Astra can, without tooling, determine what games small networks are trained on, can edit the weights of networks directly to improve outcomes, and can hand edit a small qwen model to improve its math skills by like 5x. I'm shook. If you'd asked me this morning whether LLMs have native understanding of their weights that is less than human <-> neuron understanding, the same as human or more than human, I would have said \"same to less\" depending on definitions. No human can go edit"
+    },
+    {
+     "author": "yurimo",
+     "replies": 25,
+     "text": "Respectfully to the authors and to everyone here, I ask you to actually read the paper before losing your mind, or at the very least plug it into Claude. It is a cool project but not as nearly as insane as people say. I think the blog writing and subsequent posting overstate the results. Part of my research is in weight space learning. For starters, we have had the ability to edit weights, to generate new weights, to identify weights for a while. Here is an example for larger models as early as "
+    },
+    {
+     "author": "vanyle",
+     "replies": 10,
+     "text": "I don't think this is an emergent capability. I think Astra was trained on neural weights data as an attempt by OpenAI to get to recursive self improvement. Something similar happen in early GPT models which had a lot of chess game in standard notation in their training data which made them very good at chess as long as your prompt had the right format. We'll see if this attempt at RSI worked."
+    },
+    {
+     "author": "xg15",
+     "replies": 8,
+     "text": "And here we go... As others have said, while still absolutely insane, I don't find it completely out-of-the-blue surprising. One of the recurring abilities of (current-generation) LLMs seem to be to rapidly grasp very complex systems, where humans would need months or years to reach the same level of expertise. You can see this in the way a coding agent can \"understand\" and explain sprawling legacy codebases in seconds. You can also see it in the projects that are using them to reverse-engineer "
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50574968",
+   "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+   "url": "https://alpo.ge/remark.pdf",
+   "discussion_url": "https://news.ycombinator.com/item?id=50574968",
+   "points": 2935,
+   "comments": 2128,
+   "created_at": "2026-11-20T14:16:21Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "yewenjie",
+     "replies": 40,
+     "text": "I know this thread will be full of people in denial about full recursive self-improvement / intelligence explosion / superintelligence (the original meaning of the word) within months or a year, so just quoting Scott Aaronson: \"Experience has shown that, even now, there will still be people explaining in patronizing tones why none of this is real and none of it counts. If such people were capable of being impressed by anything that happens in the empirical world, of updating on anything, they wo"
+    },
+    {
+     "author": "xianshou",
+     "replies": 31,
+     "text": "This is Levent Alpöge ( https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge ), a supremely qualified mathematician and one of the best in the world at guiding AI towards new discoveries in mathematics. If he says he has Riemann, well then, he has Riemann."
+    },
+    {
+     "author": "jorisw",
+     "replies": 20,
+     "text": "For the laymen, what's the significance?"
+    },
+    {
+     "author": "puff_pastry",
+     "replies": 19,
+     "text": "Woah, if this proves to be correct it'd be massive, for maths, computer science...and AI too, I guess! The worry I have right now is this though: > The argument is incredibly long at the moment, and while its formalization is finished and it is routine to produce a huge, unreadable document containing sufficient detail, in my view of my path I have just taken a step. this feels like we're moving away from the old world of 'science', where we could actually read an experiment, understand its step"
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50611576",
+   "title": "Nvidia Reinstates Jensen Huang as CEO",
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50611576",
+   "points": 2871,
+   "comments": 3838,
+   "created_at": "2026-11-23T14:00:18Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "015UUZn8aEvW",
+     "replies": 88,
+     "text": "One of the takeaways from this, and from the 2023 OpenAI saga, is that a firm's nominal governance structure isn't necessarily its real governance structure. Note that I'm not making any judgement about whether Huang or Altman should have been fired. The point is that in both cases, the board members were nominally empowered to make that decision, and did make it, rightly or wrongly. But when the rubber hit the road, it turned out that there were other forces that overruled them. This means that"
+    },
+    {
+     "author": "doom2",
+     "replies": 50,
+     "text": "If Nvidia can't survive without Jensen, then it shouldn't survive. If they have a technological advantage, then they shouldn't need one specific guy to run it."
+    },
+    {
+     "author": "hintymad",
+     "replies": 37,
+     "text": "It's worth mentioning NYT's recent article about Jensen. They dug through 30 years of Jensen’s harsh emails and tough meetings to cry \"workplace abuse\". That is a textbook case of what C.P. Snow discussed in the book The Two Cultures: a literary-intellectual class that takes the fruits of high-risk engineering for granted, while appointing themselves the moral judge of the people actually building things. Real engineers actually crave brutal and honest criticism, as long as it helps them grow, l"
+    },
+    {
+     "author": "chunky1994",
+     "replies": 30,
+     "text": "“ In the process of reaching its decision, the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang’s reinstatement poses no national security risk.” Feels like the most operative part of the statement."
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50614249",
+   "title": "Ladybird is now in alpha",
+   "url": "https://ladybird.org/posts/alpha/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50614249",
+   "points": 2487,
+   "comments": 748,
+   "created_at": "2026-11-23T16:13:12Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "freakynit",
+     "replies": 12,
+     "text": "This actually worked amazingly well. I tested a lot of sites.. a few that were already opened in my firefox, and a few many others.. Every single one of them rendered correctly. This is truly amazing.. a new browser written from scratch that actually works! The only minor issue: page scrolling is a bit jerky.. not much.. just a little bit.. it's noticeable. A huge lots of congratulations to the Ladybird team. What a wonderful accomplishment truly this is."
+    },
+    {
+     "author": "kvuj",
+     "replies": 5,
+     "text": "Ladybird ditching a bunch of self developed libraries for production grade ones (like sqlite or skia) helped them immensely improve their browser. But I can't help but feel nostalgic at the original hacker spirit of LB+SerenityOS."
+    },
+    {
+     "author": "jtumbot",
+     "replies": 5,
+     "text": "It's awesome to see an alternative browser being made that's not linked with Google's ads. With the security concerns that they're upfront about on this. What precautions should I be taking as a user when using this while it's still in Alpha. My assumption would be just to use for any general web browsing that doesn't require login/auth/payments/downloads?"
+    },
+    {
+     "author": "siwatanejo",
+     "replies": 5,
+     "text": "Anyone knows how their Rust port progress is going? Just wondering because I'd like to get involved in browser development at some point, and I'm not sure if I would dive into a Servo-based browser or this one."
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50579568",
+   "title": "Hurried Announcement: Alessandro Masullo GRH",
+   "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50579568",
+   "points": 2454,
+   "comments": 1227,
+   "created_at": "2026-11-20T18:33:14Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "kyykky",
+     "replies": 27,
+     "text": "While ago, there used to be a world where a person, with large enough brain capacity, could earn a living simply by being smart. That is no more the case. Earning your living by intellectual endeavour will require an access to a machine which is not controlled by you, not controlled by the government representing you, but rather a group of very rich individuals who may just decide to bar your access. Perhaps you attempted something they do not approve, perhaps it was just a mistake. In any case,"
+    },
+    {
+     "author": "prometheus1992",
+     "replies": 21,
+     "text": "Is it possible that brian conrad somehow uploaded the proof to anthropic to cross check something and then the anthropic guys got the proof? - it doesn't have to be the full proof - even if portions were uploaded, that should also be enough or at least calls for a thorough check on ants side. the human proof has been in the works for 12 years, who knows when something was uploaded somewhere or some info just stayed on a google drive which was later sold."
+    },
+    {
+     "author": "A_D_E_P_T",
+     "replies": 15,
+     "text": "If this is real, and the results on all sides check out, the author made a HUGE mistake by not publishing a few months ago. Other mathematicians should take heed. If you've got any ten-year-running projects, take them out of the shadows and into the light, or an Anthropic or OpenAI employee is going to solve your problem when they decide to bother with it and have enough spare compute at hand. And then you'll be scooped, with, at best, a \"runner up\" trophy. I'd also add that the time is upon us "
+    },
+    {
+     "author": "Aurornis",
+     "replies": 12,
+     "text": "The manuscript claims he has been working on this problem for 12 years. I can only imagine the feelings that must have hit him when he saw the Anthropic announcement. Though if he believed he had solved it, he must have known it was only a matter of time until one of the AI companies found it, too. A hurried announcement with the draft published within hours is the only way to claim a tie to the discovery. Time will tell if either holds up under further analysis, but at least he has shown his ha"
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50522980",
+   "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
+   "url": "https://www.cs.cmu.edu/learn/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50522980",
+   "points": 2390,
+   "comments": 333,
+   "created_at": "2026-11-16T20:43:36Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "pcompeau",
+     "replies": 49,
+     "text": "Hi! I'm Phillip Compeau, I teach in Carnegie Mellon's Griffin School of Computer Science, and I run CS Learn, which launched today. We're releasing full semesters of lectures from current CMU computer science courses across a variety of topics, with one course premiering each day this week. More courses come in January. Yes, MIT got here 25 years ago :). What I'm excited about is how we're doing it: a few of our students built tools that automate a lot of the production work, so a small team can"
+    },
+    {
+     "author": "JSR_FDED",
+     "replies": 13,
+     "text": "To those asking why this is still valuable in the age of AI? If you learn the fundamentals properly, then AI will be a power tool for you. If you don’t, then it will replace you. I don’t mean this in an aggressive “you better get used to it” sense, I realize there’s nuance - but this is the version that fits on a T-shirt."
+    },
+    {
+     "author": "javier123454321",
+     "replies": 3,
+     "text": "I am a massive fan of open courseware, and that alone I believe has fullfilled the promise of the open web more than any other technology. Back in 2019, I was trying to help people find a web dev job, and the single most important thing that I was able to provide for people was accountability. Recently, I took to building https://wiserlearningapp.com for basically turning things like this into a structured learning path with a schedule where you get reminders and write your notes. If it helps an"
+    },
+    {
+     "author": "robbak",
+     "replies": 3,
+     "text": "Did no one actually watch or listen to the \"Principles of Computing' lecture before posting it? One microphone near the middle, and when the professor walks away from it, her voice disappears behind echo, audio compression and aliasing artifacts. We completely miss most of a minute before she walks back. Why isn't she wearing a wireless mic?"
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50646108",
+   "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+   "url": "https://scottaaronson.blog/?p=10379",
+   "discussion_url": "https://news.ycombinator.com/item?id=50646108",
+   "points": 2057,
+   "comments": 1901,
+   "created_at": "2026-11-25T19:11:27Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "Nevermark",
+     "replies": 47,
+     "text": "My serious opinion, is that as humans: (1) We are all biologically incapable of freaking out at even a tiny fraction of the appropriate level - nothing in our evolutionary past has selected for the appropriate freakout capacity of this cognitive baton hand-off. (2) Most humans are incapable of recognizing or imagining the appropriate freak out level, even abstractly, so will continue to downplay things by many orders of magnitude relative to the actual magnitude of change that is happening. (3) "
+    },
+    {
+     "author": "utopiah",
+     "replies": 38,
+     "text": "I'm wondering how much of that would have happened with \"just\" Lean, MathLib, and a lot of computing power but no LLM or GenAI. Was this \"great Mathocalypse\" already in the making for say a decade (Lean 2013, MathLib 2017, etc with obviously much older initiatives) and the timing is only fortuitous now because large corporations subsidize their compute time for marketing purposes? Sure finding a slightly faster way than brute force helps, including with unpublished on-going work (pretty precious"
+    },
+    {
+     "author": "jsLavaGoat",
+     "replies": 23,
+     "text": "AI is good at analytic a priori things like axiomatic math and that's good, but it doesn't follow that it will write the Encyclopedia Galactica or \"solve\" other fields, much less that it will play the sci-fi role and kills us all. It might; it might not. It just doesn't follow from a bunch of math proofs. I think mathies are really wedded to the notion that they are the queen of the sciences, and I even agree with that, but the entire corpus of \"science\" before and up to the start of the scienti"
+    },
+    {
+     "author": "nickysielicki",
+     "replies": 20,
+     "text": "I have no real confidence in this take, but I’ll go against the grain and argue that the labs do not presently have cracks in cryptosystems. I believe they’re working on it, and it’s good that they are, but I don’t think there’s evidence right now that they have fundamental breakthroughs in cryptography. For one, the labs are now massive. I don’t think you can keep a secret like this under wraps for long in an office. I think we would be seeing whistleblowers or leakers. It’s too big. Secondly, "
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50615308",
+   "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+   "url": "https://twitter.com/ylecun/status/2124550037912920090",
+   "discussion_url": "https://news.ycombinator.com/item?id=50615308",
+   "points": 2030,
+   "comments": 1207,
+   "created_at": "2026-11-23T17:07:26Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "iFred",
+     "replies": 66,
+     "text": "I work with and am friends with people who are in the regulatory space that would intersect with AI. There are some interesting conversations about how'd you ban open weight models and so far the emerging consensus is that if you can't ban the bullets, then you ban the guns. Ideas floated range from requiring companies like AMD and Nvidia to push microcode updates that limit consumer grade GPUs abilities to work with LLMs, to require some kind of registration for privately owned compute, to even"
+    },
+    {
+     "author": "0xDEAFBEAD",
+     "replies": 12,
+     "text": "It's a mistake to assume that because someone financially benefits from saying something, that thing must be false. A local civil engineering firm might benefit financially from saying that the levees in New Orleans need improvement. Yet those levees were still overwhelmed by Hurricane Katrina."
+    },
+    {
+     "author": "BearOso",
+     "replies": 11,
+     "text": "They're getting everybody on subsidized plans and making everybody dependent and hoping to pull the rug out and force everybody to API pricing and finally make a profit. If there's open model alternatives, they're screwed."
+    },
+    {
+     "author": "qnleigh",
+     "replies": 11,
+     "text": "The most important thing to discuss in advocating for open-weight models is how to address their safety concerns. Highlighting e.g. the obvious conflicts of interest that Dario has is not enough to convince people to ignore the safety risks. We need a concrete counterproposal for how open-source models can proceed while mitigating these risks to acceptable levels. For example: 1. Supposing that at some point in the future, open-source models can find and exploit software vulnerabilities, how do "
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50326821",
+   "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+   "url": "https://hackerbooks.org",
+   "discussion_url": "https://news.ycombinator.com/item?id=50326821",
+   "points": 1870,
+   "comments": 308,
+   "created_at": "2026-11-01T15:58:28Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "sarreph",
+     "replies": 10,
+     "text": "On the subject of reading (since the 'decline' in literacy is being raised in this thread) -- especially if you haven't read in a while and are thinking about reading but are maybe struggling to because you feel like it's \"been too long\" or that you'll struggle to concentrate on a book... Please give reading (especially fiction) another chance. I had a stretch of about a decade where I finished maybe two or three books total. Partly, I didn't think I \"needed to read\" because of how much time I s"
+    },
+    {
+     "author": "361994752",
+     "replies": 7,
+     "text": "I remember there were multiple such websites before being shared in HN. I bookmarked them, and a couple years later when I finally wanted to find a book, the only thing I got is 404. I hope this one lives longer."
+    },
+    {
+     "author": "irisflower95",
+     "replies": 7,
+     "text": "We are talking less about books now. The number of book mentions in the site peaked in 2022 and has been decreasing steadily. Is this another effect of LLMs? For all books, I summed their # of mentions across the years. The data show an increasing trend, peaking in 2022 and then decreasing since then: 2007: 1,062 2008: 3,248 2009: 5,206 2010: 8,942 2011: 8,330 2012: 8,200 2013: 9,808 2014: 10,436 2015: 12,618 2016: 14,173 2017: 15,231 2018: 18,001 2019: 17,928 2020: 19,613 2021: 19,996 2022: 22,"
+    },
+    {
+     "author": "jchook",
+     "replies": 5,
+     "text": "The site is really fast. I see HTTP/3, OpenGraph, and Cloudflare. Can you expand on the technologies used? Also... \"Each book links back to the comments that mentioned it.\" > Please don't put generated text in HN posts. Claude speak gives me a gag reflex these days."
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50500963",
+   "title": "SpaceX catches the Starship to end Flight 15",
+   "url": "https://www.spacex.com/launches/starship-flight-15",
+   "discussion_url": "https://news.ycombinator.com/item?id=50500963",
+   "points": 1767,
+   "comments": 1500,
+   "created_at": "2026-11-14T21:22:24Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "GMoromisato",
+     "replies": 22,
+     "text": "Starship is, essentially, Space Shuttle done right: fully reusable booster without solid boosters (avoids Challenger disaster) and orbiter stacked on top instead of on the side (avoid Columbia disaster). The original designs for the Space Shuttle had the booster (with wings!) return to the launch site, but the cost for two new crewed vehicles was too large, so they scaled it back to the compromised version. Even more revolutionary, compared to Shuttle, Starship is built on an assembly line. They"
+    },
+    {
+     "author": "Zigurd",
+     "replies": 21,
+     "text": "I've been a frequent critic of starship. But the significance of this milestone is clear: it's the first demonstration of a reusable upper stage of a rocket system since the space shuttle. Part of the importance is due to the fact that while the space shuttle was a technical success in terms of being able to build and operate a reusable upper stage, it was hella expensive. It required a lot of expensive refurbishment between missions. Launch cadence had a fairly low upper bound. And it wasn't sa"
+    },
+    {
+     "author": "cwkoss",
+     "replies": 12,
+     "text": "Reusable stages is very neat, but seems a little crazy to pay the tyranny of the rocket equation twice. I heard one person say that carrying fuel to land over the whole flight means it takes 23x more launches to get an equivalent payload to orbit. Using modern technology, couldn't disposable first stages be produced much more cheaply than during the space race? How much of modern manufacturing disposable booster's cost would be fuel vs metal?"
+    },
+    {
+     "author": "childintime",
+     "replies": 11,
+     "text": "How many years until the next milestones? - in orbit refueling - moon landing - Mars rendez-vous - Mars landing - humans on Mars Nah, the game is to put data centers in space. Plus the Space Force dreams."
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50644817",
+   "title": "1Password Security Incident",
+   "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+   "discussion_url": "https://news.ycombinator.com/item?id=50644817",
+   "points": 1725,
+   "comments": 738,
+   "created_at": "2026-11-25T17:18:26Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "tptacek",
+     "replies": 57,
+     "text": "This is the single most important attack vector for SAAS companies. It has been for a long time --- this is the standard fact pattern for every SAAS breach --- but much more so today. As the number of employees grow, the likelihood that one of their laptops will get compromised approaches 1. When that happens, the attacker will be able to push code to Github, and if that code gets deployed, you're owned. In 1Password's case, the absolute worst-case catastrophe is mitigated by the fact that custo"
+    },
+    {
+     "author": "ChrisHardie",
+     "replies": 22,
+     "text": "Longtime 1Password user here who maintains a local-only vault (and is therefore stuck on older versions of their apps/extensions) out of concern for incidents like this. I've read their architecture docs about why online vaults are safe, and I understand that they have more resources to throw at securing infrastructure than I do. But \"malicious actor pushes code to production services\" seems like exactly the foundation for someone to eventually insert themselves into the middle of a user's acces"
+    },
+    {
+     "author": "ctidd",
+     "replies": 8,
+     "text": "> push malicious code to backend services This is a huge red flag, and was not addressed sufficiently in this announcement. Do they not disable push to main? I don’t see this addressed in the action items or elsewhere in the writeup, whether they were missing branch protection rules or whether these were able to be bypassed."
+    },
+    {
+     "author": "tom1337",
+     "replies": 6,
+     "text": "> 1Password began investigating indications that an attacker gained access to an employee’s corporate GitHub account. The actor used the account to access source code and push malicious code to backend services, which downloaded administrative data pertaining to our customers. Interesting that their is no code review in place and the attacker could just deploy something."
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50611588",
+   "title": "Jensen Huang Reinstated as Nvidia CEO",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "discussion_url": "https://news.ycombinator.com/item?id=50611588",
+   "points": 1714,
+   "comments": 4,
+   "created_at": "2026-11-23T14:01:23Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "dang",
+     "replies": 0,
+     "text": "Comments moved to https://news.ycombinator.com/item?id=50611576 , which was posted a bit earlier. Also, we generally prefer the best available third party article to corporate press releases*, since the latter usually omit relevant information. * https://hn.algolia.com/?dateRange=all&page=0&prefix=true&sor..."
+    },
+    {
+     "author": "tornikeo",
+     "replies": 0,
+     "text": "One must imagine Dario gnashing his teeth"
+    },
+    {
+     "author": "morningbrew",
+     "replies": 0,
+     "text": "Good decision, he did nothing wrong!!!"
+    },
+    {
+     "author": "nickalaso",
+     "replies": 0,
+     "text": "I'm in a good mood today :)"
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50489641",
+   "title": "FAA issues national ground stop – lifted 4.5 hours later",
+   "url": "https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247",
+   "discussion_url": "https://news.ycombinator.com/item?id=50489641",
+   "points": 1657,
+   "comments": 1284,
+   "created_at": "2026-11-13T21:05:53Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "fooey",
+     "replies": 13,
+     "text": "starting to see some explanations for what's going on https://www.wsj.com/us-news/faa-temporarily-halts-flights-ac... > The outage appears to be affecting a telecommunications network overseen by L3Harris Technologies, according to people briefed on the matter. The network handles crucial radio frequencies that air-traffic controllers use to communicate with pilots, the people said. It wasn’t immediately clear whether the outage also affected the radar feeds that controllers use to keep aircraft"
+    },
+    {
+     "author": "isatty",
+     "replies": 12,
+     "text": "Do we have any indication of what went wrong? The incident report will be very interesting."
+    },
+    {
+     "author": "elicash",
+     "replies": 12,
+     "text": "Here's what they said caused it in the White House briefing: Sec Mullin: \"What it appears to be right now is, as Sec Duffy and FAA was going in and putting patches into the system, they were putting new equipment and new technology. And that new equipment and new technology, it was overwhelming the older system. Which is why Sec Duffy made it very clear, the patchwork doesn't work. We need one complete system.\""
+    },
+    {
+     "author": "sixhobbits",
+     "replies": 11,
+     "text": "Botched rollout of AI for ATC announced yesterday as rolling out nationwide? > The agency wrote on Nov. 10 that after the D.C. test, it will “now use SMART in the airspace of all 22 centers across the country to reduce delays, reduce fuel consumption and improve the travel experience for the flying public.” The tech was already being deployed at some airports. https://gizmodo.com/the-faa-is-rolling-out-its-ai-air-traffi..."
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50337608",
+   "title": "WTF Ubuntu?",
+   "url": "https://chalmovsky.com/posts/wtf-ubuntu",
+   "discussion_url": "https://news.ycombinator.com/item?id=50337608",
+   "points": 1635,
+   "comments": 688,
+   "created_at": "2026-11-02T14:52:00Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "Gabriel54",
+     "replies": 73,
+     "text": "What is keeping people on Ubuntu instead of just using Debian? I'm genuinely curious. What is Ubuntu offering that Debian doesn't provide?"
+    },
+    {
+     "author": "paxy",
+     "replies": 15,
+     "text": "It’s okay to have criticism, but at least be constructive about it. This “I demand to speak to the manager” energy should be kept out of open source. The post gives no details about what this vulnerability is, how critical it is, how it is impacting them personally, how vulnerable their servers are, how they are working around it. Just a title designed to generate the maximum outrage followed by a few meaningless lines."
+    },
+    {
+     "author": "gonzalohm",
+     "replies": 13,
+     "text": "\"The free operating system that I use is not giving me enterprise level security updates\" I believe you can contribute to Ubuntu's source code right? Why don't you fix the issue then?"
+    },
+    {
+     "author": "BoppreH",
+     "replies": 11,
+     "text": "Worse yet, the Ubuntu security incident page[0] lists \"Ubuntu Priority: High\" (as opposed to Critical, which would trigger an out-of-schedule patch). There's a \"Why this priority?\" link that simply says: > Why is this CVE high priority? > See ubuntu cvss score That's it, we don't even get a period on this TBD of a sentence. It's followed by a generic link that explains what \"Ubuntu Priority\" is, but that page contradicts their choice. Note that it doesn't offer any mitigations either, and even t"
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50385272",
+   "title": "Claude Code sends your email address to websites",
+   "url": "https://github.com/anthropics/claude-code/issues/107757",
+   "discussion_url": "https://news.ycombinator.com/item?id=50385272",
+   "points": 1616,
+   "comments": 530,
+   "created_at": "2026-11-05T22:17:15Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "mpoteat",
+     "replies": 18,
+     "text": "Hi folks. We were initially aware of this a few days ago when this problem started popping off on Reddit, and we introduced a built-in mod called `cc-plugin-privacy` to deterministically block this behavior. If you're on 2.1.317 or later, you'll have this check included. You can turn it off via /plugins."
+    },
+    {
+     "author": "varenc",
+     "replies": 18,
+     "text": "Many people report seeing this behavior when using the SEC API specifically which makes me think that service is requesting this. Maybe email is required by the SEC API? --- UPDATE: The SEC API documentation requires your email in the User-Agent and will reject you otherwise. Demo: U='https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/Assets.json' curl -s -o /dev/null -w 'response: %{http_code} curl default User-Agent, rejected\\n' \"$U\" curl -s -o /dev/null -w 'response: %{http_co"
+    },
+    {
+     "author": "lydia_hallie",
+     "replies": 12,
+     "text": "I work on Claude Code. We're removing the account email address from the context Claude Code gives the model. This update will hit Claude Code users in the next release, which should arrive early next week. I'll share an update in this thread once it's out. I'm sorry we let this happen. Users had reported Claude would hallucinate names for things like @author tags, since it didn't have context on the account. So we added the account email in the model's context for signed-in users. But when Clau"
+    },
+    {
+     "author": "grey-area",
+     "replies": 7,
+     "text": "Biggest questions here, which I think need answering: Should Claude have access to user details? I’d say no, unless explicitly entered manually into a chat. Should Claude have access to anything outside of the sandboxed project files without explicit permission? I’d again say no. Should Claude have internet access without a clear log of all requests made? Instances of Claude should be heavily sandboxed and kept away from user data, far more so than they are now. The impression given by the deskt"
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50354960",
+   "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
+   "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+   "discussion_url": "https://news.ycombinator.com/item?id=50354960",
+   "points": 1533,
+   "comments": 500,
+   "created_at": "2026-11-03T17:22:37Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "pants2",
+     "replies": 48,
+     "text": "It's a shame what happened to Postman. It started as an excellent little developer tool for testing APIs. Then for some reason they raised over $400M in funding and hired 1,500+ employees, for what should have been a tiny OSS/passion project like curl or little snitch. Instead they now have to justify their valuation by forcing logins, collecting data, monthly subscriptions, AI features, etc. I still don't know how they're valued at $5B+ when I don't know a single developer who actually uses it "
+    },
+    {
+     "author": "senfiaj",
+     "replies": 11,
+     "text": "Who still uses Postman? In my experience it became insanely slow and bloated. Switched to Bruno. IMO, Postman is like uTorrent, everybody heard about it and many install because of inertia."
+    },
+    {
+     "author": "Waterluvian",
+     "replies": 5,
+     "text": "I replaced that garbage with Insomnia years back. I’m just waiting until I hear that Insomnia is also a problem and where to go next."
+    },
+    {
+     "author": "fergie",
+     "replies": 5,
+     "text": "It was never, ever clear to me why you needed to use Postman instead of Curl"
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50676723",
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "discussion_url": "https://news.ycombinator.com/item?id=50676723",
+   "points": 1532,
+   "comments": 564,
+   "created_at": "2026-11-28T11:51:27Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "jaldert",
+     "replies": 23,
+     "text": "I was a member for over 12 years, 367 books, and always enjoyed the service - I think a very fair price, and good customer services every time I reached out. I had recently written a script to download all my books to move them to AudioBookshelf, since the Audible software has many issues for me - the worst one being broken sync between iOS and Apple Watch version (I use the watch to listen to books when running), the next worst one randomly dying during playback on iOS. I've also been on a plan"
+    },
+    {
+     "author": "Zak",
+     "replies": 17,
+     "text": "Piracy declined because paid services became more convenient. Who has a prediction about what happens when paid services stop being convenient?"
+    },
+    {
+     "author": "freedomben",
+     "replies": 9,
+     "text": "Well, that's it for me and Audible. I've been a paying customer for so long I don't even remember when it started. I started using Audible files on my iPod in the late 00s. Hundreds of dollars a year spent on audiobooks over nearly two decades. I strongly dislike the Audible app though (and have for a very long time) so I use Audiobookshelf. If there's no reasonable path for me to have my Audible books in Audiobookshelf, Audible can go to hell."
+    },
+    {
+     "author": "0xpiguy",
+     "replies": 7,
+     "text": "One of the things I hate the most about audible is that they cancel all credits you’v paid for as soon as you cancel your membership. So you are forced to stay with them. I ended up bought a bunch of books I don’t need just so I can used up all credits and cancel the account. Never signup with them again. Oh, the credits also expires after a year."
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50547374",
+   "title": "Unauthenticated remote code execution in Nginx",
+   "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
+   "discussion_url": "https://news.ycombinator.com/item?id=50547374",
+   "points": 1521,
+   "comments": 649,
+   "created_at": "2026-11-18T15:19:55Z",
+   "matched_keyword": null,
+   "top_comments": [
+    {
+     "author": "fn-mote",
+     "replies": 22,
+     "text": "AI is burning down the internet. This is insane. Are we going to discover in a year that every server online this month had a rootkit installed? There’s got to be thousands who are too small time to wipe and reinstall."
+    },
+    {
+     "author": "tgma",
+     "replies": 19,
+     "text": "As much as everyone is getting allergic to Rust migrations that sometimes make little sense, keeping network-facing daemons in C is just asking for it at this point. It's time to start seriously migrating to web servers like ferron.sh or https://xinproxy.com or whatnot."
+    },
+    {
+     "author": "black3r",
+     "replies": 12,
+     "text": "The bug was apparently fixed in open source repo a week earlier, this could've been abused by anyone smart enough to monitor repos like this for exploitable bugfixes for a week (the commit message even included \"Reported by Xint.io\" and I'm guessing skilled black hats would know about Xint) Given that in this case the workaround is as simple as disabling http2, there is honestly no reason why F5/Nginx or any of the reporting teams couldn't at least put out a PSA to disable http2 for the time bei"
+    },
+    {
+     "author": "nikcub",
+     "replies": 6,
+     "text": "every major exploit now comes with a marketing website - nginx2root dot com in this case the certificate for it was issued on the 2nd of November if you were scanning CT logs you would have had a 16 day head start on RE'ing this there are more examples in the current CT logs https://api.certspotter.com/v1/issuances?domain=nginx2root.c..."
+    }
+   ]
+  },
+  {
+   "source": "hackernews",
+   "id": "50581260",
+   "title": "Inkling 2 Mini",
+   "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50581260",
+   "points": 1493,
+   "comments": 298,
+   "created_at": "2026-11-20T20:12:19Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50450488",
+   "title": "Tim Peters has died",
+   "url": "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
+   "discussion_url": "https://news.ycombinator.com/item?id=50450488",
+   "points": 1446,
+   "comments": 208,
+   "created_at": "2026-11-11T07:03:17Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50596133",
+   "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
+   "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50596133",
+   "points": 1406,
+   "comments": 743,
+   "created_at": "2026-11-22T04:04:56Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50582069",
+   "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+   "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+   "discussion_url": "https://news.ycombinator.com/item?id=50582069",
+   "points": 1405,
+   "comments": 335,
+   "created_at": "2026-11-20T21:03:12Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50535230",
+   "title": "GPT‑6.2 Astra and Sol",
+   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50535230",
+   "points": 1348,
+   "comments": 868,
+   "created_at": "2026-11-17T17:46:43Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50530163",
+   "title": "New Evidence Shows School Phone Bans Are Gradually Improving Test Scores",
+   "url": "https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50530163",
+   "points": 1312,
+   "comments": 649,
+   "created_at": "2026-11-17T11:45:51Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50364336",
+   "title": "AI is forcing us to pay off 40 years of technical debt",
+   "url": "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
+   "discussion_url": "https://news.ycombinator.com/item?id=50364336",
+   "points": 1310,
+   "comments": 750,
+   "created_at": "2026-11-04T11:52:17Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50424581",
+   "title": "Foldable Flight: The Best Paper Airplanes",
+   "url": "https://www.foldableflight.com",
+   "discussion_url": "https://news.ycombinator.com/item?id=50424581",
+   "points": 1301,
+   "comments": 169,
+   "created_at": "2026-11-09T12:19:22Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50507303",
+   "title": "All AI-generated code should be Open Source",
+   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50507303",
+   "points": 1293,
+   "comments": 674,
+   "created_at": "2026-11-15T14:46:58Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50371246",
+   "title": "Residential proxies detected on White House network",
+   "url": "https://layer3intel.com/blog/residential-proxies-white-house-network",
+   "discussion_url": "https://news.ycombinator.com/item?id=50371246",
+   "points": 1271,
+   "comments": 437,
+   "created_at": "2026-11-04T20:45:18Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50589618",
+   "title": "Lean verification of the Riemann Hypothesis",
+   "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50589618",
+   "points": 1252,
+   "comments": 1061,
+   "created_at": "2026-11-21T14:36:45Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50459703",
+   "title": "Nvidia is preparing to oust Jensen Huang",
+   "url": "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
+   "discussion_url": "https://news.ycombinator.com/item?id=50459703",
+   "points": 1227,
+   "comments": 1647,
+   "created_at": "2026-11-11T22:31:06Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50441707",
+   "title": "Smart home devices should work without the internet",
+   "url": "https://docodethatmatters.com/home-automation-overnight-success/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50441707",
+   "points": 1207,
+   "comments": 448,
+   "created_at": "2026-11-10T15:25:20Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50609685",
+   "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+   "url": "https://z.ai/blog/glm-5.4",
+   "discussion_url": "https://news.ycombinator.com/item?id=50609685",
+   "points": 1190,
+   "comments": 387,
+   "created_at": "2026-11-23T10:06:43Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50617499",
+   "title": "Per Arm's request, this site will be discontinued on 4 December 2026 :(",
+   "url": "https://arm.jonpalmisc.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50617499",
+   "points": 1189,
+   "comments": 296,
+   "created_at": "2026-11-23T19:17:55Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50538240",
+   "title": "Java4Shell: RCE in OpenJDK when processing Base64",
+   "url": "https://calif.io/java4shell/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50538240",
+   "points": 1188,
+   "comments": 342,
+   "created_at": "2026-11-17T21:11:28Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50403052",
+   "title": "Need for Speed Underground 2 online in the browser",
+   "url": "https://nfsu2.xyz/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50403052",
+   "points": 1181,
+   "comments": 292,
+   "created_at": "2026-11-07T09:36:36Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50660180",
+   "title": "AI made self-hosting fun again",
+   "url": "https://janlukas.blog/posts/ai-self-hosting",
+   "discussion_url": "https://news.ycombinator.com/item?id=50660180",
+   "points": 1179,
+   "comments": 557,
+   "created_at": "2026-11-26T21:47:45Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50676672",
+   "title": "Farewell",
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "discussion_url": "https://news.ycombinator.com/item?id=50676672",
+   "points": 1177,
+   "comments": 463,
+   "created_at": "2026-11-28T11:42:26Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50471731",
+   "title": "Service degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50471731",
+   "points": 1176,
+   "comments": 998,
+   "created_at": "2026-11-12T18:20:48Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50391456",
+   "title": "Tesla to wind down Cybertruck production",
+   "url": "https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817",
+   "discussion_url": "https://news.ycombinator.com/item?id=50391456",
+   "points": 1167,
+   "comments": 2120,
+   "created_at": "2026-11-06T12:13:51Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50562754",
+   "title": "Anthropic’s Nasdaq debut",
+   "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50562754",
+   "points": 1148,
+   "comments": 2344,
+   "created_at": "2026-11-19T17:02:40Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50493251",
+   "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+   "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+   "discussion_url": "https://news.ycombinator.com/item?id=50493251",
+   "points": 1117,
+   "comments": 652,
+   "created_at": "2026-11-14T02:52:59Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50698797",
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50698797",
+   "points": 1112,
+   "comments": 374,
+   "created_at": "2026-11-30T12:09:28Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50606192",
+   "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+   "url": "https://spelunkr.tv",
+   "discussion_url": "https://news.ycombinator.com/item?id=50606192",
+   "points": 1106,
+   "comments": 188,
+   "created_at": "2026-11-23T01:13:51Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50399933",
+   "title": "Libghostty 1.0",
+   "url": "https://mitchellh.com/writing/libghostty-1-0",
+   "discussion_url": "https://news.ycombinator.com/item?id=50399933",
+   "points": 1094,
+   "comments": 216,
+   "created_at": "2026-11-06T23:30:52Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50637220",
+   "title": "The matrix multiplication exponent is nine fourths [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+   "discussion_url": "https://news.ycombinator.com/item?id=50637220",
+   "points": 1078,
+   "comments": 618,
+   "created_at": "2026-11-25T01:19:26Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50552424",
+   "title": "Gemini 4 Neon",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50552424",
+   "points": 1072,
+   "comments": 781,
+   "created_at": "2026-11-18T21:34:07Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50678901",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+   "points": 1055,
+   "comments": 404,
+   "created_at": "2026-11-28T15:55:54Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50351111",
+   "title": "The 'Astra can read and write weights to improve Qwen' post is misleading",
+   "url": "https://honnibal.dev/blog/astra-read-write-misleading",
+   "discussion_url": "https://news.ycombinator.com/item?id=50351111",
+   "points": 1045,
+   "comments": 205,
+   "created_at": "2026-11-03T12:21:17Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50597612",
+   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50597612",
+   "points": 1044,
+   "comments": 1013,
+   "created_at": "2026-11-22T08:57:34Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50624497",
+   "title": "2035 came early",
+   "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+   "discussion_url": "https://news.ycombinator.com/item?id=50624497",
+   "points": 1042,
+   "comments": 383,
+   "created_at": "2026-11-24T06:30:33Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50627340",
+   "title": "LLM agents work for their parent companies, not for you",
+   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50627340",
+   "points": 1036,
+   "comments": 417,
+   "created_at": "2026-11-24T12:40:15Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50452455",
+   "title": "My AI agents found an unmapped Maya site?",
+   "url": "https://pietromiotti.com/latest/maya-site",
+   "discussion_url": "https://news.ycombinator.com/item?id=50452455",
+   "points": 1036,
+   "comments": 393,
+   "created_at": "2026-11-11T12:05:22Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50499017",
+   "title": "Lovable apps expose passport details and more than 200K private messages",
+   "url": "https://www.crissyfield.de/research/lovable-en/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50499017",
+   "points": 1011,
+   "comments": 387,
+   "created_at": "2026-11-14T17:43:10Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50465829",
+   "title": "Anthropic IPO",
+   "url": "https://ipo.anthropic.com/us/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50465829",
+   "points": 1009,
+   "comments": 922,
+   "created_at": "2026-11-12T11:46:41Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50429906",
+   "title": "Claude Fable 5.2 and Mythos 5.2",
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "discussion_url": "https://news.ycombinator.com/item?id=50429906",
+   "points": 1000,
+   "comments": 8,
+   "created_at": "2026-11-09T18:56:29Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50676390",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50676390",
+   "points": 998,
+   "comments": 399,
+   "created_at": "2026-11-28T10:37:40Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50690685",
+   "title": "Why I can't sell you a €1 email inbox",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50690685",
+   "points": 997,
+   "comments": 491,
+   "created_at": "2026-11-29T18:35:02Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50456631",
+   "title": "AWS emulator",
+   "url": "https://github.com/aws/aws-emulator",
+   "discussion_url": "https://news.ycombinator.com/item?id=50456631",
+   "points": 996,
+   "comments": 266,
+   "created_at": "2026-11-11T18:21:38Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50418016",
+   "title": "Nvidia CEO Jensen Huang's letter to staff about affair",
+   "url": "https://nvidianews.nvidia.com/news/a-message-to-our-company",
+   "discussion_url": "https://news.ycombinator.com/item?id=50418016",
+   "points": 988,
+   "comments": 1294,
+   "created_at": "2026-11-08T22:20:09Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50693315",
+   "title": "Banned from Google?",
+   "url": "https://bannedfromgoogle.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50693315",
+   "points": 988,
+   "comments": 460,
+   "created_at": "2026-11-29T23:02:27Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50517488",
+   "title": "Many of Amazon’s Black Friday and Cyber Monday “deals” offered no savings",
+   "url": "http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50517488",
+   "points": 978,
+   "comments": 559,
+   "created_at": "2026-11-16T13:39:07Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50486482",
+   "title": "LibreOffice actually works 365 days a year",
+   "url": "https://twitter.com/LibreOffice/status/2121205272479998268",
+   "discussion_url": "https://news.ycombinator.com/item?id=50486482",
+   "points": 960,
+   "comments": 294,
+   "created_at": "2026-11-13T17:09:58Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50339288",
+   "title": "Jailbreaking my car's navigation system just so I can change the time",
+   "url": "https://blog.nns.ee/2026/11/02/renault-hack/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50339288",
+   "points": 954,
+   "comments": 391,
+   "created_at": "2026-11-02T16:29:19Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50698903",
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "discussion_url": "https://news.ycombinator.com/item?id=50698903",
+   "points": 947,
+   "comments": 468,
+   "created_at": "2026-11-30T12:24:47Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50442736",
+   "title": ".name Grandfathered",
+   "url": "https://neil.fraser.name/news/2026/11/10/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50442736",
+   "points": 938,
+   "comments": 212,
+   "created_at": "2026-11-10T16:37:44Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50429068",
+   "title": "Claude Fable 5.2 and Mythos 5.2",
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "discussion_url": "https://news.ycombinator.com/item?id=50429068",
+   "points": 926,
+   "comments": 1054,
+   "created_at": "2026-11-09T18:01:10Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50514470",
+   "title": "How to make almost anything",
+   "url": "https://pub.cba.mit.edu/863.26/site/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50514470",
+   "points": 926,
+   "comments": 149,
+   "created_at": "2026-11-16T05:50:37Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50519231",
+   "title": "Garage Door Spam",
+   "url": "https://blog.harrison.page/garage-door-spam/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50519231",
+   "points": 925,
+   "comments": 406,
+   "created_at": "2026-11-16T16:13:36Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50538994",
+   "title": "Quad9's withdrawal from France: A canary in the coal mine",
+   "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50538994",
+   "points": 917,
+   "comments": 458,
+   "created_at": "2026-11-17T22:13:34Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50638032",
+   "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
+   "url": "https://buttons.joshwcomeau.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50638032",
+   "points": 913,
+   "comments": 138,
+   "created_at": "2026-11-25T03:23:07Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50472038",
+   "title": "Rust 1.100",
+   "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50472038",
+   "points": 906,
+   "comments": 321,
+   "created_at": "2026-11-12T18:39:05Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50415628",
+   "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
+   "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+   "discussion_url": "https://news.ycombinator.com/item?id=50415628",
+   "points": 905,
+   "comments": 496,
+   "created_at": "2026-11-08T18:16:07Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50563066",
+   "title": "Pancreatic cancer halted by virus injection in three patients",
+   "url": "https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50563066",
+   "points": 897,
+   "comments": 157,
+   "created_at": "2026-11-19T17:25:33Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50513215",
+   "title": "Qwen4-Max",
+   "url": "https://qwen.ai/blog?id=qwen4-max",
+   "discussion_url": "https://news.ycombinator.com/item?id=50513215",
+   "points": 884,
+   "comments": 486,
+   "created_at": "2026-11-16T02:14:44Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50403097",
+   "title": "Every Mac comes with an (undocumented) family member classifier",
+   "url": "https://8rank.ai/game/apple-intelligence-personal-knowledge-graph",
+   "discussion_url": "https://news.ycombinator.com/item?id=50403097",
+   "points": 873,
+   "comments": 470,
+   "created_at": "2026-11-07T09:46:03Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50602947",
+   "title": "What Happened to Silicon Valley?",
+   "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50602947",
+   "points": 850,
+   "comments": 470,
+   "created_at": "2026-11-22T19:20:15Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50340088",
+   "title": "Show HN: Subvocal – Talk to your computer without making noise",
+   "url": "https://news.ycombinator.com/item?id=50340088",
+   "discussion_url": "https://news.ycombinator.com/item?id=50340088",
+   "points": 849,
+   "comments": 393,
+   "created_at": "2026-11-02T17:16:17Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50554045",
+   "title": "We need smart people who give a shit",
+   "url": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50554045",
+   "points": 847,
+   "comments": 430,
+   "created_at": "2026-11-18T23:53:49Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50354358",
+   "title": "Stringman, an $800 open-source room scale gripper robot",
+   "url": "https://neufangled.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50354358",
+   "points": 844,
+   "comments": 251,
+   "created_at": "2026-11-03T16:47:29Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50576855",
+   "title": "I'll never buy Framework hardware again",
+   "url": "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50576855",
+   "points": 843,
+   "comments": 644,
+   "created_at": "2026-11-20T16:06:30Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50406670",
+   "title": "What I run on my $10 USD OpenStick homelab",
+   "url": "https://blog.bosscher.ch/posts/openstick/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50406670",
+   "points": 840,
+   "comments": 141,
+   "created_at": "2026-11-07T18:12:12Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50521045",
+   "title": "Technical issue at JPMorgan Chase triggers online banking delays for US banks",
+   "url": "https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda",
+   "discussion_url": "https://news.ycombinator.com/item?id=50521045",
+   "points": 839,
+   "comments": 712,
+   "created_at": "2026-11-16T18:31:30Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50410107",
+   "title": "Goodbye Claude, hello Pi",
+   "url": "https://caleb.software/posts/claude-to-pi.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50410107",
+   "points": 833,
+   "comments": 493,
+   "created_at": "2026-11-08T03:11:48Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50622774",
+   "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+   "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
+   "discussion_url": "https://news.ycombinator.com/item?id=50622774",
+   "points": 832,
+   "comments": 454,
+   "created_at": "2026-11-24T02:27:02Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50664325",
+   "title": "Claude sabotaging ML research tasks?",
+   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+   "discussion_url": "https://news.ycombinator.com/item?id=50664325",
+   "points": 831,
+   "comments": 346,
+   "created_at": "2026-11-27T08:28:08Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50422069",
+   "title": "Is Opus 5.5 nerfed? Thinking patterns changed on November 3",
+   "url": "https://twitter.com/shanemelaugh/status/2119192075505893695",
+   "discussion_url": "https://news.ycombinator.com/item?id=50422069",
+   "points": 827,
+   "comments": 520,
+   "created_at": "2026-11-09T07:04:25Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50576012",
+   "title": "Slopstrap – Make your site look hastily vibecoded",
+   "url": "https://slopstrap.mikelacher.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50576012",
+   "points": 825,
+   "comments": 153,
+   "created_at": "2026-11-20T15:24:11Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50542705",
+   "title": "AI is killing All About Berlin",
+   "url": "https://nicolasbouliane.com/blog/death-by-ai",
+   "discussion_url": "https://news.ycombinator.com/item?id=50542705",
+   "points": 823,
+   "comments": 711,
+   "created_at": "2026-11-18T06:47:26Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50477231",
+   "title": "Nvidia employees petition to bring back Jensen Huang",
+   "url": "https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50477231",
+   "points": 820,
+   "comments": 697,
+   "created_at": "2026-11-13T02:16:24Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50707834",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+   "points": 809,
+   "comments": 438,
+   "created_at": "2026-11-30T22:55:32Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50474959",
+   "title": "Reverse engineering my Coway air purifier to ditch the cloud",
+   "url": "https://scottjg.com/posts/2026-11-11-reverse-engineering-my-coway-air-purifier-to-ditch-the-cloud/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50474959",
+   "points": 806,
+   "comments": 225,
+   "created_at": "2026-11-12T22:03:09Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50532613",
+   "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+   "discussion_url": "https://news.ycombinator.com/item?id=50532613",
+   "points": 790,
+   "comments": 265,
+   "created_at": "2026-11-17T15:22:57Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50547620",
+   "title": "Inside Deutsche Bank",
+   "url": "https://www.inside-db.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50547620",
+   "points": 788,
+   "comments": 260,
+   "created_at": "2026-11-18T15:38:33Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50603845",
+   "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+   "discussion_url": "https://news.ycombinator.com/item?id=50603845",
+   "points": 785,
+   "comments": 320,
+   "created_at": "2026-11-22T21:01:16Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50418176",
+   "title": "KetchUp – Open-source SketchUp alternative built with Rust and WebGPU",
+   "url": "https://ketchup3d.github.io/app/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50418176",
+   "points": 774,
+   "comments": 241,
+   "created_at": "2026-11-08T22:35:35Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50368481",
+   "title": "Declarative Dragging",
+   "url": "https://declarative-dragging.github.io/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50368481",
+   "points": 760,
+   "comments": 98,
+   "created_at": "2026-11-04T17:05:07Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50583761",
+   "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
+   "url": "https://news.ycombinator.com/item?id=50583761",
+   "discussion_url": "https://news.ycombinator.com/item?id=50583761",
+   "points": 759,
+   "comments": 871,
+   "created_at": "2026-11-20T23:18:32Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50383740",
+   "title": "Search for everyone",
+   "url": "https://kagi.com/changelog#11820",
+   "discussion_url": "https://news.ycombinator.com/item?id=50383740",
+   "points": 759,
+   "comments": 414,
+   "created_at": "2026-11-05T20:03:34Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50663595",
+   "title": "Group chat where your AI talks behind your back",
+   "url": "https://construct22.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50663595",
+   "points": 747,
+   "comments": 298,
+   "created_at": "2026-11-27T06:44:34Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50470488",
+   "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
+   "url": "https://github.com/simpsoka/zigzag",
+   "discussion_url": "https://news.ycombinator.com/item?id=50470488",
+   "points": 743,
+   "comments": 260,
+   "created_at": "2026-11-12T17:02:42Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50389333",
+   "title": "Blender's UI and Runtime: Much Faster Than GPUI",
+   "url": "https://github.com/ppmpreetham/BUI",
+   "discussion_url": "https://news.ycombinator.com/item?id=50389333",
+   "points": 742,
+   "comments": 294,
+   "created_at": "2026-11-06T07:40:35Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50355251",
+   "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+   "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50355251",
+   "points": 740,
+   "comments": 214,
+   "created_at": "2026-11-03T17:40:00Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50429426",
+   "title": "Google Gemini routes personal Drive files and emails to human annotators",
+   "url": "https://github.com/thisisme6598/gemini_files/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50429426",
+   "points": 740,
+   "comments": 149,
+   "created_at": "2026-11-09T18:24:38Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50431058",
+   "title": "USPS now offers official ZIP Code boundary polygons",
+   "url": "https://postalpro.usps.com/zcb",
+   "discussion_url": "https://news.ycombinator.com/item?id=50431058",
+   "points": 739,
+   "comments": 402,
+   "created_at": "2026-11-09T19:58:59Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50524736",
+   "title": "Windows 11 is collecting data on which coding agents and developer tools you use",
+   "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50524736",
+   "points": 738,
+   "comments": 626,
+   "created_at": "2026-11-16T22:58:20Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50363461",
+   "title": "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)",
+   "url": "https://news.ycombinator.com/item?id=50363461",
+   "discussion_url": "https://news.ycombinator.com/item?id=50363461",
+   "points": 738,
+   "comments": 202,
+   "created_at": "2026-11-04T10:10:27Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50436640",
+   "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
+   "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50436640",
+   "points": 736,
+   "comments": 262,
+   "created_at": "2026-11-10T06:01:08Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50328896",
+   "title": "Ask HN: Which TV do you recommend for privacy?",
+   "url": "https://news.ycombinator.com/item?id=50328896",
+   "discussion_url": "https://news.ycombinator.com/item?id=50328896",
+   "points": 733,
+   "comments": 885,
+   "created_at": "2026-11-01T19:35:27Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50523601",
+   "title": "BugMeNot has closed",
+   "url": "https://www.bugmenot.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50523601",
+   "points": 733,
+   "comments": 357,
+   "created_at": "2026-11-16T21:32:17Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50535238",
+   "title": "Apple Services Down",
+   "url": "https://developer.apple.com/system-status/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50535238",
+   "points": 732,
+   "comments": 404,
+   "created_at": "2026-11-17T17:47:14Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50384233",
+   "title": "MS Paint Remote Code Execution Vulnerability",
+   "url": "https://www.cve.org/CVERecord?id=CVE-2026-83844",
+   "discussion_url": "https://news.ycombinator.com/item?id=50384233",
+   "points": 730,
+   "comments": 284,
+   "created_at": "2026-11-05T20:43:42Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50438261",
+   "title": "Socratic Tutor",
+   "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+   "discussion_url": "https://news.ycombinator.com/item?id=50438261",
+   "points": 728,
+   "comments": 172,
+   "created_at": "2026-11-10T10:18:22Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50588982",
+   "title": "Detonating a pile of lead azide",
+   "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+   "discussion_url": "https://news.ycombinator.com/item?id=50588982",
+   "points": 727,
+   "comments": 443,
+   "created_at": "2026-11-21T13:23:14Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50572355",
+   "title": "If you can't explain something in simple terms, you don't understand it (2017)",
+   "url": "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it",
+   "discussion_url": "https://news.ycombinator.com/item?id=50572355",
+   "points": 726,
+   "comments": 342,
+   "created_at": "2026-11-20T09:43:19Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50655664",
+   "title": "Tell HN: Happy Thanksgiving",
+   "url": "https://news.ycombinator.com/item?id=50655664",
+   "discussion_url": "https://news.ycombinator.com/item?id=50655664",
+   "points": 725,
+   "comments": 158,
+   "created_at": "2026-11-26T14:26:54Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50601525",
+   "title": "Perplexity and Intelligence",
+   "url": "https://openai.com/index/perplexity-and-intelligence/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50601525",
+   "points": 724,
+   "comments": 455,
+   "created_at": "2026-11-22T17:06:27Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50698717",
+   "title": "Advent of Code 2026",
+   "url": "https://adventofcode.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50698717",
+   "points": 721,
+   "comments": 654,
+   "created_at": "2026-11-30T11:52:50Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50620349",
+   "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
+   "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50620349",
+   "points": 721,
+   "comments": 351,
+   "created_at": "2026-11-23T22:32:29Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50324388",
+   "title": "Restrooms along the Norwegian Scenic Routes",
+   "url": "https://www.visitnorway.com/plan-your-trip/travel-tips-a-z/norwegian-scenic-routes/worlds-best-toilets/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50324388",
+   "points": 719,
+   "comments": 436,
+   "created_at": "2026-11-01T10:47:58Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50558533",
+   "title": "How the European Commission rolled out Matrix to more than 40k staff",
+   "url": "https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50558533",
+   "points": 719,
+   "comments": 372,
+   "created_at": "2026-11-19T10:58:29Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50540178",
+   "title": "Google's AI answers reducing search traffic by 40%",
+   "url": "https://revscope.co/blog/search-seo-geo-2026/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50540178",
+   "points": 715,
+   "comments": 564,
+   "created_at": "2026-11-18T00:17:58Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50524767",
+   "title": "Optimizely compromised, served malware on Zoom, GitLab",
+   "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50524767",
+   "points": 715,
+   "comments": 279,
+   "created_at": "2026-11-16T23:00:34Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50707866",
+   "title": "Best Buy putting 4k UHD discs back on store shelves",
+   "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50707866",
+   "points": 709,
+   "comments": 584,
+   "created_at": "2026-11-30T22:58:26Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50587875",
+   "title": "My monitor was cutting my download speed by 75%",
+   "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50587875",
+   "points": 702,
+   "comments": 333,
+   "created_at": "2026-11-21T10:36:32Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50697631",
+   "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+   "url": "https://news.ycombinator.com/item?id=50697631",
+   "discussion_url": "https://news.ycombinator.com/item?id=50697631",
+   "points": 701,
+   "comments": 229,
+   "created_at": "2026-11-30T09:28:41Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50647673",
+   "title": "The New York Times warns photographers not to update Photoshop over AI features",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+   "discussion_url": "https://news.ycombinator.com/item?id=50647673",
+   "points": 695,
+   "comments": 554,
+   "created_at": "2026-11-25T21:18:02Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50562113",
+   "title": "UK government forced to admit it issued Apple a secret encryption order",
+   "url": "https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50562113",
+   "points": 695,
+   "comments": 391,
+   "created_at": "2026-11-19T16:21:03Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50572503",
+   "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
+   "url": "https://architectlabs.com/blog/frostbite",
+   "discussion_url": "https://news.ycombinator.com/item?id=50572503",
+   "points": 689,
+   "comments": 372,
+   "created_at": "2026-11-20T10:01:41Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50458900",
+   "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+   "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50458900",
+   "points": 684,
+   "comments": 710,
+   "created_at": "2026-11-11T21:24:35Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50545958",
+   "title": "DNS resolvers are the wrong place to fight piracy",
+   "url": "https://techstackups.com/articles/quad9-leaves-france-dns-blocking/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50545958",
+   "points": 684,
+   "comments": 291,
+   "created_at": "2026-11-18T13:18:02Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50670757",
+   "title": "Michael Nielsen took down his book on neural nets",
+   "url": "https://neuralnetworksanddeeplearning.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50670757",
+   "points": 683,
+   "comments": 552,
+   "created_at": "2026-11-27T19:31:01Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50336518",
+   "title": "If you love a website, back it up",
+   "url": "https://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50336518",
+   "points": 683,
+   "comments": 155,
+   "created_at": "2026-11-02T13:25:35Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50353192",
+   "title": "Google will turn off search for schools that reject AI",
+   "url": "https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50353192",
+   "points": 679,
+   "comments": 471,
+   "created_at": "2026-11-03T15:25:47Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50439193",
+   "title": "AlphaProof Code",
+   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50439193",
+   "points": 679,
+   "comments": 197,
+   "created_at": "2026-11-10T12:11:12Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50532849",
+   "title": "Highly classified US national security communications network goes down",
+   "url": "https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down",
+   "discussion_url": "https://news.ycombinator.com/item?id=50532849",
+   "points": 672,
+   "comments": 768,
+   "created_at": "2026-11-17T15:38:28Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50534631",
+   "title": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
+   "url": "https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf",
+   "discussion_url": "https://news.ycombinator.com/item?id=50534631",
+   "points": 671,
+   "comments": 300,
+   "created_at": "2026-11-17T17:12:06Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50686688",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "discussion_url": "https://news.ycombinator.com/item?id=50686688",
+   "points": 667,
+   "comments": 322,
+   "created_at": "2026-11-29T10:46:31Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50390124",
+   "title": "Dutch 'idealist' bank ASN blocks non-Google Android, including GrapheneOS",
+   "url": "https://github.com/PrivSec-dev/banking-apps-compat-report/issues/105",
+   "discussion_url": "https://news.ycombinator.com/item?id=50390124",
+   "points": 660,
+   "comments": 441,
+   "created_at": "2026-11-06T09:27:12Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50383739",
+   "title": "Goodbye from Salon",
+   "url": "https://www.salon.com/2026/11/05/goodbye-from-salon/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50383739",
+   "points": 660,
+   "comments": 275,
+   "created_at": "2026-11-05T20:03:29Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50365755",
+   "title": "North Korean fake job interview led to $6.3B Binance heist",
+   "url": "https://www.theregister.com/security/2026/11/03/north-korean-fake-job-interview-led-to-63b-binance-heist/5307398",
+   "discussion_url": "https://news.ycombinator.com/item?id=50365755",
+   "points": 659,
+   "comments": 385,
+   "created_at": "2026-11-04T14:09:55Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50602843",
+   "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
+   "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+   "discussion_url": "https://news.ycombinator.com/item?id=50602843",
+   "points": 649,
+   "comments": 380,
+   "created_at": "2026-11-22T19:10:34Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50509411",
+   "title": "Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests",
+   "url": "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50509411",
+   "points": 649,
+   "comments": 284,
+   "created_at": "2026-11-15T18:36:10Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50691466",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "discussion_url": "https://news.ycombinator.com/item?id=50691466",
+   "points": 648,
+   "comments": 639,
+   "created_at": "2026-11-29T19:54:02Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50438318",
+   "title": "AI usage generates a fragile codebase",
+   "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50438318",
+   "points": 648,
+   "comments": 624,
+   "created_at": "2026-11-10T10:25:58Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50616933",
+   "title": "Apple removed my open-source app from EU App Stores after 9 years",
+   "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
+   "discussion_url": "https://news.ycombinator.com/item?id=50616933",
+   "points": 642,
+   "comments": 183,
+   "created_at": "2026-11-23T18:48:10Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50366999",
+   "title": "Kimi K3.1 Pro model weights are out",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "discussion_url": "https://news.ycombinator.com/item?id=50366999",
+   "points": 641,
+   "comments": 191,
+   "created_at": "2026-11-04T15:30:30Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50440709",
+   "title": "Why get an expensive Pi when I have an old phone?",
+   "url": "https://so.long.thanks.fish/why-pi-when-i-have-an-old-phone/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50440709",
+   "points": 637,
+   "comments": 330,
+   "created_at": "2026-11-10T14:16:05Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50419215",
+   "title": "Unlocking any car from X brand in most of the world",
+   "url": "https://shubs.io/unlocking-any-car-from-x-brand-in-most-of-the-world/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50419215",
+   "points": 636,
+   "comments": 351,
+   "created_at": "2026-11-09T00:10:50Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50389222",
+   "title": "Britain to make salary disclosure in job ads mandatory",
+   "url": "https://www.reuters.com/business/world-at-work/britain-make-salary-disclosure-job-ads-mandatory-2026-11-05/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50389222",
+   "points": 632,
+   "comments": 458,
+   "created_at": "2026-11-06T07:22:04Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50607261",
+   "title": "XNU Linux: Full OS X GUI Userspace on Linux",
+   "url": "https://github.com/AFK-surf/xnulinux",
+   "discussion_url": "https://news.ycombinator.com/item?id=50607261",
+   "points": 631,
+   "comments": 269,
+   "created_at": "2026-11-23T03:49:24Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50672565",
+   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50672565",
+   "points": 631,
+   "comments": 220,
+   "created_at": "2026-11-27T23:06:29Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50407882",
+   "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+   "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
+   "discussion_url": "https://news.ycombinator.com/item?id=50407882",
+   "points": 629,
+   "comments": 433,
+   "created_at": "2026-11-07T20:45:32Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50579331",
+   "title": "We promoted developers into architects without informing them",
+   "url": "https://manidoraisamy.com/developer-to-architect.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50579331",
+   "points": 629,
+   "comments": 332,
+   "created_at": "2026-11-20T18:17:51Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50341462",
+   "title": "Ubuntu still has not released patch for Linux 0day RCE in almost 3 weeks",
+   "url": "https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432",
+   "discussion_url": "https://news.ycombinator.com/item?id=50341462",
+   "points": 629,
+   "comments": 223,
+   "created_at": "2026-11-02T18:39:38Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50681616",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50681616",
+   "points": 628,
+   "comments": 186,
+   "created_at": "2026-11-28T20:19:37Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50379704",
+   "title": "Alpine Linux Security Advisory: OpenSSH-server password authentication bypass",
+   "url": "https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50379704",
+   "points": 628,
+   "comments": 2,
+   "created_at": "2026-11-05T14:44:20Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50674452",
+   "title": "Moratorium",
+   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50674452",
+   "points": 625,
+   "comments": 425,
+   "created_at": "2026-11-28T03:49:21Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50668145",
+   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+   "discussion_url": "https://news.ycombinator.com/item?id=50668145",
+   "points": 624,
+   "comments": 390,
+   "created_at": "2026-11-27T15:40:31Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50674218",
+   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+   "url": "https://unkernel.dev",
+   "discussion_url": "https://news.ycombinator.com/item?id=50674218",
+   "points": 621,
+   "comments": 172,
+   "created_at": "2026-11-28T03:19:20Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50562262",
+   "title": "Fuck Your AI Safeguards",
+   "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50562262",
+   "points": 620,
+   "comments": 253,
+   "created_at": "2026-11-19T16:30:18Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50513160",
+   "title": "Universal XSS in uBlock Origin from website-driven element picker",
+   "url": "https://iter.ca/post/ubo-uxss/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50513160",
+   "points": 619,
+   "comments": 183,
+   "created_at": "2026-11-16T02:04:48Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50362905",
+   "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
+   "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
+   "discussion_url": "https://news.ycombinator.com/item?id=50362905",
+   "points": 617,
+   "comments": 293,
+   "created_at": "2026-11-04T08:46:29Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50598555",
+   "title": "The Spray Bottle",
+   "url": "https://mechanical-pencil.com/products/spray-bottle",
+   "discussion_url": "https://news.ycombinator.com/item?id=50598555",
+   "points": 617,
+   "comments": 147,
+   "created_at": "2026-11-22T11:16:30Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50594911",
+   "title": "Sandwich Simulator",
+   "url": "https://stulle.app/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50594911",
+   "points": 615,
+   "comments": 207,
+   "created_at": "2026-11-22T00:07:59Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50496602",
+   "title": "Tech companies are trying to shift the concept of privacy again",
+   "url": "https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again",
+   "discussion_url": "https://news.ycombinator.com/item?id=50496602",
+   "points": 612,
+   "comments": 227,
+   "created_at": "2026-11-14T12:45:45Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50548021",
+   "title": "Seven new models at scalable price-performance",
+   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50548021",
+   "points": 607,
+   "comments": 379,
+   "created_at": "2026-11-18T16:08:24Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50704546",
+   "title": "Philip Emanuel Weidmann has died",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50704546",
+   "points": 607,
+   "comments": 280,
+   "created_at": "2026-11-30T19:15:22Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50575644",
+   "title": "Why there are still no non-WebKit browsers on iOS",
+   "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50575644",
+   "points": 605,
+   "comments": 339,
+   "created_at": "2026-11-20T15:03:31Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50397429",
+   "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
+   "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
+   "discussion_url": "https://news.ycombinator.com/item?id=50397429",
+   "points": 603,
+   "comments": 156,
+   "created_at": "2026-11-06T19:48:51Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50591853",
+   "title": "Inkling-2-Mini in 5.4 GB Memory",
+   "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+   "discussion_url": "https://news.ycombinator.com/item?id=50591853",
+   "points": 599,
+   "comments": 141,
+   "created_at": "2026-11-21T18:02:19Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50687973",
+   "title": "Google account banned due to Gemini usage?",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "discussion_url": "https://news.ycombinator.com/item?id=50687973",
+   "points": 597,
+   "comments": 373,
+   "created_at": "2026-11-29T14:01:07Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50705136",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50705136",
+   "points": 596,
+   "comments": 241,
+   "created_at": "2026-11-30T19:48:01Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50367125",
+   "title": "AMD expects to outsell Intel in Q4 for the first time in history",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amd-expects-to-outsell-intel-in-q4-for-the-first-time-in-history-usd17b-guidance-would-exceed-intels-projections",
+   "discussion_url": "https://news.ycombinator.com/item?id=50367125",
+   "points": 596,
+   "comments": 225,
+   "created_at": "2026-11-04T15:38:34Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50653667",
+   "title": "Intel One Mono font (2023)",
+   "url": "https://github.com/intel/intel-one-mono",
+   "discussion_url": "https://news.ycombinator.com/item?id=50653667",
+   "points": 595,
+   "comments": 275,
+   "created_at": "2026-11-26T10:11:01Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50455394",
+   "title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
+   "url": "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50455394",
+   "points": 592,
+   "comments": 277,
+   "created_at": "2026-11-11T16:38:44Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50380810",
+   "title": "Motorola Signature 27 with GrapheneOS support",
+   "url": "https://motorolanews.com/motorola-signature-27-2/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50380810",
+   "points": 590,
+   "comments": 410,
+   "created_at": "2026-11-05T16:01:34Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50427362",
+   "title": "Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system",
+   "url": "https://www.payments.ca/canada-launches-real-time-rail-bringing-247-payment-infrastructure-national-economy",
+   "discussion_url": "https://news.ycombinator.com/item?id=50427362",
+   "points": 588,
+   "comments": 351,
+   "created_at": "2026-11-09T16:00:45Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50459745",
+   "title": "93% of paint splatters are valid Perl programs (2019)",
+   "url": "https://www.mcmillen.dev/sigbovik/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50459745",
+   "points": 587,
+   "comments": 80,
+   "created_at": "2026-11-11T22:34:23Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50681509",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "discussion_url": "https://news.ycombinator.com/item?id=50681509",
+   "points": 586,
+   "comments": 327,
+   "created_at": "2026-11-28T20:07:37Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50657346",
+   "title": "The Balatro Timeline",
+   "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+   "discussion_url": "https://news.ycombinator.com/item?id=50657346",
+   "points": 586,
+   "comments": 170,
+   "created_at": "2026-11-26T17:20:27Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50572348",
+   "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
+   "url": "https://signal.org/blog/protecting-your-privacy/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50572348",
+   "points": 585,
+   "comments": 350,
+   "created_at": "2026-11-20T09:42:16Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50659640",
+   "title": "Company Culture = Slack Emoji ÷ √Headcount",
+   "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50659640",
+   "points": 585,
+   "comments": 300,
+   "created_at": "2026-11-26T20:49:49Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50326099",
+   "title": "Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case",
+   "url": "https://www.reddit.com/r/technology/comments/1xl2pr3/lenovos_encrypted_fingerprint_usb_drive_is_just/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50326099",
+   "points": 584,
+   "comments": 182,
+   "created_at": "2026-11-01T14:34:43Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50496976",
+   "title": "KDE: The documentary [video]",
+   "url": "https://tube.kockatoo.org/w/fFinNHfanLT7aBEb2B8y4c",
+   "discussion_url": "https://news.ycombinator.com/item?id=50496976",
+   "points": 584,
+   "comments": 149,
+   "created_at": "2026-11-14T13:43:28Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50418975",
+   "title": "I'm not convinced the AI bubble exists",
+   "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists",
+   "discussion_url": "https://news.ycombinator.com/item?id=50418975",
+   "points": 581,
+   "comments": 975,
+   "created_at": "2026-11-08T23:44:36Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50446520",
+   "title": "Apple has new Mac app coming to make running local AI models easy",
+   "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50446520",
+   "points": 580,
+   "comments": 572,
+   "created_at": "2026-11-10T21:25:03Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50661646",
+   "title": "Hard Drive pricing has gotten bad",
+   "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50661646",
+   "points": 580,
+   "comments": 498,
+   "created_at": "2026-11-27T01:13:49Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50563148",
+   "title": "Claude solves two open problems in the physics of black holes",
+   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+   "discussion_url": "https://news.ycombinator.com/item?id=50563148",
+   "points": 580,
+   "comments": 273,
+   "created_at": "2026-11-19T17:30:44Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50471431",
+   "title": "Gemini 4 Hydrogen",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50471431",
+   "points": 576,
+   "comments": 356,
+   "created_at": "2026-11-12T18:01:48Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50366117",
+   "title": "Ask HN: What's your current AI agentic setup?",
+   "url": "https://news.ycombinator.com/item?id=50366117",
+   "discussion_url": "https://news.ycombinator.com/item?id=50366117",
+   "points": 573,
+   "comments": 718,
+   "created_at": "2026-11-04T14:37:22Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50378942",
+   "title": "I wish tech companies knew more about me",
+   "url": "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
+   "discussion_url": "https://news.ycombinator.com/item?id=50378942",
+   "points": 572,
+   "comments": 417,
+   "created_at": "2026-11-05T13:40:52Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50648050",
+   "title": "Much shorter version of GRH Lean verification from Anthropic",
+   "url": "https://github.com/lsernau/grh-lean",
+   "discussion_url": "https://news.ycombinator.com/item?id=50648050",
+   "points": 571,
+   "comments": 369,
+   "created_at": "2026-11-25T21:48:10Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50456791",
+   "title": "Gemini Decisions API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50456791",
+   "points": 571,
+   "comments": 161,
+   "created_at": "2026-11-11T18:32:42Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50445401",
+   "title": "Scion is back and is going to sell a kei truck in America",
+   "url": "https://www.theautopian.com/scion-is-back-and-its-going-to-sell-a-freaking-kei-truck-in-america/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50445401",
+   "points": 565,
+   "comments": 413,
+   "created_at": "2026-11-10T19:50:46Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50572116",
+   "title": "Carnival Cruises emits ten times more sulphur oxide than all of Europe's cars (2019)",
+   "url": "https://ecohustler.com/article/one-corporation-to-pollute-them-all/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50572116",
+   "points": 565,
+   "comments": 362,
+   "created_at": "2026-11-20T09:13:09Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50406111",
+   "title": "Apple’s grey list: Words and phrases your iPhone won’t help you spell",
+   "url": "https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you",
+   "discussion_url": "https://news.ycombinator.com/item?id=50406111",
+   "points": 561,
+   "comments": 370,
+   "created_at": "2026-11-07T17:06:36Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50701252",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "url": "https://scottaaronson.blog/?p=10405",
+   "discussion_url": "https://news.ycombinator.com/item?id=50701252",
+   "points": 559,
+   "comments": 774,
+   "created_at": "2026-11-30T15:41:36Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50657530",
+   "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
+   "url": "https://github.com/antonpictures/youtube-punisher",
+   "discussion_url": "https://news.ycombinator.com/item?id=50657530",
+   "points": 558,
+   "comments": 703,
+   "created_at": "2026-11-26T17:36:47Z",
+   "matched_keyword": null
+  },
+  {
+   "source": "hackernews",
+   "id": "50352757",
+   "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
+   "url": "https://news.ycombinator.com/item?id=50352757",
+   "discussion_url": "https://news.ycombinator.com/item?id=50352757",
+   "points": 536,
+   "comments": 163,
+   "created_at": "2026-11-03T14:53:41Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50699217",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "url": "https://weights-as-code.pages.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50699217",
+   "points": 533,
+   "comments": 185,
+   "created_at": "2026-11-30T13:00:19Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50693649",
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "discussion_url": "https://news.ycombinator.com/item?id=50693649",
+   "points": 533,
+   "comments": 199,
+   "created_at": "2026-11-29T23:39:37Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50385870",
+   "title": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
+   "url": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50385870",
+   "points": 525,
+   "comments": 234,
+   "created_at": "2026-11-05T23:09:57Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50643065",
+   "title": "Rumors swirling that labs might have cracked Factoring in P",
+   "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50643065",
+   "points": 519,
+   "comments": 384,
+   "created_at": "2026-11-25T15:08:44Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50651117",
+   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+   "discussion_url": "https://news.ycombinator.com/item?id=50651117",
+   "points": 516,
+   "comments": 280,
+   "created_at": "2026-11-26T03:36:58Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50472260",
+   "title": "Gemini 4 Hydrogen and Orchestrator",
+   "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50472260",
+   "points": 509,
+   "comments": 164,
+   "created_at": "2026-11-12T18:52:01Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50547777",
+   "title": "AI agents ask better questions than KPMG accountants in audit trial",
+   "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50547777",
+   "points": 503,
+   "comments": 265,
+   "created_at": "2026-11-18T15:49:34Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50378625",
+   "title": "Discord is ditching Electron and its new app uses less RAM",
+   "url": "https://www.theverge.com/news/1027379/discord-ditching-electron-web-app",
+   "discussion_url": "https://news.ycombinator.com/item?id=50378625",
+   "points": 496,
+   "comments": 439,
+   "created_at": "2026-11-05T13:05:28Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50481187",
+   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+   "url": "https://status.claude.com/incidents/nn11wk485zfn",
+   "discussion_url": "https://news.ycombinator.com/item?id=50481187",
+   "points": 494,
+   "comments": 392,
+   "created_at": "2026-11-13T10:18:13Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50372929",
+   "title": "A thousand fewer paths to root",
+   "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50372929",
+   "points": 491,
+   "comments": 366,
+   "created_at": "2026-11-04T23:33:14Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50468888",
+   "title": "I'm making LLMs work on small and old devices",
+   "url": "https://github.com/hyperionaidev/smolmaxxing/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50468888",
+   "points": 487,
+   "comments": 180,
+   "created_at": "2026-11-12T15:23:10Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50411961",
+   "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+   "url": "https://github.com/synchopate/llama-modchip",
+   "discussion_url": "https://news.ycombinator.com/item?id=50411961",
+   "points": 487,
+   "comments": 211,
+   "created_at": "2026-11-08T10:22:04Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50601280",
+   "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+   "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
+   "discussion_url": "https://news.ycombinator.com/item?id=50601280",
+   "points": 471,
+   "comments": 139,
+   "created_at": "2026-11-22T16:44:48Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50509837",
+   "title": "Protomaps: Self-hosting map tiles has gotten cheap and easy",
+   "url": "https://bruceroettgers.eu/blog/protomaps/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50509837",
+   "points": 471,
+   "comments": 91,
+   "created_at": "2026-11-15T19:26:22Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50463399",
+   "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
+   "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
+   "discussion_url": "https://news.ycombinator.com/item?id=50463399",
+   "points": 458,
+   "comments": 244,
+   "created_at": "2026-11-12T05:29:24Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50702171",
+   "title": "A Visual Guide to Agent Harnesses",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "discussion_url": "https://news.ycombinator.com/item?id=50702171",
+   "points": 450,
+   "comments": 80,
+   "created_at": "2026-11-30T16:45:17Z",
+   "matched_keyword": "agents"
+  },
+  {
+   "source": "hackernews",
+   "id": "50517321",
+   "title": "Microsoft blames monster email outage on software defect introduced in July fix",
+   "url": "https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026",
+   "discussion_url": "https://news.ycombinator.com/item?id=50517321",
+   "points": 450,
+   "comments": 356,
+   "created_at": "2026-11-16T13:18:22Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50443812",
+   "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "discussion_url": "https://news.ycombinator.com/item?id=50443812",
+   "points": 449,
+   "comments": 146,
+   "created_at": "2026-11-10T18:01:15Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50653477",
+   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50653477",
+   "points": 429,
+   "comments": 340,
+   "created_at": "2026-11-26T09:44:23Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50388001",
+   "title": "US FAA says it will phase out floppy disks from air traffic control by 2028",
+   "url": "https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50388001",
+   "points": 417,
+   "comments": 337,
+   "created_at": "2026-11-06T04:00:28Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50556287",
+   "title": "Ruby2ßhell: Pre-authentication RCE on stock Rails",
+   "url": "https://verialabs.com/ruby2shell/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50556287",
+   "points": 410,
+   "comments": 189,
+   "created_at": "2026-11-19T05:09:11Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50569890",
+   "title": "PostgreSQL 19",
+   "url": "https://www.postgresql.org/docs/release/19.0/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50569890",
+   "points": 400,
+   "comments": 32,
+   "created_at": "2026-11-20T03:45:45Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50372945",
+   "title": "Images 2.6",
+   "url": "https://openai.com/index/introducing-images-2-6/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50372945",
+   "points": 384,
+   "comments": 238,
+   "created_at": "2026-11-04T23:35:44Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50431144",
+   "title": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
+   "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
+   "discussion_url": "https://news.ycombinator.com/item?id=50431144",
+   "points": 380,
+   "comments": 280,
+   "created_at": "2026-11-09T20:04:55Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50358702",
+   "title": "The Internals of PostgreSQL",
+   "url": "https://www.interdb.jp/pg/index.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50358702",
+   "points": 379,
+   "comments": 38,
+   "created_at": "2026-11-03T21:51:06Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50568130",
+   "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
+   "url": "https://git-aarvin.github.io/mei/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50568130",
+   "points": 378,
+   "comments": 249,
+   "created_at": "2026-11-19T23:35:35Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50392118",
+   "title": "Gemini Omni 1.2 Flash",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50392118",
+   "points": 369,
+   "comments": 257,
+   "created_at": "2026-11-06T13:35:27Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50346849",
+   "title": "DiscImageStudio: burn visible artwork onto CDs, DVDs and Blu-ray discs",
+   "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
+   "discussion_url": "https://news.ycombinator.com/item?id=50346849",
+   "points": 364,
+   "comments": 80,
+   "created_at": "2026-11-03T01:33:43Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50599762",
+   "title": "Show HN: I built a game where you are an LLM's subagent",
+   "url": "https://github.com/gulivan/worker755",
+   "discussion_url": "https://news.ycombinator.com/item?id=50599762",
+   "points": 363,
+   "comments": 90,
+   "created_at": "2026-11-22T13:56:58Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50652527",
+   "title": "OpenAI may be in cost control mode",
+   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50652527",
+   "points": 360,
+   "comments": 359,
+   "created_at": "2026-11-26T07:33:12Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50634658",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50634658",
+   "points": 358,
+   "comments": 97,
+   "created_at": "2026-11-24T21:02:22Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50532086",
+   "title": "We don't need more apps, we need better open source",
+   "url": "https://jordankrueger.com/blog/better-open-source-not-more-apps/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50532086",
+   "points": 355,
+   "comments": 264,
+   "created_at": "2026-11-17T14:45:36Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50379249",
+   "title": "MCP Explained",
+   "url": "https://mcp-explained.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50379249",
+   "points": 348,
+   "comments": 136,
+   "created_at": "2026-11-05T14:08:35Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50416053",
+   "title": "Dux: Free, open-source Wayland desktop shell with file manager and theming",
+   "url": "https://duxlabs.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50416053",
+   "points": 346,
+   "comments": 150,
+   "created_at": "2026-11-08T19:08:51Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50557661",
+   "title": "Do not buy RAM, compress",
+   "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50557661",
+   "points": 343,
+   "comments": 281,
+   "created_at": "2026-11-19T08:56:47Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50376313",
+   "title": "GPT-6 Astra covertly underperforms on safety research",
+   "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50376313",
+   "points": 342,
+   "comments": 196,
+   "created_at": "2026-11-05T07:44:30Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50657645",
+   "title": "CTO of 'RansomwareHelp' indicted for wire fraud",
+   "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50657645",
+   "points": 342,
+   "comments": 173,
+   "created_at": "2026-11-26T17:47:45Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50538303",
+   "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+   "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50538303",
+   "points": 334,
+   "comments": 471,
+   "created_at": "2026-11-17T21:16:12Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50428801",
+   "title": "When will this stop? The Raspberry Pi 5 16GB SBC now sells for $385",
+   "url": "https://www.cnx-software.com/2026/11/03/when-will-this-stop-the-raspberry-pi-5-16gb-sbc-now-sells-for-385/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50428801",
+   "points": 330,
+   "comments": 304,
+   "created_at": "2026-11-09T17:42:55Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50339221",
+   "title": "Show HN: Warsaw in voxels – An interactive 3D map of the city centre",
+   "url": "https://p.migdal.pl/warsaw-vibe-voxel/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50339221",
+   "points": 328,
+   "comments": 55,
+   "created_at": "2026-11-02T16:25:26Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50676752",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+   "points": 323,
+   "comments": 99,
+   "created_at": "2026-11-28T11:57:04Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50325253",
+   "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
+   "url": "https://github.com/ivankovic/omnidiff",
+   "discussion_url": "https://news.ycombinator.com/item?id=50325253",
+   "points": 322,
+   "comments": 97,
+   "created_at": "2026-11-01T13:02:30Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50553225",
+   "title": "LLM assisted reverse engineering",
+   "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+   "discussion_url": "https://news.ycombinator.com/item?id=50553225",
+   "points": 319,
+   "comments": 83,
+   "created_at": "2026-11-18T22:29:13Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50546587",
+   "title": "LLMs can read and write executables byte by byte from a hex dump",
+   "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50546587",
+   "points": 317,
+   "comments": 185,
+   "created_at": "2026-11-18T14:15:58Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50655868",
+   "title": "Show HN: I wrote an entire Vim manual over 4 years",
+   "url": "http://themouseless.dev/vim/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50655868",
+   "points": 313,
+   "comments": 124,
+   "created_at": "2026-11-26T14:44:22Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50454625",
+   "title": "Show HN: Yogurt – Free, private, open-source alternative to Granola",
+   "url": "https://github.com/FrigadeHQ/yogurt",
+   "discussion_url": "https://news.ycombinator.com/item?id=50454625",
+   "points": 308,
+   "comments": 119,
+   "created_at": "2026-11-11T15:33:06Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50624446",
+   "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+   "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50624446",
+   "points": 301,
+   "comments": 112,
+   "created_at": "2026-11-24T06:22:36Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50650892",
+   "title": "Minipg: PostgreSQL as a Single Executable",
+   "url": "https://progrium.github.io/minipg/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50650892",
+   "points": 301,
+   "comments": 47,
+   "created_at": "2026-11-26T03:00:48Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50529612",
+   "title": "How the Claude Code team thinks about verification",
+   "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50529612",
+   "points": 300,
+   "comments": 236,
+   "created_at": "2026-11-17T10:20:40Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50443716",
+   "title": "Claude Whiteboards, Claude Sheets, and Claude Data",
+   "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+   "discussion_url": "https://news.ycombinator.com/item?id=50443716",
+   "points": 299,
+   "comments": 218,
+   "created_at": "2026-11-10T17:55:07Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50442303",
+   "title": "Gemini 4 Carbon is now available",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50442303",
+   "points": 296,
+   "comments": 165,
+   "created_at": "2026-11-10T16:07:15Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50348962",
+   "title": "Nvidia – open-source auto-ontology",
+   "url": "https://github.com/NVIDIA/auto-ontology",
+   "discussion_url": "https://news.ycombinator.com/item?id=50348962",
+   "points": 292,
+   "comments": 140,
+   "created_at": "2026-11-03T07:04:50Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50541790",
+   "title": "Why is Gemini 4 Carbon taking so long?",
+   "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50541790",
+   "points": 288,
+   "comments": 139,
+   "created_at": "2026-11-18T04:14:04Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50577901",
+   "title": "Google workers tell their employer not to punish schools that don't want AI",
+   "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50577901",
+   "points": 285,
+   "comments": 231,
+   "created_at": "2026-11-20T16:59:27Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50345924",
+   "title": "Scaling Git at OpenAI",
+   "url": "https://openai.com/index/scaling-git-at-openai/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50345924",
+   "points": 272,
+   "comments": 182,
+   "created_at": "2026-11-02T23:47:56Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50403214",
+   "title": "Upload Your RAM",
+   "url": "https://uploadyourram.org",
+   "discussion_url": "https://news.ycombinator.com/item?id=50403214",
+   "points": 271,
+   "comments": 272,
+   "created_at": "2026-11-07T10:15:26Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50703563",
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50703563",
+   "points": 266,
+   "comments": 212,
+   "created_at": "2026-11-30T18:11:45Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50366863",
+   "title": "OpenAI to acquire Pierre Computer Company",
+   "url": "https://openai.com/index/openai-to-acquire-pierre/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50366863",
+   "points": 266,
+   "comments": 94,
+   "created_at": "2026-11-04T15:21:21Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50605045",
+   "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
+   "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
+   "discussion_url": "https://news.ycombinator.com/item?id=50605045",
+   "points": 264,
+   "comments": 208,
+   "created_at": "2026-11-22T23:12:10Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50523025",
+   "title": "Comcast's \"fiber-powered Wi-Fi\" is cable, AT&T says in false advertising case",
+   "url": "https://arstechnica.com/tech-policy/2026/11/comcast-falsely-advertises-cable-internet-as-fiber-powered-att-lawsuit-says/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50523025",
+   "points": 264,
+   "comments": 259,
+   "created_at": "2026-11-16T20:48:08Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50554374",
+   "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
+   "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50554374",
+   "points": 259,
+   "comments": 82,
+   "created_at": "2026-11-19T00:29:45Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50524165",
+   "title": "United Airlines experiencing a widespread system outage, airline says",
+   "url": "https://www.cnn.com/2026/11/16/us/united-airlines-outage",
+   "discussion_url": "https://news.ycombinator.com/item?id=50524165",
+   "points": 258,
+   "comments": 136,
+   "created_at": "2026-11-16T22:14:38Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50487228",
+   "title": "Show HN: Isometric SF – A pixel-art map of the SF Bay Area",
+   "url": "https://isometricsf.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50487228",
+   "points": 257,
+   "comments": 76,
+   "created_at": "2026-11-13T17:58:37Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50415172",
+   "title": "RAM Altman: Linux Script Emails Sam Altman Daily How Much Unused RAM in Your PC",
+   "url": "https://respawnfirst.com/linux-script-emails-sam-altman-unused-ram-ram-altman/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50415172",
+   "points": 257,
+   "comments": 168,
+   "created_at": "2026-11-08T17:20:29Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50512441",
+   "title": "Tor Project Issues Rapid-Response DoS-Defense Fix Amid Sustained DDoS Attack",
+   "url": "https://forum.torproject.org/t/security-release-0-4-9-17/22454",
+   "discussion_url": "https://news.ycombinator.com/item?id=50512441",
+   "points": 254,
+   "comments": 69,
+   "created_at": "2026-11-16T00:21:54Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50547980",
+   "title": "Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365",
+   "url": "https://exitpath-ruddy.vercel.app/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50547980",
+   "points": 253,
+   "comments": 94,
+   "created_at": "2026-11-18T16:04:43Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50506376",
+   "title": "Understanding Positional Embeddings in Modern LLMs",
+   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+   "discussion_url": "https://news.ycombinator.com/item?id=50506376",
+   "points": 248,
+   "comments": 27,
+   "created_at": "2026-11-15T12:14:06Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50330456",
+   "title": "AI delivers 'zero financial payoff' to most companies, Apollo economist says",
+   "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50330456",
+   "points": 247,
+   "comments": 255,
+   "created_at": "2026-11-01T22:10:45Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50455633",
+   "title": "Faster Retrieval for Better, More Efficient RAG",
+   "url": "https://machinelearning.apple.com/research/faster-retrieval",
+   "discussion_url": "https://news.ycombinator.com/item?id=50455633",
+   "points": 243,
+   "comments": 40,
+   "created_at": "2026-11-11T16:57:45Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50453637",
+   "title": "Atuin Threads: All your agent sessions on every machine",
+   "url": "https://blog.atuin.sh/threads-agent-sessions/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50453637",
+   "points": 242,
+   "comments": 87,
+   "created_at": "2026-11-11T14:10:46Z",
+   "matched_keyword": "agents"
+  },
+  {
+   "source": "hackernews",
+   "id": "50383163",
+   "title": "Hungary: Communist-era files released, up to 60k former agents revealed",
+   "url": "https://www.euronews.com/2026/11/04/hungary-communist-era-files-opened-up-to-60000-former-agents-revealed",
+   "discussion_url": "https://news.ycombinator.com/item?id=50383163",
+   "points": 241,
+   "comments": 74,
+   "created_at": "2026-11-05T19:16:34Z",
+   "matched_keyword": "agents"
+  },
+  {
+   "source": "hackernews",
+   "id": "50363968",
+   "title": "Synaptics Appears to Use Legal Threats to Block Open-Source DisplayLink Driver",
+   "url": "https://www.phoronix.com/news/Synaptics-Blocks-Vino-Driver",
+   "discussion_url": "https://news.ycombinator.com/item?id=50363968",
+   "points": 238,
+   "comments": 105,
+   "created_at": "2026-11-04T11:14:12Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50471761",
+   "title": "Turning a 22-year-old Postgres type-confusion primitive into RCE",
+   "url": "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50471761",
+   "points": 232,
+   "comments": 41,
+   "created_at": "2026-11-12T18:22:22Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50672521",
+   "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+   "url": "https://tabernet.es/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50672521",
+   "points": 227,
+   "comments": 75,
+   "created_at": "2026-11-27T23:00:30Z",
+   "matched_keyword": "Kubernetes"
+  },
+  {
+   "source": "hackernews",
+   "id": "50549493",
+   "title": "Advancing chip design with OpenAI models",
+   "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50549493",
+   "points": 226,
+   "comments": 171,
+   "created_at": "2026-11-18T17:45:47Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50638320",
+   "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+   "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
+   "discussion_url": "https://news.ycombinator.com/item?id=50638320",
+   "points": 226,
+   "comments": 176,
+   "created_at": "2026-11-25T04:03:33Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50422628",
+   "title": "ChatGPT Desktop forwards your SSH agent to remote machines",
+   "url": "https://news.ycombinator.com/item?id=50422628",
+   "discussion_url": "https://news.ycombinator.com/item?id=50422628",
+   "points": 222,
+   "comments": 80,
+   "created_at": "2026-11-09T08:17:49Z",
+   "matched_keyword": "agents"
+  },
+  {
+   "source": "hackernews",
+   "id": "50322022",
+   "title": "Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)",
+   "url": "https://arxiv.org/abs/2409.02292",
+   "discussion_url": "https://news.ycombinator.com/item?id=50322022",
+   "points": 222,
+   "comments": 106,
+   "created_at": "2026-11-01T01:46:29Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50491545",
+   "title": "Show HN: Live map of U.S. flights during tonight's FAA nationwide ground stop",
+   "url": "https://grounds.top/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50491545",
+   "points": 220,
+   "comments": 27,
+   "created_at": "2026-11-13T23:17:39Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50662933",
+   "title": "\"What's Claude's fursona?\" and other questions",
+   "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50662933",
+   "points": 217,
+   "comments": 228,
+   "created_at": "2026-11-27T04:56:18Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50629853",
+   "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+   "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+   "discussion_url": "https://news.ycombinator.com/item?id=50629853",
+   "points": 215,
+   "comments": 142,
+   "created_at": "2026-11-24T15:43:52Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50604314",
+   "title": "Agent swarm trying to solve P vs. NP",
+   "url": "https://pequalnp.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50604314",
+   "points": 213,
+   "comments": 176,
+   "created_at": "2026-11-22T21:53:45Z",
+   "matched_keyword": "agents"
+  },
+  {
+   "source": "hackernews",
+   "id": "50437790",
+   "title": "Queens Public Library under ransomware attack",
+   "url": "https://connect.queenslibrary.org/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50437790",
+   "points": 213,
+   "comments": 119,
+   "created_at": "2026-11-10T09:04:39Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50635246",
+   "title": "New York Ban AI Chatbot Toys for 5 Years",
+   "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+   "discussion_url": "https://news.ycombinator.com/item?id=50635246",
+   "points": 213,
+   "comments": 181,
+   "created_at": "2026-11-24T21:49:50Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50680085",
+   "title": "The race is not inevitable",
+   "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+   "discussion_url": "https://news.ycombinator.com/item?id=50680085",
+   "points": 206,
+   "comments": 169,
+   "created_at": "2026-11-28T17:45:23Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50704595",
+   "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+   "url": "https://devicedaw.github.io/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50704595",
+   "points": 205,
+   "comments": 97,
+   "created_at": "2026-11-30T19:18:14Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50481220",
+   "title": "Claude Is Down",
+   "url": "https://status.claude.com/history",
+   "discussion_url": "https://news.ycombinator.com/item?id=50481220",
+   "points": 200,
+   "comments": 179,
+   "created_at": "2026-11-13T10:20:09Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50327058",
+   "title": "Seoul Viosys begins production of rare-earth-free white light emitter",
+   "url": "https://www.semiconductor-today.com/news_items/2026/oct/seoul-291026.shtml",
+   "discussion_url": "https://news.ycombinator.com/item?id=50327058",
+   "points": 195,
+   "comments": 76,
+   "created_at": "2026-11-01T16:23:26Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50411467",
+   "title": "Agent memory needs its OpenTelemetry moment",
+   "url": "https://www.lorekit.io/blog/open-agent-memory-format",
+   "discussion_url": "https://news.ycombinator.com/item?id=50411467",
+   "points": 191,
+   "comments": 112,
+   "created_at": "2026-11-08T08:40:23Z",
+   "matched_keyword": "agents"
+  },
+  {
+   "source": "hackernews",
+   "id": "50413822",
+   "title": "OpenAI raises $11B at a $1.25T valuation",
+   "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50413822",
+   "points": 191,
+   "comments": 218,
+   "created_at": "2026-11-08T14:49:23Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50402212",
+   "title": "The Components of Agent Memory",
+   "url": "https://www.anthropic.com/research/components-of-agent-memory",
+   "discussion_url": "https://news.ycombinator.com/item?id=50402212",
+   "points": 190,
+   "comments": 105,
+   "created_at": "2026-11-07T06:39:04Z",
+   "matched_keyword": "agents"
+  },
+  {
+   "source": "hackernews",
+   "id": "50487688",
+   "title": "Microsoft outage gives customers a crash course in dependence on Redmond",
+   "url": "https://www.theregister.com/saas/2026/11/13/microsoft-outage-gives-customers-a-crash-course-in-dependence-on-redmond/5309805",
+   "discussion_url": "https://news.ycombinator.com/item?id=50487688",
+   "points": 190,
+   "comments": 66,
+   "created_at": "2026-11-13T18:29:16Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50535740",
+   "title": "Not Everything Needs an LLM",
+   "url": "https://newsletter.posthog.com/p/decision-models",
+   "discussion_url": "https://news.ycombinator.com/item?id=50535740",
+   "points": 188,
+   "comments": 75,
+   "created_at": "2026-11-17T18:16:18Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50471621",
+   "title": "Singapore Says U.S. Not Helpful on Investigation into Suspected Spy's Company",
+   "url": "https://www.nytimes.com/2026/11/12/business/nvidia-megaspeed-alice-huang.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50471621",
+   "points": 186,
+   "comments": 64,
+   "created_at": "2026-11-12T18:14:18Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50569516",
+   "title": "Postgres 19 Repack: Faster, Built-In Table Bloat Cleanup",
+   "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50569516",
+   "points": 185,
+   "comments": 29,
+   "created_at": "2026-11-20T02:43:49Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50325662",
+   "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy",
+   "discussion_url": "https://news.ycombinator.com/item?id=50325662",
+   "points": 182,
+   "comments": 92,
+   "created_at": "2026-11-01T13:47:24Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50541619",
+   "title": "Claude was trained on protein sequences at scale",
+   "url": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50541619",
+   "points": 181,
+   "comments": 77,
+   "created_at": "2026-11-18T03:47:43Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50487184",
+   "title": "OpenAI disbands its robotics team as its general models start running robots",
+   "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50487184",
+   "points": 181,
+   "comments": 74,
+   "created_at": "2026-11-13T17:55:23Z",
+   "matched_keyword": "OpenAI"
+  },
+  {
+   "source": "hackernews",
+   "id": "50623515",
+   "title": "Drone Maps of Salvage Yards",
+   "url": "https://salvageyarddrone.wordpress.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50623515",
+   "points": 180,
+   "comments": 74,
+   "created_at": "2026-11-24T04:00:28Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50499083",
+   "title": "US IRS free online tax filing open source repo (2025)",
+   "url": "https://github.com/IRS-Public/direct-file",
+   "discussion_url": "https://news.ycombinator.com/item?id=50499083",
+   "points": 179,
+   "comments": 112,
+   "created_at": "2026-11-14T17:48:20Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50338474",
+   "title": "Basically no one is using AI agents for their DoorDash orders",
+   "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50338474",
+   "points": 178,
+   "comments": 336,
+   "created_at": "2026-11-02T15:48:45Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50378643",
+   "title": "Show HN: Firenook – Firebase emulators in Rust: 40× faster writes, 10× less RAM",
+   "url": "https://firenook.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50378643",
+   "points": 178,
+   "comments": 30,
+   "created_at": "2026-11-05T13:07:29Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50586292",
+   "title": "ClawDOS – An AI coding agent for DOS",
+   "url": "http://ricapar.net/ClawDOS/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50586292",
+   "points": 176,
+   "comments": 53,
+   "created_at": "2026-11-21T05:38:01Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50497132",
+   "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
+   "url": "https://gitlab.com/snipedbywifi/terminactory",
+   "discussion_url": "https://news.ycombinator.com/item?id=50497132",
+   "points": 175,
+   "comments": 44,
+   "created_at": "2026-11-14T14:05:54Z",
+   "matched_keyword": "RAG"
+  },
+  {
+   "source": "hackernews",
+   "id": "50591260",
+   "title": "PostgreSQL Extensions in Go",
+   "url": "https://jespino.github.io/gopgext/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50591260",
+   "points": 173,
+   "comments": 41,
+   "created_at": "2026-11-21T17:08:04Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50560955",
+   "title": "Cooling buildings is overtaking heating them as an energy need, IEA says",
+   "url": "https://maccus.fr/en/cooling-overtaking-heating/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50560955",
+   "points": 170,
+   "comments": 112,
+   "created_at": "2026-11-19T14:57:14Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50339913",
+   "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
+   "url": "https://momentic.ai/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50339913",
+   "points": 168,
+   "comments": 136,
+   "created_at": "2026-11-02T17:05:25Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50391145",
+   "title": "We've built an open-source feature flag server for 11 years",
+   "url": "https://github.com/Unleash/unleash",
+   "discussion_url": "https://news.ycombinator.com/item?id=50391145",
+   "points": 167,
+   "comments": 117,
+   "created_at": "2026-11-06T11:40:06Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50354336",
+   "title": "Gitbook Breached",
+   "url": "https://news.ycombinator.com/item?id=50354336",
+   "discussion_url": "https://news.ycombinator.com/item?id=50354336",
+   "points": 165,
+   "comments": 45,
+   "created_at": "2026-11-03T16:45:49Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50548660",
+   "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
+   "url": "https://news.ycombinator.com/item?id=50548660",
+   "discussion_url": "https://news.ycombinator.com/item?id=50548660",
+   "points": 160,
+   "comments": 45,
+   "created_at": "2026-11-18T16:53:42Z",
+   "matched_keyword": "TypeScript"
+  },
+  {
+   "source": "hackernews",
+   "id": "50496921",
+   "title": "The Claude Delusion",
+   "url": "https://www.netmeister.org/blog/claude-delusion.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50496921",
+   "points": 153,
+   "comments": 202,
+   "created_at": "2026-11-14T13:36:17Z",
+   "matched_keyword": "Claude"
+  },
+  {
+   "source": "hackernews",
+   "id": "50344861",
+   "title": "LLMs are not superhuman at reading and writing neural network weights",
+   "url": "https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50344861",
+   "points": 152,
+   "comments": 23,
+   "created_at": "2026-11-02T22:26:53Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50336138",
+   "title": "Last night an AI agent performed brain surgery on a mouse",
+   "url": "https://twitter.com/OcanaSantero/status/2115442964574908902",
+   "discussion_url": "https://news.ycombinator.com/item?id=50336138",
+   "points": 144,
+   "comments": 118,
+   "created_at": "2026-11-02T12:50:59Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50691676",
+   "title": "How the US Economy Works – an interactive map",
+   "url": "https://economy.fogpier.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50691676",
+   "points": 144,
+   "comments": 58,
+   "created_at": "2026-11-29T20:16:21Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50560357",
+   "title": "PostgreSQL 19 Released",
+   "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50560357",
+   "points": 144,
+   "comments": 10,
+   "created_at": "2026-11-19T14:11:37Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50593481",
+   "title": "Pandex – Official European Law for AI Agents, over MCP",
+   "url": "https://www.pandex.io",
+   "discussion_url": "https://news.ycombinator.com/item?id=50593481",
+   "points": 141,
+   "comments": 37,
+   "created_at": "2026-11-21T20:47:41Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50471650",
+   "title": "Show HN: AgentRun – open-source, Self-improving Managed Agents",
+   "url": "https://github.com/Parcha-ai/agentrun/blob/main/README.md",
+   "discussion_url": "https://news.ycombinator.com/item?id=50471650",
+   "points": 138,
+   "comments": 41,
+   "created_at": "2026-11-12T18:15:48Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50334372",
+   "title": "BioWare co-founder: game execs \"have never made a game\" and don't get it",
+   "url": "https://www.pcgamer.com/gaming-industry/none-of-these-people-have-ever-made-a-game-bioware-co-founder-greg-zeschuk-says-of-game-industry-executives-they-just-dont-know-how-it-works/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50334372",
+   "points": 138,
+   "comments": 148,
+   "created_at": "2026-11-02T08:32:30Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50611593",
+   "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
+   "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50611593",
+   "points": 137,
+   "comments": 15,
+   "created_at": "2026-11-23T14:02:15Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50658063",
+   "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+   "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+   "discussion_url": "https://news.ycombinator.com/item?id=50658063",
+   "points": 137,
+   "comments": 78,
+   "created_at": "2026-11-26T18:25:21Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50667062",
+   "title": "Making a 3D fantasy map like a 16th-Century atlas",
+   "url": "https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas",
+   "discussion_url": "https://news.ycombinator.com/item?id=50667062",
+   "points": 135,
+   "comments": 18,
+   "created_at": "2026-11-27T14:02:52Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50574412",
+   "title": "Show HN: Drive around my village in 3D",
+   "url": "https://cherwellvalleymotorclub.app",
+   "discussion_url": "https://news.ycombinator.com/item?id=50574412",
+   "points": 133,
+   "comments": 98,
+   "created_at": "2026-11-20T13:32:42Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50581403",
+   "title": "Show HN: OpenComputer – an open source alternative to Devin",
+   "url": "https://github.com/diggerhq/opencomputer",
+   "discussion_url": "https://news.ycombinator.com/item?id=50581403",
+   "points": 131,
+   "comments": 36,
+   "created_at": "2026-11-20T20:19:56Z",
+   "matched_keyword": "open source"
+  },
+  {
+   "source": "hackernews",
+   "id": "50358352",
+   "title": "Show HN: Uncracked City, detective game where you question LLM suspects that lie",
+   "url": "https://uncracked.city",
+   "discussion_url": "https://news.ycombinator.com/item?id=50358352",
+   "points": 129,
+   "comments": 76,
+   "created_at": "2026-11-03T21:20:03Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50633531",
+   "title": "Show HN: Analysis of Hacker News predictions since 2008",
+   "url": "https://hnpredictions.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50633531",
+   "points": 128,
+   "comments": 109,
+   "created_at": "2026-11-24T19:46:54Z",
+   "matched_keyword": "Gemini"
+  },
+  {
+   "source": "hackernews",
+   "id": "50395919",
+   "title": "Memorilla: Latent Semantic Memory for LLMs",
+   "url": "https://arxiv.org/abs/2610.21375",
+   "discussion_url": "https://news.ycombinator.com/item?id=50395919",
+   "points": 125,
+   "comments": 14,
+   "created_at": "2026-11-06T18:03:33Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50427934",
+   "title": "Show HN: DBDelve – Open-Source DB Client Made with Rust and GPUI",
+   "url": "https://news.ycombinator.com/item?id=50427934",
+   "discussion_url": "https://news.ycombinator.com/item?id=50427934",
+   "points": 125,
+   "comments": 50,
+   "created_at": "2026-11-09T16:36:38Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50387738",
+   "title": "Nvidia Kubernetes Engine (NVKE)",
+   "url": "https://github.com/dsx-ai-factory/nvke",
+   "discussion_url": "https://news.ycombinator.com/item?id=50387738",
+   "points": 124,
+   "comments": 30,
+   "created_at": "2026-11-06T03:16:26Z",
+   "matched_keyword": "Kubernetes"
+  },
+  {
+   "source": "hackernews",
+   "id": "50496787",
+   "title": "Show HN: Zigzag, a native Mac browser for people leaving Arc",
+   "url": "https://github.com/ZigaoWang/zigzag",
+   "discussion_url": "https://news.ycombinator.com/item?id=50496787",
+   "points": 123,
+   "comments": 78,
+   "created_at": "2026-11-14T13:17:10Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50381687",
+   "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
+   "url": "https://github.com/rivet-dev/rivet",
+   "discussion_url": "https://news.ycombinator.com/item?id=50381687",
+   "points": 123,
+   "comments": 60,
+   "created_at": "2026-11-05T17:17:42Z",
+   "matched_keyword": "TypeScript"
+  },
+  {
+   "source": "hackernews",
+   "id": "50412591",
+   "title": "Why I will not be using LLMs in my coding",
+   "url": "https://www.polso.info/why-i-will-not-be-using-llms-coding",
+   "discussion_url": "https://news.ycombinator.com/item?id=50412591",
+   "points": 119,
+   "comments": 245,
+   "created_at": "2026-11-08T12:14:10Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50366971",
+   "title": "YC's Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
+   "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50366971",
+   "points": 112,
+   "comments": 179,
+   "created_at": "2026-11-04T15:28:31Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50634426",
+   "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+   "url": "https://news.ycombinator.com/item?id=50634426",
+   "discussion_url": "https://news.ycombinator.com/item?id=50634426",
+   "points": 112,
+   "comments": 115,
+   "created_at": "2026-11-24T20:44:15Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50368804",
+   "title": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
+   "url": "https://news.ycombinator.com/item?id=50368804",
+   "discussion_url": "https://news.ycombinator.com/item?id=50368804",
+   "points": 112,
+   "comments": 37,
+   "created_at": "2026-11-04T17:31:53Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50630294",
+   "title": "Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage",
+   "url": "https://masondata.ai/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50630294",
+   "points": 111,
+   "comments": 22,
+   "created_at": "2026-11-24T16:11:52Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50467763",
+   "title": "PostgreSQL 18.7, 17.12, 16.16, 15.20, 14.25, and 19 RC 2 Released",
+   "url": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50467763",
+   "points": 109,
+   "comments": 16,
+   "created_at": "2026-11-12T14:25:23Z",
+   "matched_keyword": "Postgres"
+  },
+  {
+   "source": "hackernews",
+   "id": "50637871",
+   "title": "Top open problems in mathematics ranked by LLM-assessed importance",
+   "url": "https://www.proofatlas.ai/open-problems/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50637871",
+   "points": 107,
+   "comments": 56,
+   "created_at": "2026-11-25T03:01:36Z",
+   "matched_keyword": "LLM"
+  },
+  {
+   "source": "hackernews",
+   "id": "50358314",
+   "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
+   "url": "https://github.com/finic-ai/kairos",
+   "discussion_url": "https://news.ycombinator.com/item?id=50358314",
+   "points": 107,
+   "comments": 37,
+   "created_at": "2026-11-03T21:16:48Z",
+   "matched_keyword": "MCP"
+  },
+  {
+   "source": "hackernews",
+   "id": "50403153",
+   "title": "Ask HN: How do you manage your AI agents' context across clients and projects?",
+   "url": "https://news.ycombinator.com/item?id=50403153",
+   "discussion_url": "https://news.ycombinator.com/item?id=50403153",
+   "points": 103,
+   "comments": 75,
+   "created_at": "2026-11-07T10:01:48Z",
+   "matched_keyword": "AI agent"
+  },
+  {
+   "source": "hackernews",
+   "id": "50486178",
+   "title": "North Korean hackers used fake video calls in $400M crypto hack, says FBI",
+   "url": "https://www.bbc.com/news/articles/cqdj1ellpd70o",
+   "discussion_url": "https://news.ycombinator.com/item?id=50486178",
+   "points": 102,
+   "comments": 36,
+   "created_at": "2026-11-13T16:50:22Z",
+   "matched_keyword": "SaaS"
+  },
+  {
+   "source": "hackernews",
+   "id": "50560461",
+   "title": "OpenAI still has a WebRTC Problem",
+   "url": "https://moq.dev/blog/webrtc-is-still-the-problem/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50560461",
+   "points": 101,
+   "comments": 32,
+   "created_at": "2026-11-19T14:20:08Z",
+   "matched_keyword": "OpenAI"
+  }
+ ]
+}
