@@ -21,6 +21,8 @@ def meta(path):
 
 def main():
     reports = sorted((DOCS / "reports").glob("*.html"), reverse=True)
+    retros = sorted((DOCS / "retro").glob("*.html"), reverse=True) if (DOCS / "retro").exists() else []
+    retro_links = "".join(f'<a href="retro/{r.name}">🔙 {html.escape(meta(r)[0])}</a>' for r in retros)
     rows = []
     for i, p in enumerate(reports):
         title, desc = meta(p)
@@ -39,7 +41,7 @@ def main():
 <header class="masthead"><p class="eyebrow">Salesforce 개발자를 위한 주간 테크 트렌드</p>
 <h1>Weekly Tech Brief</h1>
 <p class="lede">Hacker News · Reddit · X · Salesforce 소식에서 한 주 동안 화제가 된 내용을 골라 정리합니다.</p></header>
-<nav class="guide-nav" aria-label="가이드"><a href="guide/map.html">📍 AI 개발 기초 지도</a><a href="guide/my-workflow.html">🧭 나의 AI 업무 방식 v0</a></nav>
+<nav class="guide-nav" aria-label="가이드"><a href="guide/map.html">📍 AI 개발 기초 지도</a><a href="guide/my-workflow.html">🧭 나의 AI 업무 방식 v0</a>{retro_links}</nav>
 <ol class="archive">{''.join(rows) or '<li class="empty">아직 발행된 리포트가 없습니다.</li>'}</ol>
 </main></body></html>
 """
