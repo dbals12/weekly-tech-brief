@@ -1,0 +1,105 @@
+<!doctype html>
+<!--
+  월 단위 회고 리포트 골격. RETRO.md 지침을 따른다. {{...}}와 예시 블록을 실제 내용으로 채우고, 이 주석은 결과물에서 지운다.
+  모든 토픽: 판단 라벨(.pick) + 사다리 위치(.rung) + 쉽게 말하면(.easy) + 나랑 무슨 상관(.mine) + "지금도 유효한가"(.still)
+-->
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{9~11월 회고 헤드라인, 쉬운 말로}}</title>
+<meta name="description" content="{{3개월을 한 문장으로}}">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<main class="wrap">
+
+<nav class="guide-nav" aria-label="가이드">
+  <a href="../index.html">← 주간 리포트</a><a href="../guide/map.html">기초 지도</a><a href="../guide/my-workflow.html">나의 AI 업무 방식</a>
+</nav>
+
+<header class="masthead">
+  <p class="eyebrow">Weekly Tech Brief · 회고 · 2026년 9월–11월</p>
+  <h1>{{헤드라인}}</h1>
+  <p class="lede">{{3개월을 2~3문장으로. 주간 리포트를 읽기 전 배경지식이 되도록}}</p>
+  <div class="stats"><span>Hacker News <b>{{n}}</b></span><span>선정 토픽 <b>{{n}}</b></span></div>
+</header>
+
+<nav class="toc" aria-label="목차">
+  <a href="#big">3개월 큰 흐름</a><a href="#ladder">내 위치</a>
+  <a href="#m09">9월</a><a href="#m10">10월</a><a href="#m11">11월</a>
+  <a href="#through">이어진 것 · 사라진 것</a><a href="#start">지금 시작한다면</a>
+  <a href="#glossary">용어 사전</a><a href="#src">출처</a>
+</nav>
+
+<h2 id="big">3개월 큰 흐름</h2>
+<ol class="flow">
+  <li><h3>{{흐름 이름}}</h3><p class="easy">{{쉽게 말하면}}</p><p>{{어떤 사건들이 이 흐름을 만들었는지, 월별로 한 줄씩}}</p><p class="mine"><span class="label">나랑 무슨 상관?</span>{{}}</p></li>
+</ol>
+
+<h2 id="ladder">사다리로 보는 내 위치</h2>
+<p class="part-lede">요즘 뉴스는 대부분 사다리 꼭대기 이야기입니다. 바로 적용이 안 되는 건 당연합니다. 아래 칸을 하나씩 올라가면, 위쪽 뉴스가 내 일이 됩니다.</p>
+<div class="ladders">
+  <div class="ladder">
+    <h3>Salesforce DevOps 사다리</h3>
+    <ol>
+      <li class="here"><span class="no">1</span><span>{{단계명}}</span><span class="st">📍 지금 · {{state}}</span></li>
+      <li class="news"><span class="no">7</span><span>{{단계명}}</span><span class="st">📰 요즘 뉴스</span></li>
+    </ol>
+  </div>
+  <div class="ladder">
+    <h3>AI 활용 사다리</h3>
+    <ol>
+      <li class="here"><span class="no">1</span><span>{{단계명}}</span><span class="st">📍 지금</span></li>
+    </ol>
+  </div>
+</div>
+
+<!-- ============ 월 섹션: 9월, 10월, 11월 순서. 각 달마다 세 분류 ============ -->
+<section class="month" id="m09">
+  <h2>2026년 9월</h2>
+  <p class="part-lede">{{이 달을 한 줄로}}</p>
+
+  <h3 class="cat3">🛠 개발 · DevOps</h3>
+  <details class="deep">
+    <summary>
+      <div class="meta"><span class="pick know">🟡 알아만 둘 것</span><span class="rung">DevOps 7단계</span><span class="tag hn">HN 1,240▲</span></div>
+      <h4>{{제목}}</h4>
+      <p class="easy">{{쉽게 말하면}}</p>
+    </summary>
+    <div class="body">
+      <p><span class="label">무슨 일</span>{{사실, 날짜 포함}}</p>
+      <p><span class="label">왜 화제</span>{{}}</p>
+      <p class="sentiment"><span class="label">커뮤니티 반응</span><span class="pos">찬성: {{}}</span> / <span class="neg">우려: {{}}</span></p>
+      <p class="still"><b>지금도 유효한가?</b> {{12월 기준 후속: 계속 이어짐 / 잠잠해짐 / 뒤집힘, 근거}}</p>
+      <p class="gap"><span class="label">이걸 쓰려면</span>{{사다리에서 먼저 필요한 칸. 예: DevOps 3~5단계(Git, PR, CI)가 있어야 의미가 있다}}</p>
+      <p class="mine"><span class="label">나랑 무슨 상관?</span>{{}}</p>
+      <p><a href="{{원문}}">원문</a> · <a href="{{토론}}">HN 토론</a></p>
+    </div>
+  </details>
+
+  <h3 class="cat3">🤖 에이전트 · AI 활용 방식</h3>
+  <!-- 같은 details.deep 형식 -->
+
+  <h3 class="cat3">☁️ Salesforce</h3>
+  <!-- 같은 details.deep 형식. 릴리즈, 지원 종료, 이벤트 발표, 가격 변화 포함 -->
+</section>
+
+<h2 id="through">3개월 동안 이어진 것 · 반짝하고 사라진 것</h2>
+<p class="part-lede">판단 기준을 익히는 연습입니다. 몇 주씩 이어지는 주제는 🟢나 🟡일 가능성이 높고, 한 주 반짝한 주제는 대부분 ⚪입니다.</p>
+<div class="sf-side">
+  <div class="box"><h3>🔁 계속 이어진 주제</h3><ul><li><b>{{주제}}</b> — {{9월→10월→11월에 어떻게 이어졌나}}</li></ul></div>
+  <div class="box"><h3>💨 반짝하고 사라진 주제</h3><ul><li><b>{{주제}}</b> — {{왜 사라졌나}}</li></ul></div>
+</div>
+
+<h2 id="start">지금 시작한다면: 첫 8주</h2>
+<p class="part-lede">3개월 흐름을 보면 무엇부터 해야 하는지가 보입니다. 아래 순서는 config/ladders.json의 실습 경로이며, 매주 리포트의 "🪜 이번 주 한 칸"으로 하나씩 이어집니다.</p>
+<div class="weeks">
+  <div class="step-card"><b>1주 · AI 1단계 · 업무에서 가능</b>{{과제}}<br><span class="part-lede">{{왜 이 순서인지, 3개월 흐름과 연결해서 한 줄}}</span></div>
+</div>
+
+<h2 id="glossary">📖 용어 사전</h2>
+<dl class="glossary"><div><dt>{{용어}}</dt><dd>{{풀이}}</dd></div></dl>
+
+<h2 id="src">출처</h2>
+<ul class="sources"><li><a href="{{url}}">{{제목}}</a> — {{매체}}</li></ul>
+
+<footer>자동 생성: Claude · 수집 시각 {{UTC}} · 수집 실패/보완 내역: {{}} · <a href="../index.html">주간 리포트 목록</a></footer>
+</main></body></html>

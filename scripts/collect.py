@@ -79,12 +79,13 @@ def hn_top_comments(story_id, n):
     ]
 
 
-def collect_hn(cfg, since_ts, errors):
+def collect_hn(cfg, since_ts, errors, until_ts=None):
+    until = f",created_at_i<{until_ts}" if until_ts else ""
     items = {}
     try:
         for h in hn_search({
             "tags": "story",
-            "numericFilters": f"created_at_i>{since_ts},points>{cfg['front_min_points']}",
+            "numericFilters": f"created_at_i>{since_ts}{until},points>{cfg['front_min_points']}",
             "hitsPerPage": cfg["front_limit"],
         }):
             items[h["objectID"]] = hn_item(h)
@@ -95,7 +96,7 @@ def collect_hn(cfg, since_ts, errors):
         try:
             for h in hn_search({
                 "query": kw, "tags": "story", "hitsPerPage": 20,
-                "numericFilters": f"created_at_i>{since_ts},points>{cfg['keyword_min_points']}",
+                "numericFilters": f"created_at_i>{since_ts}{until},points>{cfg['keyword_min_points']}",
             }):
                 items.setdefault(h["objectID"], hn_item(h, kw))
         except Exception as e:

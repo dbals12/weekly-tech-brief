@@ -28,7 +28,7 @@
 <nav class="toc" aria-label="목차">
   <a href="#tldr">TL;DR</a>
   <a href="#sf" class="toc-sf">☁️ Salesforce</a>
-  <a href="#concept">📚 이번 주 개념</a>
+  <a href="#concept">📚 이번 주 개념</a><a href="#step">🪜 이번 주 한 칸</a>
   <a href="#top">🌐 Top 5</a><a href="#try">써볼 것</a><a href="#apply">업무 적용</a>
   <a href="#deep">Deep Dive</a><a href="#x">X</a><a href="#radar">키워드</a>
   <a href="#skip">넘겨도 됨</a><a href="#glossary">용어 사전</a><a href="#src">출처</a>
@@ -89,6 +89,19 @@
   <p><a href="../guide/map.html#{{anchor}}">기초 지도에서 보기 →</a></p>
 </section>
 
+<!-- ================= 이번 주 한 칸 (사다리 실습) ================= -->
+<section class="concept" id="step" style="border-left-color: var(--go)">
+  <p class="series">🪜 이번 주 한 칸 · 실습 {{n}}/16 · <span class="rung">{{DevOps/AI}} {{n}}단계</span> · <span class="where">{{업무에서 가능 / 개인 실습}}</span></p>
+  <h2>{{과제}}</h2>
+  <p class="easy">{{이 칸이 무엇이고 왜 필요한지 한두 문장}}</p>
+  <p><span class="label">이번 주 뉴스와 연결</span>{{이 칸 위에 있는 이번 주 뉴스. "이 칸이 있어야 그 뉴스를 쓸 수 있다"}}</p>
+  <ol>
+    <li>{{단계별 방법. 명령어는 공식 문서에서 확인한 것만}}</li>
+  </ol>
+  <p class="mine"><span class="label">다 했는지 확인</span>{{확인 방법}}</p>
+  <p><a href="{{공식 문서}}">막히면 볼 문서</a> · <a href="../guide/my-workflow.html">나의 AI 업무 방식</a></p>
+</section>
+
 <!-- ================= 카테고리 2: 테크 트렌드 ================= -->
 <section class="part part-tech">
   <p class="part-label">카테고리 2</p>
@@ -96,7 +109,7 @@
 
   <h3 class="sub" id="top">이번 주 Top 5</h3>
   <article class="card">
-    <div class="meta"><span class="pick know">🟡 알아만 둘 것</span><span class="tag hn">HN 1,240▲</span><span>{{AI/Agent/Dev/DevOps/SaaS}}</span></div>
+    <div class="meta"><span class="pick know">🟡 알아만 둘 것</span><span class="rung">AI 6단계</span><span class="tag hn">HN 1,240▲</span><span>{{AI/Agent/Dev/DevOps/SaaS}}</span></div>
     <h4><a href="{{원문 URL}}">{{제목}}</a></h4>
     <p class="easy">{{쉽게 말하면 한 문장}}</p>
     <p class="why"><span class="label">왜 화제?</span>{{한두 문장}}</p>
@@ -138,6 +151,7 @@
       <p><span class="label">왜 중요</span>{{배경과 의미}}</p>
       <p class="sentiment"><span class="label">커뮤니티 반응</span><span class="pos">찬성: {{요지}}</span> / <span class="neg">우려: {{요지}}</span></p>
       <blockquote>{{대표 댓글 번역}}<cite>— {{작성자}}, Hacker News</cite></blockquote>
+      <p class="gap"><span class="label">이걸 쓰려면</span>{{현재 위치보다 2단계 이상 위인 뉴스일 때만: 먼저 필요한 사다리 칸}}</p>
       <p class="mine"><span class="label">나랑 무슨 상관?</span>{{Salesforce 개발자 관점}}</p>
       <p><a href="{{원문}}">원문</a> · <a href="{{토론}}">HN 토론</a></p>
     </div>
