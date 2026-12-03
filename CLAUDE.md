@@ -74,6 +74,7 @@ python3 scripts/collect.py --week "$WEEK"
 
 ### 5. 웹 리포트 작성
 - `templates/report.html`의 구조와 클래스명을 그대로 따라 `docs/reports/$WEEK.html`을 만든다. 템플릿 상단 주석과 `{{...}}`가 남지 않게 한다.
+- 같은 주차 리포트가 이미 있으면 조금 고치지 말고 **현재 템플릿 구조로 처음부터 다시 쓴다**. 기존 리포트, selection.json, raw.json은 자료로 참고한다. 특히 기존 리포트에 `part-sf` 섹션이 없으면 옛 형식이므로 반드시 새로 쓴다.
 - `<title>`은 이번 주 헤드라인, `<meta name="description">`은 TL;DR 한 문장으로 쓴다(지난 호 목록과 Slack 미리보기에 쓰인다).
 - 모든 외부 링크는 실제 URL이어야 한다. HTML 특수문자는 이스케이프한다.
 - 출처 섹션에 리포트에서 인용한 모든 링크를 나열한다.
