@@ -1,0 +1,22 @@
+{
+  "note": "이번 주 개념 연재 순서. 에이전트는 data/progress.json의 next 번호 개념을 다루고 1 증가시킨다. 끝까지 가면 처음으로 돌아가 '심화' 편으로 다룬다. anchor는 docs/guide/map.html의 id.",
+  "concepts": [
+    {"n": 1,  "anchor": "llm",              "title": "LLM은 어떻게 답을 만드나"},
+    {"n": 2,  "anchor": "context",          "title": "토큰과 Context window: AI가 한 번에 볼 수 있는 양"},
+    {"n": 3,  "anchor": "prompt",           "title": "좋은 프롬프트의 구조"},
+    {"n": 4,  "anchor": "plan-act",         "title": "Plan 모드와 Act 모드"},
+    {"n": 5,  "anchor": "instruction-file", "title": "지시 파일(AGENTS.md, Rules)로 AI 온보딩하기"},
+    {"n": 6,  "anchor": "tool-calling",     "title": "Tool calling: AI가 도구를 쓰는 방법"},
+    {"n": 7,  "anchor": "mcp",              "title": "MCP: AI와 시스템을 잇는 표준"},
+    {"n": 8,  "anchor": "rag",              "title": "RAG와 Grounding: 근거를 붙여 답하게 하기"},
+    {"n": 9,  "anchor": "agent-loop",       "title": "에이전트는 어떻게 스스로 일하나"},
+    {"n": 10, "anchor": "coding-agent",     "title": "Coding agent 비교: OpenCode, Agentforce Vibes, Claude Code"},
+    {"n": 11, "anchor": "skills",           "title": "Skills와 Plugins"},
+    {"n": 12, "anchor": "subagent",         "title": "Subagent: 일을 나눠 맡기기"},
+    {"n": 13, "anchor": "guardrails",       "title": "Guardrails와 권한: AI가 못 하게 막기"},
+    {"n": 14, "anchor": "evals",            "title": "Evals: AI가 잘하는지 시험하기"},
+    {"n": 15, "anchor": "cost",             "title": "AI 비용 구조와 Prompt cache"},
+    {"n": 16, "anchor": "security",         "title": "AI 시대의 보안: Prompt injection과 공급망"},
+    {"n": 17, "anchor": "models",           "title": "프런티어 모델과 오픈 웨이트 모델"}
+  ]
+}

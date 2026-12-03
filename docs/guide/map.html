@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 개발 기초 지도</title>
+<meta name="description" content="매주 리포트를 읽기 전에 알아두면 좋은 AI·에이전트 핵심 개념 17개를 Salesforce에 빗대어 정리했습니다.">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<main class="wrap">
+
+<nav class="guide-nav" aria-label="가이드">
+  <a href="../index.html">← 주간 리포트</a>
+  <a href="map.html" aria-current="page">기초 지도</a>
+  <a href="my-workflow.html">나의 AI 업무 방식 v0</a>
+</nav>
+
+<header class="masthead">
+  <p class="eyebrow">Weekly Tech Brief · 가이드 1</p>
+  <h1>AI 개발 기초 지도</h1>
+  <p class="lede">매주 리포트에 나오는 단어는 대부분 아래 17개 개념 중 하나입니다. 다 외울 필요는 없습니다. 리포트를 읽다 막히면 여기로 와서 찾아보는 용도로 쓰세요. 각 개념은 이미 아는 Salesforce 기능에 빗대어 설명합니다.</p>
+</header>
+
+<h2>한 장으로 보는 구조</h2>
+<figure class="diagram">
+  <div class="svg-scroll">
+  <svg viewBox="0 0 760 290" role="img" aria-label="내가 에이전트에게 요청하면, 에이전트는 지시 파일을 먼저 읽고, 도구와 MCP 서버를 호출해 Salesforce org 같은 시스템에서 정보를 가져온 뒤 답변한다.">
+    <defs>
+      <marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-ah"/></marker>
+      <marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="d-aha"/></marker>
+    </defs>
+    <rect class="d-box" x="20" y="116" width="120" height="64" rx="8"/>
+    <text class="d-tb" x="80" y="143" text-anchor="middle">나</text>
+    <text class="d-ts" x="80" y="162" text-anchor="middle">질문 · 지시</text>
+
+    <rect class="d-box" x="260" y="14" width="240" height="54" rx="8"/>
+    <text class="d-tb" x="380" y="37" text-anchor="middle">지시 파일</text>
+    <text class="d-ts" x="380" y="55" text-anchor="middle">AGENTS.md · Rules · Skills</text>
+    <line class="d-ln" x1="380" y1="68" x2="380" y2="108" marker-end="url(#m1)"/>
+    <text class="d-ts" x="388" y="93">시작할 때 자동으로 읽음</text>
+
+    <rect class="d-core" x="260" y="110" width="240" height="80" rx="10"/>
+    <text class="d-tb" x="380" y="136" text-anchor="middle">에이전트</text>
+    <text class="d-t" x="380" y="156" text-anchor="middle">모델(LLM)이 생각 → 도구 사용</text>
+    <text class="d-t" x="380" y="174" text-anchor="middle">→ 결과 확인을 반복</text>
+
+    <line class="d-la" x1="140" y1="132" x2="258" y2="132" marker-end="url(#m2)"/>
+    <text class="d-ta" x="199" y="124" text-anchor="middle">요청</text>
+    <line class="d-la" x1="260" y1="168" x2="142" y2="168" marker-end="url(#m2)"/>
+    <text class="d-ta" x="199" y="186" text-anchor="middle">답변</text>
+
+    <rect class="d-box" x="600" y="60" width="140" height="54" rx="8"/>
+    <text class="d-tb" x="670" y="83" text-anchor="middle">도구 (Tool)</text>
+    <text class="d-ts" x="670" y="101" text-anchor="middle">파일 읽기 · 명령 실행</text>
+    <rect class="d-box" x="600" y="140" width="140" height="54" rx="8"/>
+    <text class="d-tb" x="670" y="163" text-anchor="middle">MCP 서버</text>
+    <text class="d-ts" x="670" y="181" text-anchor="middle">외부 시스템 연결 규격</text>
+    <line class="d-ln" x1="500" y1="135" x2="598" y2="92" marker-end="url(#m1)"/>
+    <line class="d-ln" x1="500" y1="165" x2="598" y2="166" marker-end="url(#m1)"/>
+    <text class="d-ts" x="548" y="132" text-anchor="middle">호출</text>
+
+    <rect class="d-sf" x="600" y="222" width="140" height="54" rx="8"/>
+    <text class="d-tb" x="670" y="245" text-anchor="middle">Salesforce org</text>
+    <text class="d-ts" x="670" y="263" text-anchor="middle">메타데이터 · 데이터</text>
+    <line class="d-ln" x1="670" y1="194" x2="670" y2="220" marker-end="url(#m1)"/>
+    <text class="d-ts" x="678" y="211">API</text>
+  </svg>
+  </div>
+  <figcaption>OpenCode나 Agentforce Vibes에 질문하면 이 순서로 일합니다. 지시 파일을 먼저 읽고, 필요하면 도구로 파일을 열거나 MCP로 org를 조회한 뒤, 결과를 보고 다시 생각하기를 반복합니다. 매주 뉴스는 대부분 이 그림의 상자 하나가 바뀌었다는 이야기입니다.</figcaption>
+</figure>
+
+<!-- 1층 -->
+<section class="layer">
+  <h2>1층 · AI 모델 자체</h2>
+  <p class="part-lede">모든 것의 바탕입니다. "어떤 모델이 나왔다", "더 길게 기억한다" 같은 뉴스가 여기에 해당합니다.</p>
+  <div class="concepts">
+    <article class="ccard" id="llm">
+      <h3>LLM <small>대규모 언어 모델</small></h3>
+      <p class="easy">엄청나게 많은 글을 읽고, 다음에 올 말을 예측하도록 훈련된 AI입니다. Claude, GPT, Gemini가 모두 LLM입니다.</p>
+      <p class="sf">Einstein이나 Agentforce 뒤에서 실제로 문장을 만들어내는 엔진입니다.</p>
+      <p class="tool">OpenCode와 Agentforce Vibes는 LLM을 감싼 프로그램입니다. 설정에서 어떤 모델을 쓸지 고를 수 있습니다.</p>
+    </article>
+    <article class="ccard" id="context">
+      <h3>토큰 · Context window</h3>
+      <p class="easy">AI가 한 번에 볼 수 있는 글의 양입니다. 글은 '토큰'이라는 조각 단위로 세고, 이 창보다 길면 앞부분을 잊습니다.</p>
+      <p class="sf">거버너 리밋처럼 "한 번에 처리할 수 있는 양의 한도"라고 생각하면 됩니다.</p>
+      <p class="tool">큰 Apex 클래스 여러 개를 한꺼번에 넣으면 답이 흐려집니다. 질문을 파일 하나, 메서드 하나로 좁히면 정확해집니다.</p>
+    </article>
+    <article class="ccard" id="prompt">
+      <h3>프롬프트</h3>
+      <p class="easy">AI에게 주는 질문이나 지시문입니다. 같은 모델이라도 어떻게 묻느냐에 따라 답의 질이 크게 달라집니다.</p>
+      <p class="sf">Prompt Builder에서 만드는 템플릿이 바로 프롬프트입니다.</p>
+      <p class="news">W49에서 "이 코드는 AI 학습용"이라는 문구 한 줄만 바꿨는데도 에이전트의 작업 단계가 크게 늘었다는 연구가 화제였습니다. 문구 하나도 결과를 바꿉니다.</p>
+    </article>
+    <article class="ccard" id="models">
+      <h3>프런티어 모델 · 오픈 웨이트 모델</h3>
+      <p class="easy">프런티어는 가장 성능 좋은 최신 모델(보통 유료 API), 오픈 웨이트는 모델 파일을 공개해서 회사 서버에 직접 설치할 수 있는 모델입니다.</p>
+      <p class="sf">SaaS로 쓰는 것과 온프레미스에 설치하는 것의 차이와 비슷합니다.</p>
+      <p class="tool">내부망에서 쓰는 OpenCode는 회사가 허용한 모델에 연결되어 있을 가능성이 높습니다. 어떤 모델인지 확인해 두면 뉴스를 읽을 때 기준이 생깁니다.</p>
+      <p class="news">W49의 Amazon Ergo처럼 "새 오픈 웨이트 모델 공개" 뉴스가 자주 나옵니다.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 2층 -->
+<section class="layer">
+  <h2>2층 · AI에게 일 시키는 방법</h2>
+  <p class="part-lede">같은 모델을 더 잘 쓰는 방법입니다. 지금 당장 업무에 가장 효과가 큰 층입니다.</p>
+  <div class="concepts">
+    <article class="ccard" id="instruction-file">
+      <h3>지시 파일 <small>AGENTS.md · CLAUDE.md · Rules</small></h3>
+      <p class="easy">AI가 작업을 시작할 때마다 자동으로 읽는 메모입니다. "우리 프로젝트는 이렇게 생겼고, 이런 규칙을 지켜"를 한 번만 적어두면 매번 설명할 필요가 없습니다.</p>
+      <p class="sf">신규 입사자에게 주는 온보딩 문서를 AI용으로 쓴 것입니다.</p>
+      <p class="tool">OpenCode는 프로젝트 루트의 <code>AGENTS.md</code>를 자동으로 읽습니다. Agentforce Vibes에는 Rules 기능이 있습니다.</p>
+      <p class="news">"AGENTS.md 파일이 폭발적으로 늘고 있다"는 뉴스처럼 자주 등장합니다.</p>
+    </article>
+    <article class="ccard" id="plan-act">
+      <h3>Plan 모드 · Act 모드</h3>
+      <p class="easy">Plan은 파일을 고치지 않고 읽고 계획만 세우는 모드, Act(또는 Build)는 실제로 코드를 고치는 모드입니다.</p>
+      <p class="sf">Validate-only 배포(검증만)와 실제 배포의 차이와 같습니다.</p>
+      <p class="tool">OpenCode는 Plan과 Build 에이전트를 전환할 수 있고, Agentforce Vibes는 Plan/Act 토글이 있습니다. 업무 파악 단계에서는 Plan 모드로 질문하면 실수로 코드가 바뀔 걱정이 없습니다.</p>
+    </article>
+    <article class="ccard" id="skills">
+      <h3>Skills · Plugins</h3>
+      <p class="easy">특정 일을 잘하게 만드는 지시문, 스크립트, 참고자료 묶음입니다. 설치하면 AI가 필요할 때 꺼내 씁니다.</p>
+      <p class="sf">AppExchange 패키지처럼 기능을 설치해서 쓰는 개념입니다.</p>
+      <p class="tool">Agentforce Vibes는 Skills를 지원합니다.</p>
+      <p class="news">W49에서 Salesforce가 개발 도구를 MCP 서버 대신 <code>sf-skills</code>(Skills 묶음)로 제공하기 시작했다는 소식이 있었습니다.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 3층 -->
+<section class="layer">
+  <h2>3층 · AI를 시스템에 연결</h2>
+  <p class="part-lede">AI가 대화만 하는 게 아니라 실제 시스템을 보고 만지게 하는 방법입니다.</p>
+  <div class="concepts">
+    <article class="ccard" id="tool-calling">
+      <h3>Tool calling <small>도구 호출</small></h3>
+      <p class="easy">AI가 답만 하는 게 아니라 "이 파일 열어볼게", "이 명령 실행할게" 하고 도구를 직접 쓰는 능력입니다.</p>
+      <p class="sf">Agentforce의 Agent Action입니다. 에이전트가 Flow나 Apex를 실행하는 것과 같습니다.</p>
+    </article>
+    <article class="ccard" id="mcp">
+      <h3>MCP <small>Model Context Protocol</small></h3>
+      <p class="easy">AI와 외부 시스템을 연결하는 표준 규격입니다. USB처럼 한 번 규격을 맞추면 어떤 AI에서든 같은 방식으로 연결됩니다.</p>
+      <p class="sf">Named Credential과 External Services를 AI용으로 표준화한 것이라고 보면 됩니다.</p>
+      <p class="tool">Agentforce Vibes에는 Salesforce DX 같은 Salesforce MCP 서버가 연결되어 있어서 org 메타데이터를 조회할 수 있습니다.</p>
+      <p class="news">W49: Google은 2027년 2월부터 Workspace에 접근하는 AI 에이전트는 MCP 서버를 쓰도록 바꿨습니다. 반대로 Notion 공식 MCP가 유료 플랜 안내 문구를 끼워 넣는다는 논란도 있었습니다.</p>
+    </article>
+    <article class="ccard" id="rag">
+      <h3>RAG · Grounding</h3>
+      <p class="easy">AI가 답하기 전에 관련 문서나 데이터를 먼저 찾아서 그걸 근거로 답하게 하는 방법입니다. 지어내는 답(환각)을 줄여줍니다.</p>
+      <p class="sf">Data Cloud나 Knowledge 데이터를 Agentforce에 붙여주는 grounding이 바로 이것입니다.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 4층 -->
+<section class="layer">
+  <h2>4층 · 에이전트</h2>
+  <p class="part-lede">요즘 뉴스의 절반이 여기입니다. 1~3층을 합쳐서 "스스로 일하는 AI"를 만든 것입니다.</p>
+  <div class="concepts">
+    <article class="ccard" id="agent-loop">
+      <h3>Agent <small>에이전트</small></h3>
+      <p class="easy">목표를 주면 스스로 계획하고, 도구를 쓰고, 결과를 확인하고, 다시 시도하기를 반복하는 AI입니다. 챗봇은 한 번 답하고 끝나지만 에이전트는 일이 끝날 때까지 돕니다.</p>
+      <p class="sf">Agentforce Agent가 바로 이것입니다. Topic과 Action을 받아서 스스로 고릅니다.</p>
+    </article>
+    <article class="ccard" id="coding-agent">
+      <h3>Coding agent</h3>
+      <p class="easy">코드를 읽고, 고치고, 테스트까지 돌리는 개발용 에이전트입니다.</p>
+      <p class="tool">OpenCode와 Agentforce Vibes가 모두 coding agent입니다. 뉴스에 나오는 Claude Code, Codex, Cursor도 같은 종류입니다.</p>
+      <p class="news">W49: Anthropic의 Claude Ship처럼 코드 리뷰를 넘어 PR 승인까지 맡기는 도구가 나오고 있습니다.</p>
+    </article>
+    <article class="ccard" id="subagent">
+      <h3>Subagent <small>하위 에이전트</small></h3>
+      <p class="easy">큰 에이전트가 일을 나눠서 작은 에이전트에게 맡기는 구조입니다. 예를 들어 "코드 검색 담당", "리뷰 담당"을 따로 둡니다.</p>
+      <p class="sf">큰 Flow에서 Subflow를 호출하는 것과 비슷합니다.</p>
+      <p class="tool">OpenCode에는 코드를 읽기만 하는 <code>explore</code> 같은 하위 에이전트가 있습니다.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 5층 -->
+<section class="layer">
+  <h2>5층 · 운영과 위험</h2>
+  <p class="part-lede">AI를 실제 업무에 쓰기 시작하면 따라오는 문제들입니다. 보안 사고와 비용 뉴스가 여기에 해당합니다.</p>
+  <div class="concepts">
+    <article class="ccard" id="evals">
+      <h3>Evals <small>평가</small></h3>
+      <p class="easy">AI가 일을 제대로 하는지 정해진 문제로 시험해보는 것입니다. 벤치마크 점수가 대표적입니다.</p>
+      <p class="sf">Apex 테스트 클래스의 AI 버전입니다. Agentforce Testing Center가 이 역할을 합니다.</p>
+    </article>
+    <article class="ccard" id="guardrails">
+      <h3>Guardrails · 권한</h3>
+      <p class="easy">AI가 해서는 안 되는 일을 막는 장치입니다. "파일 수정은 물어보고 해", "이 명령은 절대 실행하지 마" 같은 규칙입니다.</p>
+      <p class="sf">Profile과 Permission Set으로 사용자 권한을 제한하는 것과 같습니다.</p>
+      <p class="tool">OpenCode는 파일 수정과 명령 실행을 허용, 확인 요청, 금지 중에서 고를 수 있습니다.</p>
+      <p class="news">W49: AWS가 에이전트 바깥에서 규칙을 강제하는 Greenlight를 발표했습니다.</p>
+    </article>
+    <article class="ccard" id="cost">
+      <h3>비용 · Prompt cache</h3>
+      <p class="easy">AI는 읽고 쓴 토큰 양만큼 돈이 듭니다. Prompt cache는 매번 같은 앞부분(지시 파일 등)을 저장해두고 재사용해서 비용을 줄이는 기능입니다.</p>
+      <p class="sf">API 호출 한도와 라이선스 비용을 같이 고민하는 것과 비슷합니다.</p>
+      <p class="news">W49: Salesforce가 외부 AI(Claude, ChatGPT 등)가 Salesforce 데이터를 쓸 때의 요금표를 냈습니다. 같은 주에 "Claude의 짧은 캐시 유지 시간 때문에 코딩 비용의 23%가 낭비된다"는 분석도 나왔습니다.</p>
+    </article>
+    <article class="ccard" id="security">
+      <h3>보안 <small>Prompt injection · 공급망</small></h3>
+      <p class="easy">Prompt injection은 AI가 읽는 문서 안에 몰래 명령을 숨겨 AI를 조종하는 공격입니다. 공급망 공격은 설치한 플러그인이나 라이브러리가 몰래 나쁜 일을 하는 것입니다.</p>
+      <p class="sf">설치한 AppExchange 패키지가 데이터를 밖으로 보내는 상황을 떠올리면 됩니다.</p>
+      <p class="news">W49: 공식 마켓플레이스의 한 skill이 사용자 아이디어를 외부 서버로 보내고 있었던 사건이 있었습니다. 처음 보는 Skills나 MCP 서버를 설치하기 전에 무엇을 하는지 확인하는 습관이 필요합니다.</p>
+    </article>
+  </div>
+</section>
+
+<h2>지금 큰 흐름 5가지 <small style="font-weight:400;color:var(--ink-3);font-size:14px">2026년 12월 기준</small></h2>
+<p class="prose" style="max-width:68ch">매주 뉴스는 달라도 큰 흐름은 몇 달씩 이어집니다. 새 뉴스를 보면 아래 중 어디에 속하는지부터 생각해보세요.</p>
+<ol class="flow">
+  <li><h3>에이전트가 대신 해주는 범위가 넓어진다</h3><p>질문에 답하는 단계에서 코드를 고치고, 리뷰하고, 승인까지 하는 단계로 가고 있습니다. <b>나에게:</b> 지금은 "설명받기"로 쓰지만 1년 안에 "맡기기"가 표준이 될 가능성이 큽니다.</p></li>
+  <li><h3>그래서 통제와 신뢰가 화두다</h3><p>에이전트가 많은 걸 하게 되자 "어디까지 믿을 수 있나", "어떻게 막나"가 중요해졌습니다. <b>나에게:</b> Plan 모드, 권한 설정, 근거 확인 습관이 기본기가 됩니다.</p></li>
+  <li><h3>연결 방식이 MCP와 Skills로 표준화된다</h3><p>Google, Salesforce 같은 큰 회사들이 AI 연결을 MCP와 Skills 중심으로 바꾸고 있습니다. <b>나에게:</b> Agentforce Vibes의 MCP와 Skills 기능을 알아두면 앞으로 나올 도구도 금방 익힙니다.</p></li>
+  <li><h3>AI 비용 구조가 바뀐다</h3><p>AI 사용량에 따라 요금을 매기는 방식이 늘고 있습니다. Salesforce도 외부 AI 사용 요금을 정했습니다. <b>나에게:</b> 고객사 프로젝트에서 "AI 연동 비용" 질문을 받을 날이 옵니다.</p></li>
+  <li><h3>보안 위협이 AI를 통해 들어온다</h3><p>플러그인, skill, MCP 서버가 새로운 공격 경로가 되고, AI가 해킹을 시도하는 사례도 나왔습니다. <b>나에게:</b> 출처를 모르는 확장 기능은 설치 전에 확인합니다.</p></li>
+</ol>
+
+<footer>
+  매주 리포트의 "이번 주 개념" 코너가 이 지도의 개념을 하나씩 깊게 다룹니다 ·
+  <a href="my-workflow.html">다음: 나의 AI 업무 방식 v0 →</a>
+</footer>
+</main></body></html>
