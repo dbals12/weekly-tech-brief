@@ -2,8 +2,9 @@
 <!--
   주간 리포트 골격. 에이전트는 이 구조와 클래스명을 그대로 쓰고 {{...}} 와 예시 블록을 실제 내용으로 채운다.
   예시 블록(card, details.deep 등)은 필요한 개수만큼 복제한다. 이 주석은 결과물에서 지운다.
-  모든 항목은 "쉽게 말하면"(.easy)으로 시작하고 "나랑 무슨 상관?"(.mine)과 영향도 배지(.impact)를 단다.
-  영향도 배지: <span class="impact high">영향 높음</span> / <span class="impact mid">영향 중간</span> / <span class="impact low">참고</span>
+  모든 항목은 "쉽게 말하면"(.easy)으로 시작하고 "나랑 무슨 상관?"(.mine)과 판단 라벨(.pick)을 단다.
+  판단 라벨: <span class="pick go">🟢 지금 해볼 것</span> / <span class="pick know">🟡 알아만 둘 것</span> / <span class="pick skip">⚪ 넘겨도 됨</span>
+  🟢에는 장소도 단다: <span class="where">업무에서 가능</span> 또는 <span class="where">개인 실습</span>
 -->
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -27,9 +28,11 @@
 <nav class="toc" aria-label="목차">
   <a href="#tldr">TL;DR</a>
   <a href="#sf" class="toc-sf">☁️ Salesforce</a>
+  <a href="#concept">📚 이번 주 개념</a>
   <a href="#top">🌐 Top 5</a><a href="#try">써볼 것</a><a href="#apply">업무 적용</a>
   <a href="#deep">Deep Dive</a><a href="#x">X</a><a href="#radar">키워드</a>
-  <a href="#glossary">용어 사전</a><a href="#src">출처</a>
+  <a href="#skip">넘겨도 됨</a><a href="#glossary">용어 사전</a><a href="#src">출처</a>
+  <a href="../guide/map.html">기초 지도</a><a href="../guide/my-workflow.html">나의 AI 업무 방식</a>
 </nav>
 
 <h2 id="tldr">이번 주 한눈에</h2>
@@ -62,7 +65,7 @@
   <h3 class="sub">📢 릴리즈·공지·지원 종료</h3>
   <details class="deep" id="sf-1">
     <summary>
-      <div class="meta"><span class="impact high">영향 높음</span><span class="tag sf">{{출처 매체}}</span></div>
+      <div class="meta"><span class="pick go">🟢 지금 해볼 것</span><span class="where">업무에서 가능</span><span class="tag sf">{{출처 매체}}</span></div>
       <h4>{{제목}}</h4>
       <p class="easy">{{쉽게 말하면: 전문용어 없이 한 문장}}</p>
     </summary>
@@ -75,6 +78,17 @@
   </details>
 </section>
 
+<!-- ================= 이번 주 개념 (연재) ================= -->
+<section class="concept" id="concept">
+  <p class="series">📚 이번 주 개념 · {{n}}/17 · 기초 지도 연재</p>
+  <h2>{{curriculum 제목}}</h2>
+  <p class="easy">{{쉽게 말하면 한두 문장}}</p>
+  <p><span class="label">비유</span>{{Salesforce 기능에 빗댄 설명}}</p>
+  <p><span class="label">이번 주 뉴스에서</span>{{이 개념이 등장한 이번 주 항목 1~2개, 리포트 앵커로 링크}}</p>
+  <p class="mine"><span class="label">5분 실습 (업무에서 가능)</span>{{OpenCode나 Agentforce Vibes에서 직접 확인하는 방법}}</p>
+  <p><a href="../guide/map.html#{{anchor}}">기초 지도에서 보기 →</a></p>
+</section>
+
 <!-- ================= 카테고리 2: 테크 트렌드 ================= -->
 <section class="part part-tech">
   <p class="part-label">카테고리 2</p>
@@ -82,7 +96,7 @@
 
   <h3 class="sub" id="top">이번 주 Top 5</h3>
   <article class="card">
-    <div class="meta"><span class="impact mid">영향 중간</span><span class="tag hn">HN 1,240▲</span><span>{{AI/Agent/Dev/DevOps/SaaS}}</span></div>
+    <div class="meta"><span class="pick know">🟡 알아만 둘 것</span><span class="tag hn">HN 1,240▲</span><span>{{AI/Agent/Dev/DevOps/SaaS}}</span></div>
     <h4><a href="{{원문 URL}}">{{제목}}</a></h4>
     <p class="easy">{{쉽게 말하면 한 문장}}</p>
     <p class="why"><span class="label">왜 화제?</span>{{한두 문장}}</p>
@@ -92,6 +106,7 @@
 
   <h3 class="sub" id="try">🛠 이번 주 직접 써볼 것</h3>
   <article class="card try">
+    <div class="meta"><span class="pick go">🟢 지금 해볼 것</span><span class="where">{{업무에서 가능 / 개인 실습}}</span></div>
     <h4>{{도구/기능 이름}}</h4>
     <p class="effort">소요 {{15분}} · 난이도 {{하}} · {{무료/유료}}</p>
     <p class="easy">{{무엇인지 쉬운 말로}}</p>
@@ -114,7 +129,7 @@
   <h4 class="cat">AI</h4>
   <details class="deep" id="deep-1">
     <summary>
-      <div class="meta"><span class="impact low">참고</span><span class="tag hn">HN 1,240▲ · 512 댓글</span></div>
+      <div class="meta"><span class="pick skip">⚪ 넘겨도 됨</span><span class="tag hn">HN 1,240▲ · 512 댓글</span></div>
       <h4>{{제목}}</h4>
       <p class="easy">{{쉽게 말하면 한 문장}}</p>
     </summary>
@@ -135,6 +150,12 @@
     <p class="easy">{{포스트 요지, 쉬운 말로}}</p>
     <p class="why">{{왜 주목받았는지}} · <a href="{{x.com 링크}}">포스트</a></p>
   </article>
+
+  <h3 class="sub" id="skip">⚪ 이번 주 넘겨도 되는 것</h3>
+  <p class="part-lede">화제였지만 지금 내 업무와 성장에는 거리가 먼 것들입니다. 제목만 보고 넘기세요.</p>
+  <ul class="skiplist">
+    <li><b>{{제목}}</b> — {{한 줄: 무엇이고 왜 넘겨도 되는지}}</li>
+  </ul>
 
   <h3 class="sub" id="radar">키워드 레이더</h3>
   <div class="table-wrap"><table>

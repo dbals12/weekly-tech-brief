@@ -14,6 +14,13 @@
 - 외부 시스템 연동: REST/GraphQL API, Named Credentials, Platform Events
 - AI 코딩 도구 활용 (Claude Code, Agentforce for Developers 등)
 
+## 현재 상황 (2026-12-03 기준)
+- 업무 도구: 회사 내부망 때문에 **OpenCode**와 **Agentforce Vibes**만 쓸 수 있다. Claude Code 등 다른 도구는 업무에서 못 쓴다.
+- 업무 단계: 아직 업무 파악 중. AI는 주로 시스템 개념 질문과 소스코드 해석에 쓴다.
+- 개인 목표: 업무와 별개로 트렌드 파악과 활용으로 역량을 키우고 싶다. 개인 실습은 무료 Salesforce Developer Edition org와 개인 PC에서 한다.
+- 기준 문서: docs/guide/my-workflow.html (나의 AI 업무 방식 v0). 업무 적용 제안은 이 v0을 출발점으로 "다음 한 걸음"을 제안한다.
+- 기초 개념이 아직 부족하다. docs/guide/map.html(기초 지도)의 개념을 매주 하나씩 연재로 다룬다.
+
 ## 읽는 수준
 - Salesforce 개발은 실무자 수준. AI 연구, 암호학, 인프라 깊은 내용은 비전문가.
 - 전문용어가 몰려 있으면 읽기 어려워한다(2026-12-02 피드백: "내용이 좀 어렵다"). 쉬운 말 요약을 먼저 주고 깊은 내용은 뒤에.
