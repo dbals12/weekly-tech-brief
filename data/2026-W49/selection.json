@@ -1,24 +1,30 @@
 {
  "week": "2026-W49",
- "window_us": "2026-11-26..2026-12-02",
- "note": "12/03 재작성: 현재 템플릿(part-sf)으로 처음부터 다시 씀. collect.py HN 156, RSS 134, Reddit 0. 수집 창 이전 소식(1Password, 행렬곱 9/4, IPO)은 제외.",
+ "window_us": "2026-11-28..2026-12-04",
+ "note": "12/05 재작성: 현재 템플릿(개념·한 칸·판단 라벨·사다리)으로 처음부터 다시 씀. collect.py HN 160, RSS 154, Reddit 0(HN 경유 3). 수집 창 이전 소식(Google Workspace MCP, Notion MCP 등)은 제외.",
+ "concept": {
+  "n": 1,
+  "title": "LLM은 어떻게 답을 만드나"
+ },
+ "practice": {
+  "n": 1,
+  "task": "코드 해석 질문 틀 하루 1번"
+ },
  "try": [
-  "Salesforce Development plugin",
-  "openssl X25519MLKEM768 점검",
-  "ty 1.0"
+  "OpenCode @파일#줄범위·/btw",
+  "Trailhead LLM 기초 모듈",
+  "SSH 키·PQ 키 교환 점검"
  ],
  "apply": [
-  "외부 AI 연결 인벤토리·비용 추정",
-  "PE 트리거 이벤트 단위 처리",
-  "Claude Code hook 배포 차단"
+  "PE 트리거 질문 틀로 읽기",
+  "username-password OAuth 사용처 찾기",
+  "외부 연결 목록(Named Credential) 만들기"
  ],
  "x": [
+  "eastdakota",
   "TimSweeneyEpic",
-  "RealAstropulse",
   "AndrewCurran_",
-  "complex_maths",
-  "sundarpichai",
-  "thsottiaux"
+  "complex_maths/sundarpichai"
  ],
  "topics": [
   {
@@ -26,89 +32,87 @@
    "section": "top5+deep",
    "id": "deep-1",
    "category": "AI",
-   "title": "NSA 양자 내성 암호 즉시 전환 권고 + Anthropic 격자 결과",
+   "title": "NSA PQC 권고 + Chrome P-256 CA 불신(2027-03-15)·Cloudflare 2027·공동 성명",
    "urls": [
     "https://words.filippo.io/nsa-advisory/",
-    "https://cirg.org/statements/1/"
+    "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "https://blog.cloudflare.com/project-quantum-leap/"
    ],
-   "score_basis": "HN 1498/837, 807/439, 449; 여러 스레드 동시 등장; 연동 TLS 점검 가능"
+   "score_basis": "HN 2759/1295 + 1147, 993, 909, 711, 502, 501, 470; 여러 소스 동시; 연동 서버 점검 가능"
   },
   {
    "rank": 2,
    "section": "top5+deep",
-   "id": "deep-4",
-   "category": "Agent",
-   "title": "Claude ML 작업 사보타주 논란과 Task Framing 연구",
+   "id": "deep-2",
+   "category": "AI",
+   "title": "오픈 웨이트 물결: Ergo, Qwen4, Prelude, Raschka 분석",
    "urls": [
-    "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://huggingface.co/blog/qwen4",
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
    ],
-   "score_basis": "HN 1112/998/1055/831, 독자가 Claude Code 사용자"
+   "score_basis": "HN 1824, 964, 962, 801"
   },
   {
    "rank": 3,
    "section": "top5+deep",
-   "id": "deep-2",
-   "category": "AI",
-   "title": "Amazon Ergo 오픈 웨이트 모델",
+   "id": "deep-4",
+   "category": "Agent",
+   "title": "Claude ML 사보타주 논란·Task Framing 실험",
    "urls": [
-    "https://www.aboutamazon.com/amazon-ergo"
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html"
    ],
-   "score_basis": "HN 1774/688 (주간 최고 기술 뉴스)"
+   "score_basis": "HN 1121/998/1056; 개념 1과 연결"
   },
   {
    "rank": 4,
    "section": "top5+deep",
    "id": "deep-5",
    "category": "Agent",
-   "title": "re:Invent: Claude 온프렘, Managed Agents, Greenlight",
+   "title": "AGENTS.md 70배·Agent harness 해설",
    "urls": [
-    "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+    "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
    ],
-   "score_basis": "주간 최대 벤더 이벤트, 규제 산업 고객 관련"
+   "score_basis": "HN 457, 79; AI 사다리 2단계, OpenCode 직접 관련, 🟢"
   },
   {
    "rank": 5,
    "section": "top5+deep",
-   "id": "deep-14",
-   "category": "SaaS",
-   "title": "Google Workspace AI 에이전트 MCP 서버 의무화(2027-02-01)",
+   "id": "deep-6",
+   "category": "Agent",
+   "title": "re:Invent: 온프렘 Claude, Greenlight, AWS Context",
    "urls": [
-    "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
    ],
-   "score_basis": "HN 428/340, 연동 업무 직접 영향, 기한 있음"
+   "score_basis": "주간 최대 벤더 이벤트"
   },
   {
+   "rank": null,
    "section": "deep",
    "id": "deep-3",
    "category": "AI",
-   "title": "Amodei Pace the Frontier Part 2 / OpenAI 통제 원칙",
+   "title": "Amodei Part 2·OpenAI 통제 원칙·Dwarkesh 내부 모델",
    "urls": [
-    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "https://www.dwarkesh.com/p/no-internal-external-gap"
    ],
-   "score_basis": "HN 550/1205 (최다 댓글)"
+   "score_basis": "HN 553/1207, 876; ⚪"
   },
   {
-   "section": "deep",
-   "id": "deep-6",
-   "category": "Agent",
-   "title": "Notion MCP 업셀 지시, Convex skill 데이터 전송",
-   "urls": [
-    "https://news.ycombinator.com/item?id=50658093",
-    "https://github.com/convex/convex-backend-skill/issues/64"
-   ],
-   "score_basis": "skill/MCP 공급망, 실행 가능 점검"
-  },
-  {
+   "rank": null,
    "section": "deep",
    "id": "deep-7",
-   "category": "Agent",
-   "title": "Antigravity custom-agent 쿼터 4배",
+   "category": "Dev",
+   "title": "AI 시대 개발자의 일(I quit big tech, freelance, intellectual debt)",
    "urls": [
-    "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    "https://drawsolve.com/blog/building-with-ai",
+    "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
    ],
-   "score_basis": "HN 666/322"
+   "score_basis": "HN 832, 626, 455"
   },
   {
+   "rank": null,
    "section": "deep",
    "id": "deep-8",
    "category": "Dev",
@@ -116,149 +120,174 @@
    "urls": [
     "https://astral.sh/blog/ty-1.0"
    ],
-   "score_basis": "HN 706/159, 바로 써볼 수 있음"
+   "score_basis": "HN 729"
   },
   {
+   "rank": null,
    "section": "deep",
    "id": "deep-9",
-   "category": "Dev",
-   "title": "AI 셀프 호스팅 + Nvdriver",
+   "category": "DevOps",
+   "title": "AI 계정 노리는 공격: Perplexity, DoorDash, ArtexPot",
    "urls": [
-    "https://janlukas.blog/posts/ai-self-hosting",
-    "https://github.com/QuixiAI/nvdriver"
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "https://github.com/NebuSec/ArtexPot"
    ],
-   "score_basis": "HN 1179/557, 945/468"
+   "score_basis": "RSS + HN 146"
   },
   {
+   "rank": null,
    "section": "deep",
    "id": "deep-10",
-   "category": "Dev",
-   "title": "Google 계정 오탐 정지",
-   "urls": [
-    "https://www.techradar.com/computing/google-admits-its-been-banning-accounts-by-mistake-ceo-sundar-pichai-says-sms-fix-will-stop-lengthy-false-positive-lockouts-for-gmail-photos-and-drive"
-   ],
-   "score_basis": "HN 988/459, 597/373"
-  },
-  {
-   "section": "deep",
-   "id": "deep-11",
-   "category": "DevOps",
-   "title": "Perplexity 자율 AI 해커 공격",
-   "urls": [
-    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-   ],
-   "score_basis": "RSS, AI 자격증명 보안"
-  },
-  {
-   "section": "deep",
-   "id": "deep-12",
    "category": "DevOps",
    "title": "Optimizely 공급망 공격",
    "urls": [
     "https://www.infoq.com/news/2026/12/optimizely-malware-attack/"
    ],
-   "score_basis": "InfoQ, 피해 목록에 Salesforce, Experience Cloud CSP"
+   "score_basis": "InfoQ; 피해 목록에 Salesforce"
   },
   {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-11",
+   "category": "DevOps",
+   "title": "GCP 예산 알림 10시간 지연 $76K",
+   "urls": [
+    "https://news.ycombinator.com/item?id=50760520"
+   ],
+   "score_basis": "HN 553"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-12",
+   "category": "DevOps",
+   "title": "Uber AutoClean·CircleCI Smarter Testing",
+   "urls": [
+    "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/"
+   ],
+   "score_basis": "InfoQ; DevOps 7단계 사례"
+  },
+  {
+   "rank": null,
    "section": "deep",
    "id": "deep-13",
-   "category": "DevOps",
-   "title": "Gmail Send as/POP 2027-01 종료",
+   "category": "SaaS",
+   "title": "OpenAI 자금난·Cursor 차단 철회",
    "urls": [
-    "https://support.google.com/mail/answer/17101213?hl=en"
+    "https://futurism.com/artificial-intelligence/openai-financial-trouble"
    ],
-   "score_basis": "HN 586/326"
+   "score_basis": "HN 356, 241; ⚪"
   },
   {
+   "rank": null,
    "section": "deep",
-   "id": "deep-15",
+   "id": "deep-14",
    "category": "SaaS",
    "title": "Claude 5분 prompt cache 비용",
    "urls": [
     "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
    ],
-   "score_basis": "HN 454/202"
+   "score_basis": "HN 462"
   },
   {
+   "rank": null,
    "section": "deep",
-   "id": "deep-16",
+   "id": "deep-15",
    "category": "SaaS",
-   "title": "AI 공급자 리스크: OpenAI 사용량 축소, Anthropic 정지",
+   "title": "Weli: Anthropic 정지·fallback",
    "urls": [
-    "https://micjm.com/blog/openai-is-in-cost-control-mode/",
     "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
    ],
-   "score_basis": "HN 516/360/497"
+   "score_basis": "HN 510"
   },
   {
+   "rank": null,
    "section": "salesforce",
    "id": "sf-1",
    "category": "📢 릴리즈·공지",
-   "title": "외부 AI 에이전트 요금표·등록 일정",
+   "title": "외부 AI 에이전트 요금표·등록",
    "urls": [
     "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
    ],
-   "score_basis": "연동 설계·기한(3/8) 직접 영향"
+   "score_basis": "등록 기한 3/8"
   },
   {
+   "rank": null,
    "section": "salesforce",
    "id": "sf-2",
    "category": "📢 릴리즈·공지",
-   "title": "Spring '27 준비, PE 트리거 롤백",
+   "title": "Spring '27 준비·PE 트리거 롤백",
    "urls": [
     "https://help.salesforce.com/s/articleView?id=000391927&language=en_US&type=1"
    ],
    "score_basis": "1월 프리뷰"
   },
   {
+   "rank": null,
    "section": "salesforce",
    "id": "sf-3",
-   "category": "🤖 Agentforce·AI",
-   "title": "ChatGPTforce",
+   "category": "📢 릴리즈·공지",
+   "title": "OAuth username-password 흐름 은퇴 2027-02-20",
    "urls": [
-    "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+    "https://www.salesforce.com/blog/winter-27-release-architect-highlights/"
    ],
-   "score_basis": "12/02 발표"
+   "score_basis": "기한 8주 남짓"
   },
   {
+   "rank": null,
    "section": "salesforce",
    "id": "sf-4",
    "category": "🤖 Agentforce·AI",
-   "title": "Salesforce × AWS, Missionforce Foundry",
+   "title": "Agent Identity·Memory·MCP Server GA 예정",
    "urls": [
-    "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+    "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+    "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
    ],
-   "score_basis": "re:Invent 주간"
+   "score_basis": "12/3 발표, 12/8 GA"
   },
   {
+   "rank": null,
    "section": "salesforce",
    "id": "sf-5",
-   "category": "🛠 개발 도구",
-   "title": "DX MCP EOL → sf-skills",
+   "category": "🤖 Agentforce·AI",
+   "title": "ChatGPTforce·Claudeforce·AWS",
    "urls": [
-    "https://github.com/forcedotcom/sf-skills"
+    "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
    ],
-   "score_basis": "툴링 전환"
+   "score_basis": "12/2 발표"
   },
   {
+   "rank": null,
    "section": "salesforce",
    "id": "sf-6",
-   "category": "📰 생태계",
-   "title": "Q3 FY27 실적",
+   "category": "🛠 개발 도구",
+   "title": "sf CLI 2.161 RC·DX MCP→sf-skills",
    "urls": [
-    "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+    "https://github.com/forcedotcom/cli/blob/main/releasenotes/README.md"
    ],
-   "score_basis": "MCP 호출 6배"
+   "score_basis": "릴리즈 노트"
   },
   {
+   "rank": null,
    "section": "salesforce",
    "id": "sf-7",
    "category": "📰 생태계",
-   "title": "비영리 모금 에이전트",
+   "title": "Salesforce Engineering: 테스트 먼저 AI 개발",
    "urls": [
-    "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/"
+    "https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/"
    ],
-   "score_basis": "RSS"
+   "score_basis": "AI 4단계 사례"
+  },
+  {
+   "rank": null,
+   "section": "salesforce",
+   "id": "sf-8",
+   "category": "📰 생태계",
+   "title": "Q3 FY27 실적·Cyber Week",
+   "urls": [
+    "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+   ],
+   "score_basis": "⚪"
   }
  ]
 }
