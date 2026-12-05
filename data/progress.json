@@ -1,6 +1,10 @@
 {
- "next": 1,
- "history": {},
- "practice": 1,
- "practice_history": {}
+ "next": 2,
+ "history": {
+  "2026-W49": 1
+ },
+ "practice": 2,
+ "practice_history": {
+  "2026-W49": 1
+ }
 }
