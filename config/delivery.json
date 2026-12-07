@@ -1,10 +1,8 @@
 {
   "pages_base_url": "https://dbals12.github.io/weekly-tech-brief",
   "slack": {
-    "workspace": "company",
     "target": "dm_self",
-    "user_display_name": "self",
-    "note": "채널이 아니라 본인 DM(나와의 대화)으로 보낸다"
+    "note": "채널이 아니라 연결된 계정 본인의 DM(나와의 대화)으로만 보낸다. 워크스페이스와 사용자 정보는 루틴 프롬프트(비공개)에 있다."
   },
   "notion": {
     "database_title": "Weekly Tech Brief",

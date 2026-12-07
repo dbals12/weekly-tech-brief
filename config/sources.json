@@ -22,7 +22,13 @@
       "Salesforce",
       "TypeScript",
       "Postgres",
-      "open source"
+      "open source",
+      "Codex",
+      "ChatGPT Enterprise",
+      "on-prem",
+      "air-gapped",
+      "open-weight",
+      "enterprise AI"
     ],
     "comments_for_top": 25,
     "comments_per_story": 5
@@ -120,7 +126,9 @@
       "https://admin.salesforce.com/blog",
       "https://help.salesforce.com/s/articleView?id=release-notes.salesforce_release_notes.htm",
       "https://www.anthropic.com/news",
-      "https://news.ycombinator.com/best"
+      "https://news.ycombinator.com/best",
+      "https://openai.com/news/",
+      "https://academy.openai.com/"
     ]
   }
 }
