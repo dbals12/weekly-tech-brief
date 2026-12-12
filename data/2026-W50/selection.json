@@ -1,0 +1,265 @@
+{
+ "week": "2026-W50",
+ "window_us": "2026-12-05..2026-12-11",
+ "note": "collect.py HN 168, RSS 158, Reddit 0(HN 경유 1). 원문·토론은 5개 조사 에이전트가 WebFetch로 읽음. developer.salesforce.com 403 → 검색 요약·GitHub README로 보완.",
+ "concept": {
+  "n": 2,
+  "title": "토큰과 Context window: AI가 한 번에 볼 수 있는 양"
+ },
+ "practice": {
+  "n": 2,
+  "task": "Developer Edition org 만들기, VS Code와 sf CLI 설치, CLI로 org 로그인"
+ },
+ "try": [
+  "Agentforce Vibes context 표시·OpenCode 압축",
+  "gh secure",
+  "Salesforce Code Analyzer"
+ ],
+ "apply": [
+  "시스템 지도 노트에 '요청 외 변경' 보고 규칙",
+  "외부 내용 속 지시 따르지 않기 규칙",
+  "사라질 sf 명령 찾기"
+ ],
+ "x": [
+  "ID_AA_Carmack",
+  "__alpoge__",
+  "franzbruckhoff/superalesha",
+  "ns123abc",
+  "game00dev",
+  "OpenAI"
+ ],
+ "salesforce": [
+  {
+   "id": "sf-1",
+   "title": "sf CLI 2.161.16/2.162.6 비밀번호 확인 경고, force user 명령 2027-03-01 삭제",
+   "url": "https://github.com/forcedotcom/cli/blob/main/releasenotes/README.md",
+   "score_basis": "공식 릴리즈 노트, 스크립트 영향"
+  },
+  {
+   "id": "sf-2",
+   "title": "Spring '27 일정, Salesforce for Outlook 은퇴(미확인)",
+   "url": "https://www.getclientell.com/salesforce-blogs/salesforce-spring-27-release-deployments",
+   "score_basis": "릴리즈 시즌 준비, 제3자 출처"
+  },
+  {
+   "id": "sf-3",
+   "title": "Geminiforce",
+   "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+   "score_basis": "Newsroom 12/9, AIforce 흐름 3주째"
+  },
+  {
+   "id": "sf-4",
+   "title": "Koa Decisions 라우팅 30배",
+   "url": "https://engineering.salesforce.com/engineering-ai-decision-models-how-salesforce-slashed-agentforce-routing-latency-by-more-than-30x/",
+   "score_basis": "Engineering 12/7, 개념 2와 연결"
+  },
+  {
+   "id": "sf-5",
+   "title": "에이전트 등록·Salesforce in Claude 후속",
+   "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+   "score_basis": "지난주 기한 후속, GA 미확인"
+  },
+  {
+   "id": "sf-6",
+   "title": "RISFest 212 squads",
+   "url": "https://www.salesforce.com/news/stories/rapid-innovation-squad-learnings/",
+   "score_basis": "Newsroom 12/11, 현장 AI 조직 참고"
+  },
+  {
+   "id": "sf-7",
+   "title": "SMB 설문·쇼핑 에이전트",
+   "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
+   "score_basis": "Newsroom, ⚪"
+  },
+  {
+   "id": "sf-8",
+   "title": "Trailblazer Community Slack 이전",
+   "url": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
+   "score_basis": "커뮤니티 창구, Reddit 미수집"
+  }
+ ],
+ "topics": [
+  {
+   "rank": 1,
+   "section": "top5+deep",
+   "id": "deep-6",
+   "category": "Agent",
+   "title": "GitLab 숨은 AI 지시",
+   "urls": [
+    "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+   ],
+   "score_basis": "HN 767/402; 폐쇄망·업무 규칙과 직결"
+  },
+  {
+   "rank": 2,
+   "section": "top5+deep",
+   "id": "deep-5",
+   "category": "Agent",
+   "title": "Silent instruction overrides 42.8%",
+   "urls": [
+    "https://arxiv.org/abs/2612.03914",
+    "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"
+   ],
+   "score_basis": "HN 317+95; 🟢 업무에서 가능"
+  },
+  {
+   "rank": 3,
+   "section": "top5+deep",
+   "id": "deep-12",
+   "category": "DevOps",
+   "title": "HashiCorp CI 침입·HCP Terraform 중단",
+   "urls": [
+    "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+   ],
+   "score_basis": "HN 801+502+94+46; 공급망"
+  },
+  {
+   "rank": 4,
+   "section": "top5+deep",
+   "id": "deep-1",
+   "category": "AI",
+   "title": "GPT-6.3 Astra",
+   "urls": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ],
+   "score_basis": "HN 980/551 + AA 158; OpenAI 파트너 관점"
+  },
+  {
+   "rank": 5,
+   "section": "top5+deep",
+   "id": "deep-2",
+   "category": "AI",
+   "title": "TRACE Act·오픈 웨이트 규제",
+   "urls": [
+    "https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html",
+    "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+   ],
+   "score_basis": "HN 1760+921+848+212; 폐쇄망 모델 조달"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-3",
+   "category": "AI",
+   "title": "암호 공동 성명·Claude AUP·NSA·OpenSSH",
+   "urls": [
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+   ],
+   "score_basis": "HN 1299, 1261, 636, 480; 지난주 후속"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-4",
+   "category": "AI",
+   "title": "로컬 모델 충분론·Grafana·AISI",
+   "urls": [
+    "https://www.potluria.com/blog/local-models-are-good-enough-now"
+   ],
+   "score_basis": "HN 645, 511, 460, 348"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-7",
+   "category": "Agent",
+   "title": "하네스 다이어트(Anthropic, Uber, deepsense, DeepMind, MiniMax)",
+   "urls": [
+    "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/"
+   ],
+   "score_basis": "InfoQ·TNS + HN 50; AI 2단계"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-8",
+   "category": "Agent",
+   "title": "에이전트 기억·PayPal MCP gateway",
+   "urls": [
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/"
+   ],
+   "score_basis": "HN 717"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-9",
+   "category": "Dev",
+   "title": "Copilot Fusion",
+   "urls": [
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+   ],
+   "score_basis": "HN 226"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-10",
+   "category": "Dev",
+   "title": "배움은 시간 낭비? / AI 스킬 / 현장 바이브코딩",
+   "urls": [
+    "https://news.ycombinator.com/item?id=50797973"
+   ],
+   "score_basis": "HN 1028/919, 506, 695"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-11",
+   "category": "Dev",
+   "title": "LLM UI smells",
+   "urls": [
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+   ],
+   "score_basis": "HN 1159"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-13",
+   "category": "DevOps",
+   "title": "Linux TCP 포트 가로채기",
+   "urls": [
+    "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+   ],
+   "score_basis": "HN 763; ⚪"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-14",
+   "category": "DevOps",
+   "title": "AWS 사전 검사·Cloudflare 에이전트 검색",
+   "urls": [
+    "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/",
+    "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/"
+   ],
+   "score_basis": "RSS"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-15",
+   "category": "SaaS",
+   "title": "OpenRouter State of AI 2026",
+   "urls": [
+    "https://openrouter.ai/state-of-ai/2026"
+   ],
+   "score_basis": "HN 630 + SaaStr"
+  },
+  {
+   "rank": null,
+   "section": "deep",
+   "id": "deep-16",
+   "category": "SaaS",
+   "title": "에이전트 이탈·Adobe 3%",
+   "urls": [
+    "https://www.saastr.com/how-agents-churn-differently-than-humans-they-pick-before-anyone-shops-leave-without-telling-you-and-rarely-come-back/"
+   ],
+   "score_basis": "SaaStr RSS"
+  }
+ ]
+}

@@ -12,5 +12,22 @@
   "Salesforce": 12,
   "Gemini/Google AI": 11,
   "MCP": 4
+ },
+ "2026-W50": {
+  "Agent": 55,
+  "OpenAI": 36,
+  "Quota/Pricing": 36,
+  "Regulation/Policy": 35,
+  "Security incident": 34,
+  "Claude": 27,
+  "Open-weight/Local LLM": 18,
+  "Anthropic": 16,
+  "Cryptography/PQC": 14,
+  "Gemini/Google AI": 10,
+  "Harness/Memory": 9,
+  "Salesforce": 7,
+  "Supply chain": 6,
+  "MCP": 2,
+  "re:Invent/AWS": 0
  }
 }
