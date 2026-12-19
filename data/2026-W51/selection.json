@@ -1,0 +1,201 @@
+{
+ "week": "2026-W51",
+ "window_us": "2026-12-12..2026-12-18",
+ "note": "collect.py HN 87(1면·일부 키워드 시간 초과), RSS 171, Reddit 0(미수집). 원문·토론은 4개 조사 에이전트가 WebFetch로 읽음. developer/admin.salesforce.com·salesforceben 403 → 검색 요약·GitHub README·Help 문서로 보완.",
+ "concept": {
+  "n": 3,
+  "title": "좋은 프롬프트의 구조"
+ },
+ "practice": {
+  "n": 3,
+  "task": "sf 프로젝트를 만들고 org의 메타데이터를 내려받은 뒤, 필드 하나를 로컬에서 고쳐 다시 배포"
+ },
+ "top5": [
+  "deep-1",
+  "deep-5",
+  "deep-15",
+  "deep-12",
+  "deep-2"
+ ],
+ "try": [
+  "OpenCode 읽기 전용 설명 에이전트",
+  "Gemini Live 1 (AI Studio 무료)",
+  "Muse Glimmer 1.5 로컬 + OpenCode"
+ ],
+ "apply": [
+  "질문 틀 4칸 구조",
+  "건수는 SOQL로 확인",
+  "판단 공개 규칙"
+ ],
+ "x": [
+  "NeelNanda5",
+  "Intelligence_ai",
+  "thijs",
+  "AIatMeta"
+ ],
+ "salesforce": [
+  {
+   "id": "sf-1",
+   "title": "sf CLI 2.162.7 정식판: npm 설치 Node.js ^22.20.0||>=24.5.0",
+   "category": "SF 개발 도구",
+   "url": "https://github.com/forcedotcom/cli/blob/main/releasenotes/README.md",
+   "score_basis": "공식 릴리즈 노트, 개인 실습 환경 직접 영향"
+  },
+  {
+   "id": "sf-2",
+   "title": "Spring '27 일정·Salesforce for Outlook 1/30 은퇴 확정",
+   "category": "SF 릴리즈",
+   "url": "https://help.salesforce.com/s/articleView?id=000393445&language=en_US&type=1",
+   "score_basis": "공식 Help, 운영 일정"
+  },
+  {
+   "id": "sf-3",
+   "title": "Salesforce in Claude GA (12/15)",
+   "category": "SF Agentforce·AI",
+   "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+   "score_basis": "4주째 AIforce 흐름"
+  },
+  {
+   "id": "sf-4",
+   "title": "Agentforce 판단 엔진 재설계·멀티 에이전트 설계",
+   "category": "SF Agentforce·AI",
+   "url": "https://engineering.salesforce.com/rebuilding-the-brain-of-agentforce-inside-its-next-generation-ai-reasoning-engine/",
+   "score_basis": "엔지니어링 블로그, 설계 원칙"
+  },
+  {
+   "id": "sf-5",
+   "title": "Marketing Cloud 확장(ChatGPT 플러그인 베타)",
+   "category": "SF Agentforce·AI",
+   "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+   "score_basis": "OpenAI 연결, 독자 업무와 거리"
+  },
+  {
+   "id": "sf-6",
+   "title": "사내 사례: Keep the math in code, RISFest 승인 병목",
+   "category": "SF 생태계",
+   "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+   "score_basis": "현장 AI 조직 참고"
+  },
+  {
+   "id": "sf-7",
+   "title": "SharkNinja Agentforce 영상 안내 시범",
+   "category": "SF 생태계",
+   "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+   "score_basis": "실시간 영상 흐름 사례"
+  }
+ ],
+ "deep": [
+  {
+   "id": "deep-1",
+   "title": "OpenAI Skydive",
+   "category": "AI",
+   "url": "https://openai.com/index/meet-skydive/",
+   "score_basis": "HN 1699/1478"
+  },
+  {
+   "id": "deep-2",
+   "title": "오픈 웨이트 규제: TRACE·SAFE AI Act·청원·Mistral 5",
+   "category": "AI",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "score_basis": "HN 1237, 3주 연속, 폐쇄망 관련"
+  },
+  {
+   "id": "deep-3",
+   "title": "GPT-Live-1.2·Gemini Live Duplex 1",
+   "category": "AI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "score_basis": "HN 378+362, 실시간 흐름"
+  },
+  {
+   "id": "deep-4",
+   "title": "Gemini Titanium(+Helium, Agent)",
+   "category": "AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "score_basis": "HN 741"
+  },
+  {
+   "id": "deep-5",
+   "title": "Search smuggling",
+   "category": "Agent",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "score_basis": "HN 790, 업무 바로 적용"
+  },
+  {
+   "id": "deep-6",
+   "title": "OpenAI 에이전트 감독 연구",
+   "category": "Agent",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "score_basis": "파트너 관련, 지난주 흐름 연결"
+  },
+  {
+   "id": "deep-7",
+   "title": "AI PR 자동 승인: Meesho·Qodo",
+   "category": "Agent",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "score_basis": "DevOps 7단계 사례"
+  },
+  {
+   "id": "deep-8",
+   "title": "OpenCode v2.6",
+   "category": "Agent",
+   "url": "https://github.com/anomalyco/opencode/releases",
+   "score_basis": "독자 업무 도구"
+  },
+  {
+   "id": "deep-9",
+   "title": "Anthropic Rattle·검증 파서 버그",
+   "category": "Dev",
+   "url": "https://github.com/anthropics/rattle",
+   "score_basis": "HN 543"
+  },
+  {
+   "id": "deep-10",
+   "title": "Go SDK 75MB",
+   "category": "Dev",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "score_basis": "HN 251"
+  },
+  {
+   "id": "deep-11",
+   "title": "GitHub Sponsors 미지급·CockroachDB 소스 비공개",
+   "category": "Dev",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "score_basis": "HN 1777+167"
+  },
+  {
+   "id": "deep-12",
+   "title": "HCP Terraform 중단 후속",
+   "category": "DevOps",
+   "url": "https://status.hashicorp.com",
+   "score_basis": "HN 724, 2주 연속"
+  },
+  {
+   "id": "deep-13",
+   "title": "Kubernetes 1.38·sorona.xyz",
+   "category": "DevOps",
+   "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+   "score_basis": "RSS"
+  },
+  {
+   "id": "deep-14",
+   "title": "Grafana 에이전트 관측 GA·GitHub AHP",
+   "category": "DevOps",
+   "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/",
+   "score_basis": "RSS"
+  },
+  {
+   "id": "deep-15",
+   "title": "Google GCP 프로젝트 정지·계정 차단",
+   "category": "SaaS",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "score_basis": "HN 456+760"
+  },
+  {
+   "id": "deep-16",
+   "title": "ChatGPT·Codex 사용량 공유·연 계약 종말론",
+   "category": "SaaS",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "score_basis": "HN 160, 요금 흐름"
+  }
+ ]
+}

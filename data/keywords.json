@@ -29,5 +29,24 @@
   "Supply chain": 6,
   "MCP": 2,
   "re:Invent/AWS": 0
+ },
+ "2026-W51": {
+  "Agent": 50,
+  "OpenAI": 48,
+  "Realtime voice/video": 39,
+  "Quota/Pricing": 29,
+  "Regulation/Policy": 25,
+  "Open-weight/Local LLM": 19,
+  "Security incident": 15,
+  "Gemini/Google AI": 14,
+  "Claude": 12,
+  "Anthropic": 12,
+  "Salesforce": 9,
+  "Computer use": 9,
+  "Supply chain": 8,
+  "Math proofs": 8,
+  "Cryptography/PQC": 5,
+  "Harness/Memory": 3,
+  "MCP": 3
  }
 }
