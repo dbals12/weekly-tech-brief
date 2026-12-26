@@ -48,5 +48,23 @@
   "Cryptography/PQC": 5,
   "Harness/Memory": 3,
   "MCP": 3
+ },
+ "2026-W52": {
+  "Claude": 50,
+  "Agent": 45,
+  "Security incident": 38,
+  "Anthropic": 35,
+  "OpenAI": 30,
+  "Safeguards/Refusal": 28,
+  "Quota/Pricing": 20,
+  "Open-weight/Local LLM": 19,
+  "Regulation/Policy": 19,
+  "Gemini/Google AI": 9,
+  "Supply chain": 8,
+  "Math proofs": 5,
+  "Skills": 4,
+  "MCP": 3,
+  "Data retention/ZDR": 2,
+  "Salesforce": 1
  }
 }

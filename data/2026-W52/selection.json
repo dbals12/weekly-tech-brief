@@ -1,0 +1,209 @@
+{
+ "week": "2026-W52",
+ "window_us": "2026-12-19..2026-12-25",
+ "note": "collect.py HN 182, RSS 121, Reddit 0(API 키 없음; r/codex 2건은 HN 링크). 원문·토론은 조사 에이전트 4개가 WebFetch로 읽음. developer/admin.salesforce.com·salesforceben·thenewstack 403, reuters 차단, X 본문 402 → Help 문서·npm·검색 요약·기사 인용으로 보완.",
+ "concept": {
+  "n": 4,
+  "title": "Plan 모드와 Act 모드"
+ },
+ "practice": {
+  "n": 4,
+  "task": "시스템 지도 노트(AGENTS.md 또는 Rules) 초안을 AI에게 맡기고 직접 고치기"
+ },
+ "top5": [
+  "deep-1",
+  "deep-5",
+  "deep-6",
+  "deep-3",
+  "deep-9"
+ ],
+ "try": [
+  "지시 파일·스킬 폴더 점검",
+  "Neutrino-2 로컬 실행",
+  "Git 2.98 새 기능"
+ ],
+ "apply": [
+  "은퇴 대상 로그인 방식 연동 찾기(LoginHistory)",
+  "Plan 모드 변경 영향 분석 틀",
+  "Apex LLM JSON stop_reason 확인"
+ ],
+ "x": [
+  "sam_mccandlish",
+  "arthurmensch",
+  "NVIDIAAI",
+  "littmath",
+  "sama"
+ ],
+ "salesforce": [
+  {
+   "id": "sf-1",
+   "title": "OAuth 2.0 Username-Password 흐름 2027-02-20 은퇴, 90일 연장 12/22~",
+   "category": "SF 릴리즈·지원 종료",
+   "url": "https://help.salesforce.com/s/articleView?id=005461279&language=en_US&type=1",
+   "score_basis": "공식 Help, 연동 장애 위험, 기한 명확"
+  },
+  {
+   "id": "sf-2",
+   "title": "SOAP API login() 미사용 운영 org 2027-01-31 비활성화",
+   "category": "SF 릴리즈·지원 종료",
+   "url": "https://help.salesforce.com/s/articleView?id=005462386&language=en_US&type=1",
+   "score_basis": "공식 Help, 운영 연동 영향"
+  },
+  {
+   "id": "sf-3",
+   "title": "Spring '27 샌드박스 프리뷰 1/8–9, refresh 마감 1/7",
+   "category": "SF 릴리즈",
+   "url": "https://help.salesforce.com/s/articleView?id=000391927&language=en_US&type=1",
+   "score_basis": "지난주 날짜 충돌 해소"
+  },
+  {
+   "id": "sf-4",
+   "title": "공식 은퇴 목록: Data Mask 12/31, Outlook 1/30, S2S 2월",
+   "category": "SF 지원 종료",
+   "url": "https://help.salesforce.com/s/articleView?id=Salesforce-Feature-Retirements&language=en_US&type=1",
+   "score_basis": "공식 목록"
+  },
+  {
+   "id": "sf-5",
+   "title": "sf CLI 새 정식판 없음 (2.162.7, rc 2.163.6)",
+   "category": "SF 개발 도구",
+   "url": "https://www.npmjs.com/package/@salesforce/cli",
+   "score_basis": "개인 실습 환경"
+  },
+  {
+   "id": "sf-6",
+   "title": "엔지니어링 블로그: 에이전트 운영 플랫폼",
+   "category": "SF Agentforce·AI",
+   "url": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/",
+   "score_basis": "이번 주 유일한 공식 글"
+  },
+  {
+   "id": "sf-7",
+   "title": "SaaStr 10K: Salesforce 위에 얹은 AI, 1년",
+   "category": "SF 생태계",
+   "url": "https://www.saastr.com/we-vibe-coded-our-own-crm-v1-took-a-day-making-it-great-took-a-year-and-500-to-1000-hours/",
+   "score_basis": "SF API 위 에이전트 실사례, Plan 개념 연결"
+  },
+  {
+   "id": "sf-8",
+   "title": "주가 최악의 12월 · Noma 인수설 미확인",
+   "category": "SF 생태계",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-having-worst-december-150341074.html",
+   "score_basis": "시장 배경, ⚪"
+  }
+ ],
+ "deep": [
+  {
+   "id": "deep-1",
+   "title": "Opus 5.6·Sonnet 5.6 출시와 AI 학습 연구 차단",
+   "category": "AI",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "score_basis": "HN 1292/1397 + 정책 827 + 관련 다수"
+  },
+  {
+   "id": "deep-2",
+   "title": "반발: 오탐 사례·탈퇴·MITNC",
+   "category": "AI",
+   "url": "https://news.ycombinator.com/item?id=50965083",
+   "score_basis": "HN 2947, 1893, 1795, 2163"
+  },
+  {
+   "id": "deep-3",
+   "title": "공개 모델: 안내서·Neutrino-2·GLM-5.4·Kimi·Mistral",
+   "category": "AI",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "score_basis": "HN 1381, 745, 936, 351, 1591; 폐쇄망 관련; OpenCode 추천"
+  },
+  {
+   "id": "deep-4",
+   "title": "공개 AI 연대·Nvidia·Altman 연방 기구",
+   "category": "AI",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "score_basis": "HN 1891, 1269; 규제 3주 연속"
+  },
+  {
+   "id": "deep-5",
+   "title": "skills.sh 악성 스킬 약 1만 개 + Qwen4 GGUF",
+   "category": "Agent",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "score_basis": "HN 334, OpenCode 언급, 공급망 3주"
+  },
+  {
+   "id": "deep-6",
+   "title": "OpenAI EIM-1 goal drift",
+   "category": "Agent",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "score_basis": "HN 586+462, AGENTS.md 연결"
+  },
+  {
+   "id": "deep-7",
+   "title": "METR Anthropic 감시 평가 + Google 30M",
+   "category": "Agent",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "score_basis": "HN 232"
+  },
+  {
+   "id": "deep-8",
+   "title": "Voyager·GPT-6.2 Cyber·Daybreak 거절",
+   "category": "Agent",
+   "url": "https://openai.com/index/voyager/",
+   "score_basis": "HN 649, 572, 515; OpenAI 파트너 관점"
+  },
+  {
+   "id": "deep-9",
+   "title": "Claude 5.6 structured outputs·데이터 보관",
+   "category": "Dev",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+   "score_basis": "HN 601, 670; Apex 적용"
+  },
+  {
+   "id": "deep-10",
+   "title": "소프트웨어 특이점·Neon vs Opus·Greptile",
+   "category": "Dev",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "score_basis": "HN 923/1360, 563"
+  },
+  {
+   "id": "deep-11",
+   "title": "Git 2.98·TypeScript Content Mapper",
+   "category": "Dev",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "score_basis": "HN 276, 582; 다음 실습 칸"
+  },
+  {
+   "id": "deep-12",
+   "title": "HashiCorp CI·anacron·Forgejo",
+   "category": "DevOps",
+   "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/",
+   "score_basis": "HN 704, 179"
+  },
+  {
+   "id": "deep-13",
+   "title": "Verified ZDR·Cloudflare 문구·스테이징 공격",
+   "category": "DevOps",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "score_basis": "HN 529, 839; 폐쇄망 관련"
+  },
+  {
+   "id": "deep-14",
+   "title": "Kubernetes 1.38 kuberc",
+   "category": "DevOps",
+   "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+   "score_basis": "RSS, ⚪"
+  },
+  {
+   "id": "deep-15",
+   "title": "SaaStr 에이전트 30→21·Okta",
+   "category": "SaaS",
+   "url": "https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the-work-our-top-10-learnings-from-a-full-year-the-agents-021/",
+   "score_basis": "Salesforce 허브 사례"
+  },
+  {
+   "id": "deep-16",
+   "title": "Commerce.com 매각",
+   "category": "SaaS",
+   "url": "https://www.saastr.com/when-the-2-loses-badly-commerce-com-formerly-bigcommerce-sells-for-380m-shopify-ends-the-year-at-220b/",
+   "score_basis": "⚪"
+  }
+ ]
+}
